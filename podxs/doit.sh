@@ -14,6 +14,7 @@ if [ ! -f $DOWNLOAD ] || [ $(stat -c%s $DOWNLOAD 2>/dev/null) -lt 200 ]; then
   echo "ERROR! Download of $WEBFILE failed. Aborting."
   rm -f $DOWNLOAD
   exit 1
+fi
 
 dos2unix -q $DOWNLOAD
 if cmp -s $WEBFILE $DOWNLOAD && [ -z "$1" ]; then

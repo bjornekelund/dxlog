@@ -1,6 +1,6 @@
 # Iowa QSO Party prefill database
 # Based on data from https://supercheckhistory.com/
-# Last updated 2026-11-19
+# Last updated 2026-11-29
 AA0AC=MN
 AA0AO=MN
 AA0AW=MN
@@ -14121,6 +14121,7 @@ WI3F=MD
 WI4A=VA
 WI4T=MO
 WI5P=TX
+WI6NG=CA
 WI6T=CO
 WI6X=CA
 WI7F=CA

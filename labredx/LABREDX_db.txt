@@ -1,7 +1,7 @@
 # LABRE DX Contest prefill database
 # Based on data from https://supercheckhistory.com/
 # Contains only exhanges that differ from by DXLog's rule based prefill
-# Last updated 2026-11-19
+# Last updated 2026-11-29
 PP5AA=HQ
 PP5AI=GO
 PQ4Q=MG
@@ -11,7 +11,6 @@ PR3A=RS
 PR4C=MG
 PR4R=MG
 PR5T=PR
-PR5Y=SC
 PR7AA=HQ
 PR7SD/PT2=DF
 PR9M=MT

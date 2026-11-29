@@ -1,6 +1,6 @@
 # REF Contest prefill database
 # Based on data from https://supercheckhistory.com/
-# Last updated 2026-11-19
+# Last updated 2026-11-29
 F1AAE=14
 F1AAG=75
 F1AAK=60
@@ -4366,7 +4366,7 @@ F4FQT=29
 F4FQV=56
 F4FQW=57
 F4FQY=81
-F4FQZ=89
+F4FQZ=77
 F4FRC=69
 F4FRD=34
 F4FRF=69
@@ -13548,6 +13548,7 @@ TM1A=77
 TM1C=31
 TM1CY=77
 TM1D=83
+TM1HR=68
 TM1K=65
 TM1LHL=60
 TM1Q=57

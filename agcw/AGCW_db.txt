@@ -1,7 +1,7 @@
 # AGCW members prefill database
 # Based on official member roster at www.agcw.de
 # Contains members up to #4523
-# Last updated 2026-11-18
+# Last updated 2026-11-29
 3A2LF=2048
 3A2LV=2064
 3A2LW=2065
@@ -1515,6 +1515,7 @@ EA8OM=1571
 EA8UH=1570
 EI2KF=2797
 EI3DP=4503
+EI7JZ=4193
 EI8IU=4495
 ER2DX=1830
 EU1AR=2089
@@ -2302,6 +2303,7 @@ W0DCT=3767
 W2MV=4033
 W3ZR=4054
 W4KA=3858
+W4RAM=4512
 W5MKT=3865
 W6FG=2288
 W6SL=3959

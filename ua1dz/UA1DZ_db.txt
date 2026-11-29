@@ -1,6 +1,6 @@
 # UA1DZ Memorial Cup prefill database
 # Based on data from https://supercheckhistory.com/
-# Last updated 2026-11-19
+# Last updated 2026-11-29
 2E0BPP=IO83
 2E0CVN=JO01
 2E0FTT=IO94
@@ -2478,7 +2478,6 @@ F5HRY=JN18
 F5IN=JN18
 F5ITN=JN29
 F5IYC=JO10
-F5JBR=JN26
 F5JFU=JN17
 F5JKK=IN87
 F5JNX=JN37

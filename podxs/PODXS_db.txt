@@ -1,7 +1,7 @@
 # PODXS 070 members prefill database
 # Based on data from https://www.podxs070.com/member-files
-# Contains members up to #3075
-# Last updated 2026-11-18
+# Contains members up to #3076
+# Last updated 2026-11-29
 2E0DKH=2261
 2E0GBK=1870
 2E0HPI=2118
@@ -3021,6 +3021,7 @@ YO2LDK=264
 YO2LOG=263
 YO2RR=141
 YO3DLK=911
+YO3FVR=3076
 YO3GD=1237
 YO3GND=2974
 YO4AAC=1102

@@ -1,6 +1,6 @@
 # Canadian Prairies QSO Party prefill database
 # Based on data from https://supercheckhistory.com/
-# Last updated 2026-11-19
+# Last updated 2026-11-29
 AA0AC=MN
 AA0AI=IA
 AA0AO=MN
@@ -3663,6 +3663,7 @@ K9CG=IL
 K9CH=VA
 K9CJ=IL
 K9CLD=CO
+K9COT=IL
 K9CPO=WI
 K9CQ=IL
 K9CS=IL
@@ -12207,7 +12208,6 @@ W7AYY=AZ
 W7BBC=WA
 W7BBM=AZ
 W7BBW=AZ
-W7BGG=AZ
 W7BIA=CA
 W7BID=ID
 W7BJN=WA
