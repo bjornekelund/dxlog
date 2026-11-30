@@ -10,7 +10,7 @@ BEGIN {
   # printf\("%s --> call=%d col=%d\n", $0, call, col) > "/dev/stderr";
   }
   else if ( \
-    $call ~ /^LZ[0-9]{1,4}[A-Z]{1,3}(\/[MP0-9])?$/ && \
+    $call ~ /^LZ[0-9]{1,4}[A-Z]{1,5}(\/([MP0-9]|QRP))?$/ && \
     $exch ~ /^(BU|BL|VN|VT|VD|VR|GA|DO|KA|KD|LV|MN|PA|PK|PL|PD|RZ|RS|SS|SL|SM|SF|SO|SZ|TA|HA|SN|YA)$/)
   {
     if (line[$call] != "")
