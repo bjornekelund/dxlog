@@ -1,6 +1,6 @@
 # Washington QSO Party/Salmon Run prefill database
 # Based on data from https://supercheckhistory.com/
-# Last updated 2026-11-29
+# Last updated 2026-11-30
 AA0AC=MN
 AA0AI=IA
 AA0AJ=MN
@@ -6832,6 +6832,7 @@ KF8CYL=OH
 KF8EUR=OH
 KF8EXX=WV
 KF8FNO=OH
+KF8GTF=OH
 KF8HBH=OH
 KF8HR=OH
 KF8I=OH

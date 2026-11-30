@@ -1,6 +1,6 @@
 # European DX Contest prefill database
 # Based on data from https://supercheckhistory.com/
-# Last updated 2026-11-29
+# Last updated 2026-11-30
 3Z9V=PL03
 4U13FEB=IT03
 4U1A=AT01
@@ -2374,6 +2374,7 @@ IV3ZWF=IT18
 IV3ZXF=IT08
 IV3ZYB=IT08
 IW0EZW=IT09
+IW0HLG=IT09
 IW0HLZ=IT09
 IW0RLC=IT20
 IW0SAG=IT20
