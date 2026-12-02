@@ -12,7 +12,7 @@ START=$SECONDS
 ./allsch.sh $1
 ./downloads.sh $1
 
-echo ------------+------------------
+echo -----
 
 echo "Job ended" `date -u "+%F %T"`" UTC and took $((SECONDS-START)) seconds"
 
