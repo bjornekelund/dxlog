@@ -1,6 +1,6 @@
 # ARI DX prefill database
 # Based on data from https://supercheckhistory.com/
-# Last updated 2026-11-29
+# Last updated 2026-12-04
 4U9A=BR
 I0GIA=PG
 I0GOJ=RM
@@ -95,6 +95,7 @@ IB4A=BO
 IB4C=PC
 IB4O=FC
 IB4Y=FE
+IB5B=LU
 IB5R=LU
 IB6B=PE
 IB7B=BA
@@ -707,7 +708,6 @@ IU5TQB=AR
 IU5VLR=FI
 IU6AIG=AP
 IU6DVS=AP
-IU6EPI=TE
 IU6FUB=AP
 IU6PPX=FM
 IU6SBJ=PU

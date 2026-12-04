@@ -1,6 +1,6 @@
 # Nevada QSO Party prefill database
 # Based on data from https://supercheckhistory.com/
-# Last updated 2026-11-29
+# Last updated 2026-12-04
 AA0A=MO
 AA0AA=NE
 AA0AJ=MN
@@ -3007,7 +3007,6 @@ KA0GGI=WCF
 KA0JPN=IA
 KA0LDG=ND
 KA0LL=MN
-KA0NES=KS
 KA0P=MO
 KA0PNT=LAX
 KA0PQW=MN
@@ -5795,7 +5794,6 @@ N1RM=VA
 N1RP=NH
 N1RPH=ME
 N1RR=WMA
-N1RYH=CT
 N1SM=NH
 N1SNB=EMA
 N1SOH=EMA

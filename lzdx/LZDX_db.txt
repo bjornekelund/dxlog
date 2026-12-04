@@ -1,6 +1,6 @@
 # Bulgarian DX Contest prefill database
 # Based on data from https://supercheckhistory.com/
-# Last updated 2026-11-30
+# Last updated 2026-12-04
 LZ01MLN=PK
 LZ05RN=SZ
 LZ06RN=SZ
@@ -604,7 +604,6 @@ LZ8U=VR
 LZ8W=GA
 LZ8Z=SF
 LZ9A=PK
-LZ9E=RZ
 LZ9R=BU
 LZ9S=PK
 LZ9V=YA

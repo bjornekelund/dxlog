@@ -12,7 +12,7 @@ BEGIN {
     memnumber = FindColumn("Misc");
   # printf\("%s --> call=%d name=%d loc=%d memnumber=%d\n", $0, call, name, loc, memnumber) > "/dev/stderr";
   }
-  else if (IsValidCall($call) && $name ~ /^([a-zA-Z]*|)$/ && $loc ~ /^[A-Z]+|$/ && $memnumber ~ /^([0-9]*|)$/)
+  else if (IsValidCall($call) && $name ~ /^([a-zA-Z]{2,10}|)$/ && $loc ~ /^[A-Z]+|$/ && $memnumber ~ /^([0-9]*|)$/)
   {
     if (calls[$call] != "")
     {
@@ -34,7 +34,7 @@ BEGIN {
     num[$call] = $memnumber ~ /^[0-9]+$/ ? $memnumber : "0";
 
     if ( \
-      (IsUScall($call) && $loc ~ /^(AL|AK|AZ|AR|CA|CO|CT|DC|DE|FL|GA|HI|ID|IL|IN|IA|KS|KY|LA|ME|MD|MA|MI|MN|MS|MO|MT|NE|NV|NH|NJ|NM|NY|NC|ND|OH|OK|OR|PA|RI|SC|SD|TN|TX|UT|VT|VA|WA|WV|WI|WY|KH[02]|GU)$/) || \
+      ($call ~ /^(A[A-L]|[KNW][A-OQ-Z]?)[0-9]([A-Z]+|\/)|\/W[0-9]$/ && $loc ~ /^(AL|AK|AZ|AR|CA|CO|CT|DC|DE|FL|GA|HI|ID|IL|IN|IA|KS|KY|LA|ME|MD|MA|MI|MN|MS|MO|MT|NE|NV|NH|NJ|NM|NY|NC|ND|OH|OK|OR|PA|RI|SC|SD|TN|TX|UT|VT|VA|WA|WV|WI|WY|KH[02]|GU)$/) || \
       (IsVEcall($call) && $loc ~ /^(AB|BC|MB|NB|NL|NS|NT|NU|ON|PE|QC|SK|YT)$/) )
     {
       location[$call] = $loc;

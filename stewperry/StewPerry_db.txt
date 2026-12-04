@@ -1,7 +1,7 @@
 # Stew Perry TBDC data base
 # Based on data from https://supercheckhistory.com/
 # Also used for Makrothen, Maidenhead Mayhem, Russian 160m, Solar Eclipse QP, and CQ WW VHF contests
-# Last updated 2026-11-29
+# Last updated 2026-12-04
 2E0BPP=IO83
 2E0CVN=JO01
 2E0FFT=JO01
@@ -582,7 +582,6 @@ AF6GA=CM87
 AF6O=DM14
 AF6SA=CM98
 AF6SY=CM97
-AF7M=DM42
 AF7NX=CN84
 AF8C=EN91
 AF8Z=EM13
@@ -16454,7 +16453,6 @@ W9KG=EM69
 W9KHH=EN63
 W9KKN=EM59
 W9KM=EN51
-W9KY=EM69
 W9LHG=EN55
 W9LN=EM73
 W9LYA=EN62
