@@ -1,5 +1,5 @@
 BEGIN {
-  printf("#00 REF Contest prefill database\n");
+  printf("#00 REF CW Contest prefill database\n");
   FS = ",";
 }
 {

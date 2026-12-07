@@ -72,8 +72,8 @@ fi
 if [[ "$status" =~ ^2[0-9][0-9]$ || -n "$2" ]]; then
   if [ -s $BASEFILE ]; then
     dos2unix -q $BASEFILE
-    echo "Appended base file to $SCHFILE"
-    cat $SCHFILE $BASEFILE | gawk -f $HELPERS -f $AWKFILE > $TMPFILE2
+    echo "Appended $SCHFILE to base file"
+    cat $BASEFILE $SCHFILE | gawk -f $HELPERS -f $AWKFILE > $TMPFILE2
   else
     gawk -f $HELPERS -f $AWKFILE $SCHFILE > $TMPFILE2
   fi

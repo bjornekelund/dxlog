@@ -1,5 +1,5 @@
 BEGIN {
-  printf("#00 REF Contest prefill database\n");
+  printf("#00 REF SSBContest prefill database\n");
   printf("#01 Based on data maintained by Claude VE2FK and Vince F5OIH\n");
   printf("#03 Last updated %s\n", strftime("%Y-%m-%d"));
   FS = ",";
