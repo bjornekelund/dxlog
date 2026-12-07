@@ -1,6 +1,6 @@
 # ARRL DX CW Contest prefill database
 # Based on data from https://supercheckhistory.com/
-# Last updated 2026-12-04
+# Last updated 2026-12-07
 2E0BLN=100
 2E0CEA=50
 2E0CEY=100
@@ -27528,6 +27528,7 @@ VK6ANC=400
 VK6DW=400
 VK6HG=100
 VK6IR=400
+VK6IT=100
 VK6LG=100
 VK6LW=100
 VK6M=100

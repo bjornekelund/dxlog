@@ -1,6 +1,6 @@
 # ARRL SSB Sweepstakes prefill database
 # Based on data from https://supercheckhistory.com/
-# Last updated 2026-12-04
+# Last updated 2026-12-07
 4U1WB=U;89;MDC
 AA0A=U;60;MO
 AA0AC=A;96;MN

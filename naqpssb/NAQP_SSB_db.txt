@@ -1,7 +1,7 @@
 # North American QSO Party SSB prefill database
 # Based on data from https://supercheckhistory.com/
 # Longest name is "CHRISTIAN" with 9 characters
-# Last updated 2026-12-04
+# Last updated 2026-12-07
 4U1WB=MASA;DC
 4X6GP=VIC;
 6Y5PW=PATRICK;

@@ -1,7 +1,7 @@
 # K1USN Slow Speed Test prefill database
 # Based on data from https://supercheckhistory.com/
 # Longest name is "FREDERICK" with 9 characters
-# Last updated 2026-12-04
+# Last updated 2026-12-07
 2E0GKC=PAUL;DX
 2E0IIV=STEVE;DX
 2E0PKK=PAUL;DX
@@ -6891,6 +6891,7 @@ N9AGK=SHEP;AL
 N9AK=KEN;IL
 N9AKR=BOB;IL
 N9AMW=RICH;WI
+N9ARX=CLARK;NE
 N9ATF=LOUIS;IL
 N9AUG=LARRY;OH
 N9BOR=MIKE;IL

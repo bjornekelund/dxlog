@@ -1,6 +1,6 @@
 # ARRL VHF Contest prefill database
 # Based on data from https://supercheckhistory.com/
-# Last updated 2026-12-04
+# Last updated 2026-12-07
 2E0BPP=IO83
 2E0CVN=JO01
 2E0FTT=IO94
