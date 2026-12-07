@@ -1,5 +1,5 @@
 BEGIN {
-  printf("#00 CQ 160M Contest prefill database\n");
+  printf("#00 CQ 160M CW Contest prefill database\n");
   FS = ",";
 }
 {
@@ -17,7 +17,7 @@ BEGIN {
     {
       # printf("\"%s\" reoccurs as \"%s\"\n", lines[$call], $0) > "/dev/stderr";
     }
-    if (NotPredictableVE14($call, $state))
+    else if (NotPredictableVE14($call, $state))
     {
       printf("%s=%s\n", $call, $state);
       lines[$call] = $0;
