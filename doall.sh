@@ -10,7 +10,7 @@ START=$SECONDS
 
 ./alln1mm.sh $1
 ./allsch.sh $1
-./downloads.sh $1
+./alldownload.sh $1
 
 echo -----
 

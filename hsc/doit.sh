@@ -13,7 +13,7 @@ else
   unix2dos -q $DOWNLOAD
 
   if cmp -s $DBFILE $DOWNLOAD && [ -z "$1" ]; then
-    echo "Nothing new: FOC"
+    echo "Nothing new: HSC"
     rm -f $DOWNLOAD
   else
     mv $DOWNLOAD $DBFILE
