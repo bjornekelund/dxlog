@@ -1,6 +1,6 @@
 # European DX Contest prefill database
 # Based on data from https://supercheckhistory.com/
-# Last updated 2026-12-04
+# Last updated 2026-12-11
 3Z9V=PL03
 4U13FEB=IT03
 4U1A=AT01
@@ -52,6 +52,7 @@
 9A2X=HR05
 9A2ZI=HR01
 9A3AAW=HR01
+9A3AG=HR05
 9A3B=HR03
 9A3CY=HR01
 9A3DML=HR01
@@ -795,6 +796,7 @@ DL2WWM=DE10
 DL2XU=DE06
 DL2YA=DE13
 DL2ZA=DE02
+DL2ZB=DE10
 DL3ABY=DE06
 DL3AMI=DE16
 DL3AN=DE02

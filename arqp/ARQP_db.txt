@@ -1,6 +1,6 @@
 # Arkansas QSO Party prefill database
 # Based on data from https://supercheckhistory.com/
-# Last updated 2026-12-04
+# Last updated 2026-12-11
 AA0AC=MN
 AA0AI=IA
 AA0AO=MN
@@ -2618,6 +2618,7 @@ N9HDE=IA
 N9HJB=IL
 N9ID=IN
 N9IO=IL
+N9JFZ=IL
 N9KLM=IL
 N9KT=IN
 N9LAH=IL

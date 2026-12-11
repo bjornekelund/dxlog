@@ -1,6 +1,6 @@
 # Maine QSO Party prefill database
 # Based on data from https://supercheckhistory.com/
-# Last updated 2026-12-04
+# Last updated 2026-12-11
 AA0AC=MN
 AA0AI=IA
 AA0AO=MN
@@ -5907,7 +5907,6 @@ KE7GI=OR
 KE7GKI=AZ
 KE7II=ID
 KE7KE=ID
-KE7LBB=WY
 KE7NO=MT
 KE7NS=UT
 KE7NT=UT

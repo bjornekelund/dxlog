@@ -1,6 +1,6 @@
 # Wisconsin QSO Party prefill database
 # Based on data from https://supercheckhistory.com/
-# Last updated 2026-12-04
+# Last updated 2026-12-11
 AA0AW=MN
 AA0CL=IA
 AA0FO=KS
@@ -1933,7 +1933,6 @@ KD9ZGA=IN
 KD9ZGO=OUT
 KD9ZIW=RAC
 KD9ZLC=IL
-KD9ZNA=IL
 KD9ZTP=OUT
 KD9ZXE=IN
 KE0BAQ=MN
@@ -3370,7 +3369,6 @@ N7LEE=AZ
 N7MTW=WY
 N7MYA=AZ
 N7MZW=WY
-N7MZZ=UT
 N7NHM=ID
 N7NZZ=NV
 N7PI=ID

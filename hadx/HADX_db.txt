@@ -1,6 +1,6 @@
 # Hungarian DX Contest prefill database
 # Based on data from https://supercheckhistory.com/
-# Last updated 2026-12-04
+# Last updated 2026-12-11
 HA0AA=HE
 HA0ANA=HB
 HA0BA=HB
@@ -1734,7 +1734,7 @@ HA7UB=PE
 HA7UG=PE
 HA7UI=PE
 HA7UK=PE
-HA7UL=PE
+HA7UL=BN
 HA7UM=PE
 HA7UQ=PE
 HA7USX=PE

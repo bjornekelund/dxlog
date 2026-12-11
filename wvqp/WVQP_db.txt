@@ -1,6 +1,6 @@
 # West Virginia QSO Party prefill database
 # Based on data from https://supercheckhistory.com/
-# Last updated 2026-12-04
+# Last updated 2026-12-11
 AA0AC=MN
 AA0AI=IA
 AA0AO=MN
@@ -174,7 +174,6 @@ AD4TJ=VA
 AD5A=TX
 AD5DJ=TX
 AD5EN=SC
-AD5HS=MS
 AD5LU=TX
 AD5VC=LA
 AD5XD=TX
@@ -1562,7 +1561,6 @@ KD9ZCX=WI
 KD9ZGA=IN
 KD9ZGB=IN
 KD9ZLC=IL
-KD9ZNA=IL
 KE0CZQ=MO
 KE0DFA=NE
 KE0DM=MO

@@ -17,7 +17,7 @@ BEGIN {
     {
       # printf("\"%s\" reoccurs as \"%s\"\n", lines[$call], $0) > "/dev/stderr";
     }
-    else if ($state !~ /^(AB|BC|LB|MB|NB|NF|NS|NWT|NU|ON|PE|QC|SK|YT)$/)
+    else if (NotPredictableVE14b($call, $state))
     {
       printf("%s=%s\n", $call, $state);
       lines[$call] = $0;

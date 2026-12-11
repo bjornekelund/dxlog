@@ -1,6 +1,6 @@
 # Quebec QSO Party prefill database
 # Based on data from https://supercheckhistory.com/
-# Last updated 2026-12-04
+# Last updated 2026-12-11
 AA0AC=MN
 AA0AI=IA
 AA0AO=MN
@@ -211,6 +211,7 @@ AI2U=NY
 AI4DB=TN
 AI4RJ=FL
 AI4WW=FL
+AI5G=MO
 AI5IN=TX
 AI5OS=TX
 AI6O=MO

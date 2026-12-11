@@ -1,6 +1,6 @@
 # Helvetia prefill database
 # Based on data from https://supercheckhistory.com/
-# Last updated 2026-12-04
+# Last updated 2026-12-11
 HB1A=ZH
 HB1G=GL
 HB2008HQ=AG

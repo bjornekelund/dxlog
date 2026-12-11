@@ -1,6 +1,6 @@
 # Vermont QSO Party prefill database
 # Based on data from https://supercheckhistory.com/
-# Last updated 2026-12-04
+# Last updated 2026-12-11
 AA0AC=MN
 AA0AI=IA
 AA0AO=MN
@@ -982,7 +982,7 @@ AI5AA=LA
 AI5BE=MS
 AI5DQ=LA
 AI5EG=TX
-AI5G=TX
+AI5G=MO
 AI5I=NM
 AI5IN=TX
 AI5IR=TX
@@ -8455,7 +8455,6 @@ N3JGX=PA
 N3JI=TX
 N3JIX=PA
 N3JJA=DE
-N3JJT=OH
 N3JNP=PA
 N3JNX=PA
 N3JT=VA

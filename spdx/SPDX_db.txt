@@ -1,6 +1,6 @@
 # SP DX Contest prefill database
 # Based on data from https://supercheckhistory.com/
-# Last updated 2026-12-04
+# Last updated 2026-12-11
 3Z0A=Z
 3Z0R=K
 3Z0X=R
@@ -2334,6 +2334,7 @@ SP7DCS=C
 SP7DIH=K
 SP7DLC=C
 SP7DN=L
+SP7DNG=C
 SP7DPD=S
 SP7DPT=S
 SP7DPV=S
@@ -4868,6 +4869,7 @@ SQ9UM=G
 SQ9UU=G
 SQ9V=G
 SQ9WE=G
+SQ9WGR=M
 SQ9WL=M
 SQ9WZS=G
 SQ9X=M

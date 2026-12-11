@@ -210,6 +210,40 @@ function NotPredictableVE14(call, state)
   }
 }
 
+function NotPredictableVE14b(call, state)
+{
+  if (! IsVEcall(call) || (state ~ /[A-Z]{3,5}/ && state != "NWT"))
+  {
+    # printf("Non VE call %s with exchange %s\n", call, state) > "/dev/stderr";
+    return 1;
+  }
+  else if ((call ~ /^((V[A-GX]|C[C-J])1)(\/|[^/]*$|.+\/[MP]$)|^(V[A-GX]|X[LM]|C[C-J]).+\/1$|\/VE1$/ && state != "NS") ||\
+      (call ~ /^(V[A-GX]|X[LM]|C[C-J])2(\/|[^/]*$|.+\/[MP]$)|^(V[A-GX]|X[LM]|C[C-J]).+\/2$|\/VE2$/ && state != "QC") ||\
+      (call ~ /^(V[A-GX]|X[LM]|C[C-J])3(\/|[^/]*$|.+\/[MP]$)|^(V[A-GX]|X[LM]|C[C-J]).+\/3$|\/VE3$/ && state != "ON") ||\
+      (call ~ /^(V[A-GX]|C[C-J])4(\/|[^/]*$|.+\/[MP]$)|^(V[A-GX]|X[LM]|C[C-J]).+\/4$|\/VE4$/ && state != "MB") ||\
+      (call ~ /^(V[A-GX]|C[C-J])5(\/|[^/]*$|.+\/[MP]$)|^(V[A-GX]|X[LM]|C[C-J]).+\/5$|\/VE5$/ && state != "SK") ||\
+      (call ~ /^(V[A-GX]|C[C-J])6(\/|[^/]*$|.+\/[MP]$)|^(V[A-GX]|X[LM]|C[C-J]).+\/6$|\/VE6$/ && state != "AB") ||\
+      (call ~ /^(V[A-GX]|C[C-J])7(\/|[^/]*$|.+\/[MP]$)|^(V[A-GX]|X[LM]|C[C-J]).+\/7$|\/VE7$/ && state != "BC") ||\
+      (call ~ /^(VE|C[C-J])8(\/|[^/]*$|.+\/[MP]$)|^(V[A-GX]|X[LM]|C[C-J]).+\/8$|\/VE8$/ && state != "NWT") ||\
+      (call ~ /^(V[CE]|C[C-J])9(\/|[^/]*$|.+\/[MP]$)|^(V[A-GX]|X[LM]|C[C-J]).+\/9$|\/VE9$/ && state != "NB") ||\
+      (call ~ /^VO1(\/|[^/]*$|.+\/[1MP]$)|\/VO1$/ && state != "NF") ||\
+      (call ~ /^VO2(\/|[^/]*$|.+\/[2MP]$)|\/VO2$/ && state != "LB") ||\
+      (call ~ /^(VY|XO)0(\/|[^/]*$|.+\/[MP]$)|^(VY|XO).+\/0$|\/VY0$/ && state != "NU") ||\
+      (call ~ /^(VY|XO)1(\/|[^/]*$|.+\/[MP]$)|^(VY|XO).+\/1$|\/VY1$/ && state != "YT") ||\
+      (call ~ /^(VY|XO)2(\/|[^/]*$|.+\/[MP]$)|^(VY|XO).+\/2$|\/VY2$/ && state != "PE"))
+  {
+    if (state ~ /^[A-Z]/)
+    {
+      printf("Irregular exchange %s for Canadian call %s\n", state, call) > "/dev/stderr";
+    }
+    return 1;
+  }
+  else
+  {
+    return 0;
+  }
+}
+
 function NotPredictableQCQP(call, state)
 {
   if (! IsVEcall(call) || (state ~ /[A-Z]{3,5}/ && state != "NWT"))

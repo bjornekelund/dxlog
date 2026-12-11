@@ -1,6 +1,6 @@
 # Colorado QSO Party prefill database
 # Based on data from https://supercheckhistory.com/
-# Last updated 2026-12-04
+# Last updated 2026-12-11
 AA0AC=MN
 AA0AI=IA
 AA0AJ=MN
@@ -2616,7 +2616,6 @@ K4WG=AL
 K4WI=AL
 K4WJ=FL
 K4WJR=SC
-K4WM=GA
 K4WMS=VA
 K4WNM=FL
 K4WNW=VA
@@ -12441,6 +12440,7 @@ W5WPS=AR
 W5WRE=TX
 W5WSS=OK
 W5WT=TX
+W5WTH=TX
 W5WW=TX
 W5WZ=LA
 W5XC=TX

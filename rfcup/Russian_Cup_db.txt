@@ -1,6 +1,6 @@
 # Russian Federation Cup prefill database
 # Based on data from https://supercheckhistory.com/
-# Last updated 2026-12-04
+# Last updated 2026-12-11
 D0AG=KN88
 R0AA=NO56
 R0AAP=NP39
@@ -816,6 +816,7 @@ UA9MW=MO64
 UA9OGC=NO14
 UA9OQM=NO14
 UA9OR=NO14
+UA9OSB=NO14
 UA9QCQ=LO96
 UA9QFF=MO25
 UA9R=MO25
