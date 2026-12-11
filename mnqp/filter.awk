@@ -37,7 +37,10 @@ BEGIN {
 END {
   for (c in calls)
   {
+    if (states[c] != "") 
+    {
       printf("%s=%s;%s\n", c, names[c], states[c]);
+    }
   }
   printf("Collected %d calls\n", length(calls)) > "/dev/stderr";
   printf("Longest name is \"%s\" with %d characters\n", longest, length(longest)) > "/dev/stderr";
