@@ -1,5 +1,5 @@
 # AGCW-NTC Friendship QSO Party prefill database
-# Based on data from https://supercheckhistory.com/#05 Last updated 2026-12-08
+# Based on data from https://supercheckhistory.com/#05 Last updated 2026-12-14
 # Contains members up to AGCW #4523 and NTC #308
 # DK9TV has the longest name: "FRIEDEMANN" with 10 characters
 3A2LF=CLAUDE;AGCW2048;
@@ -489,7 +489,6 @@ DJ6CF=FRIEDRICH;AGCW4242;
 DJ6DC=BERND;AGCW3891;
 DJ6DN=EDGAR;AGCW3878;
 DJ6DO=GERHARD;AGCW3037;
-DJ6HB=HANS;AGCW2779;
 DJ6JL=ULRICH;AGCW3722;
 DJ6MI=EKKEHARD;AGCW2217;
 DJ6NS=MANFRED;AGCW667;

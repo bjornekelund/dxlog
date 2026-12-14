@@ -1,7 +1,7 @@
 # AGCW members prefill database
 # Based on official member roster at www.agcw.de
 # Contains members up to #4523
-# Last updated 2026-12-08
+# Last updated 2026-12-14
 3A2LF=2048
 3A2LV=2064
 3A2LW=2065
@@ -487,7 +487,6 @@ DJ6CF=4242
 DJ6DC=3891
 DJ6DN=3878
 DJ6DO=3037
-DJ6HB=2779
 DJ6JL=3722
 DJ6MI=2217
 DJ6NS=667
