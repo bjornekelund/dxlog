@@ -1,11 +1,7 @@
 !!Order!!,Call,Exch1,
-#
 # ARRL160
-# LastEdit,2025-12-05
+# LastEdit,2026-12-04
 # MAR are now NB + NS, NT is TER and GTA is GH
-# Send new info/corr. DIRECT to ve2fk@arrl.net
-# This file need to use Exch1 in preamble
-# Thanks Bjorn/SM7IUN for his help 
 4U1WB,MDC,
 AA0A,MO,
 AA0AA,NE,
@@ -9794,7 +9790,7 @@ WA1OLV,EMA,
 WA1OTZ,CT,
 WA1OUI,CT,
 WA1PMA,EWA,
-WA1S,GA,
+WA1S,NFL,
 WA1SYH,EMA,
 WA1T,NH,
 WA1UJU,MI,
@@ -10749,6 +10745,7 @@ WT8MW,OH,
 WT8O,OH,
 WT9Q,WI,
 WT9U,IN,
+WU0I,SCV,
 WU0L,CO,
 WU0T,WPA,
 WU1B,CT,
