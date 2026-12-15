@@ -1,6 +1,6 @@
 # CQ WW RTTY Contest prefill database
 # Based on data from https://supercheckhistory.com/
-# Last updated 2026-12-11
+# Last updated 2026-12-15
 4U1WB=DC
 AA0A=MN
 AA0AI=IA
@@ -7203,6 +7203,7 @@ KT4LST=FL
 KT4O=TN
 KT4Q=NC
 KT4TL=ME
+KT4TX=AL
 KT4U=KY
 KT4XN=FL
 KT5D=TN
@@ -8132,6 +8133,7 @@ N2RK=NY
 N2RM/4=FL
 N2RM=FL
 N2RR=NY
+N2RRA=NY
 N2RSC=MN
 N2SB=NJ
 N2SCJ=NJ

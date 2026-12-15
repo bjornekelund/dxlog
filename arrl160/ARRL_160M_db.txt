@@ -1,6 +1,6 @@
 # ARRL 160m Contest prefill database
 # Based on data from https://supercheckhistory.com/
-# Last updated 2026-12-11
+# Last updated 2026-12-15
 4U1WB=MDC
 AA0A=MO
 AA0AA=NE
@@ -5387,7 +5387,6 @@ KG7UET=WWA
 KG7VQ=MT
 KG7WNB=WWA
 KG7WZ=ID
-KG7YU=EWA
 KG8CW=MI
 KG8DH=OH
 KG8FE=OH
@@ -10532,6 +10531,7 @@ W4EEH=TN
 W4EF=LAX
 W4EIB=WCF
 W4EIP=SFL
+W4ENN=AL
 W4EO=MDC
 W4EON=VA
 W4ER=AL

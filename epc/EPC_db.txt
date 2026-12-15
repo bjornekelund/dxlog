@@ -1,7 +1,7 @@
 # EPC members prefill database
 # Based on data from https://epc-mc.eu/download/epcdlde/epccall.txt
 # Contains members up to #38100
-# Last updated 2026-12-14
+# Last updated 2026-12-15
 1B1AAO=05301
 1B1AB=03847
 2D0YLX=13496
@@ -8249,6 +8249,7 @@ F4VSB=28787
 F4VSD=31428
 F4VSE=25871
 F4VTC=30400
+F4VXR=37795
 F4WCP=37225
 F4WDL=34454
 F5ADE=27693
@@ -34700,6 +34701,7 @@ YT2ZN=05639
 YT3ADA=27768
 YT3CCB=29066
 YT3MN=36423
+YT3NR=37796
 YT3SM=37706
 YT4SG=01251
 YT5ADO=20205

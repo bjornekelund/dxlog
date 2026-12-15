@@ -1,6 +1,6 @@
 # Montana QSO Party prefill database
 # Based on data from https://supercheckhistory.com/
-# Last updated 2026-12-11
+# Last updated 2026-12-15
 4U1WB=DC
 AA0AI=IA
 AA0AJ=MN
@@ -7712,6 +7712,7 @@ N2RD=PA
 N2RJ=NJ
 N2RK=NY
 N2RM=FL
+N2RRA=NY
 N2RSC=MN
 N2SCJ=NJ
 N2SFS=NY
@@ -13219,6 +13220,7 @@ WI4T=MO
 WI4W=KY
 WI5D=MO
 WI5ID=TX
+WI6NG=CA
 WI6T=CO
 WI6X=CA
 WI7J=UT

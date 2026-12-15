@@ -1,6 +1,6 @@
 # ARRL RTTY Contest prefill database
 # Based on data from https://supercheckhistory.com/
-# Last updated 2026-12-11
+# Last updated 2026-12-15
 4U1WB=DC
 AA0A=MN
 AA0AC=MN
@@ -11417,6 +11417,7 @@ W4EIS/5=TX
 W4EJG=NC
 W4ELP=VA
 W4EN=TN
+W4ENN=AL
 W4ER=AL
 W4EVV=AL
 W4FC=SC

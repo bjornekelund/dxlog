@@ -1,6 +1,6 @@
 # Missouri QSO Party prefill database
 # Based on data from https://supercheckhistory.com/
-# Last updated 2026-12-04
+# Last updated 2026-12-15
 AA0AC=MN
 AA0AI=IA
 AA0AJ=MN
@@ -1597,7 +1597,6 @@ KG7DFR=MT
 KG7MVH=WA
 KG7QJD=WA
 KG7VIZ=WA
-KG7YU=WA
 KG8Y=KY
 KG9D=AL
 KG9EE=WI

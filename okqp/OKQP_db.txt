@@ -1,6 +1,6 @@
 # Oklahoma QSO Party prefill database
 # Based on data from https://supercheckhistory.com/
-# Last updated 2026-12-11
+# Last updated 2026-12-15
 AA0AC=MN
 AA0AI=IA
 AA0AO=MN
@@ -3328,6 +3328,7 @@ WB8SCT=OH
 WB8SDZ=OH
 WB8SIG=SC
 WB8USA=OH
+WB8WKQ=MI
 WB8YQJ=CA
 WB9BWP=WI
 WB9EFP=WI

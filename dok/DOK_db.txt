@@ -1,7 +1,7 @@
 # German DOK prefill database
 # Based on data from https://supercheckhistory.com/
 # Longest DOK is 26ILLW with 6 characters.
-# Last updated 2026-12-11
+# Last updated 2026-12-15
 DA0A=N11
 DA0A=N11
 DA0AA=B06
@@ -3541,7 +3541,6 @@ DL2DTL=S08
 DL2DUA=S02
 DL2DUA=S02
 DL2DVE=C25
-DL2DWP=S08
 DL2DWP=Y14
 DL2DX=S07
 DL2DX=S07
@@ -4823,6 +4822,7 @@ DL7LAM=S34
 DL7LAM=S34
 DL7LE=O49
 DL7LF=F39
+DL7LW=S37
 DL7LX=D07
 DL7LX=D07
 DL7LZ=Y17

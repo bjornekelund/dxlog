@@ -1,6 +1,6 @@
 # CQ 160M CW Contest prefill database
 # Based on data from https://supercheckhistory.com/
-# Last updated 2026-12-11
+# Last updated 2026-12-15
 4U1WB=DC
 AA0AC=MN
 AA0AI=IA
@@ -6150,7 +6150,6 @@ KG7QXE=NV
 KG7SXF=WA
 KG7VQ=MT
 KG7WZ=ID
-KG7YU=WA
 KG8BT=OH
 KG8CO=MI
 KG8CW=MI

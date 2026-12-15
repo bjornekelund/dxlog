@@ -1,6 +1,6 @@
 # INQP, DEQP, 7QP, and NEWEQP joint prefill database
 # Based on data from https://supercheckhistory.com/
-# Last updated 2026-12-11
+# Last updated 2026-12-15
 4U1WB=MD
 AA0AC=MN
 AA0AI=IA
@@ -8294,6 +8294,7 @@ W4EJG=NC
 W4EK=GA
 W4ELP=VA
 W4EMI=FL
+W4ENN=AL
 W4ER=AL
 W4ETA=TN
 W4EZ=NC
@@ -9837,6 +9838,7 @@ WB8UBR=OH
 WB8USA=OH
 WB8VGE=OH
 WB8VNH=OH
+WB8WKQ=MI
 WB8WUA=OH
 WB8WUP=NC
 WB8YHD=OH

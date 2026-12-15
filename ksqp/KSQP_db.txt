@@ -1,6 +1,6 @@
 # Kansas QSO Party prefill database
 # Based on data from https://supercheckhistory.com/
-# Last updated 2026-12-11
+# Last updated 2026-12-15
 AA0AC=MN
 AA0AI=IA
 AA0AO=MN
@@ -2787,7 +2787,6 @@ KG7II=ID
 KG7MVH=WA
 KG7QXE=NV
 KG7VIZ=WA
-KG7YU=WA
 KG8CW=MI
 KG8MB=WV
 KG8MR=OH
@@ -6308,6 +6307,7 @@ WB8USA=OH
 WB8VGE=OH
 WB8VNH=OH
 WB8VOM=OH
+WB8WKQ=MI
 WB8WUA=OH
 WB8WUP=NC
 WB8YQJ=CA

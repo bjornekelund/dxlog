@@ -1,6 +1,6 @@
 # British Columbia QSO Party prefill database
 # Based on data from https://supercheckhistory.com/
-# Last updated 2026-12-11
+# Last updated 2026-12-15
 AA0AC=MN
 AA0AI=IA
 AA0AJ=MN
@@ -16244,6 +16244,7 @@ WI4A=VA
 WI4T=MO
 WI5D=MO
 WI5P=TX
+WI6NG=CA
 WI6T=CO
 WI6X=CA
 WI7F=CA

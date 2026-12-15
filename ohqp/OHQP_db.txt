@@ -1,6 +1,6 @@
 # Ohio QSO Party prefill database
 # Based on data from https://supercheckhistory.com/
-# Last updated 2026-12-11
+# Last updated 2026-12-15
 AA0AC=MN
 AA0AI=IA
 AA0AO=MN
@@ -4526,6 +4526,7 @@ WB8TCB=BUTL
 WB8TDG=GREE
 WB8USA=CUYA
 WB8VGE=STAR
+WB8WKQ=MI
 WB8WUA=TRUM
 WB8WUP=NC
 WB8YLO=LUCA

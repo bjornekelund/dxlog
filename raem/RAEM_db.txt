@@ -1,6 +1,6 @@
 # RAEM International Contest prefill database
 # Based on data from https://supercheckhistory.com/
-# Last updated 2026-12-11
+# Last updated 2026-12-15
 2E0CVN=50N3W
 2E0SUR=51N0W
 2E0ZSE=51N3W
@@ -807,6 +807,7 @@ R2BT=55N37O
 R2BW=56N35O
 R2BZ=55N37O
 R2DGG=57N38O
+R2DJ=56N39O
 R2DU=54N37O
 R2EG=53N36O
 R2FZ=54N20O
