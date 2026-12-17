@@ -1,4 +1,4 @@
-# Updated 2026-Nov-27 to HSC 2075 by DJ5CW. Updates to fabian@fkurz.net.
+# Updated 2026-Dec-15 to HSC 2075 by DJ5CW. Updates to fabian@fkurz.net.
 # http://highspeedclub.org/ - This file is always up to date at: https://hsc.dj1yfk.de/db/HSC_db.txt
 3Z75HSC=1481
 4K0CW=1647
@@ -1334,6 +1334,7 @@ W5ZR=1834
 W6FG=1344
 W6ZBA=1511
 W7CNL=385
+W7RF=2037
 W8PRM=167
 W8US=544
 W9VNE=1869

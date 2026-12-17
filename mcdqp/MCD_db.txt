@@ -1,7 +1,7 @@
 # Marconi Club ARI Loano members database
 # Based on data from http://www.ariloano.it/marconiclub
 # Contains members up to #999
-# Last updated 2026-12-08
+# Last updated 2026-12-17
 3B8CF=MC284
 3B8DB=MC539
 9A1AA=MC892
@@ -150,7 +150,6 @@ DM1TT=MC727
 DM4TJ=MC526
 DU7ET=MC825
 EA1DP=MC886
-EA1EX=MC887
 EA3DOS=MC76
 EA4EPY=MC869
 EA4W=MC596
@@ -159,6 +158,7 @@ EA5CZ=MC149
 EA5ND=MC213
 EA7GF=MC567
 EA8DOX=MC429
+EC1L=MC887
 EI2KA=MC1000
 EI8JX=MC822
 F1LAW=MC295
