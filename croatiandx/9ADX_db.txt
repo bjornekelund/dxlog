@@ -1,6 +1,6 @@
 # Croatian DX Contest prefill database
 # Based on data from https://supercheckhistory.com/
-# Last updated 2026-12-04
+# Last updated 2026-12-23
 9A/KT3V=ZG
 9A/W3WM=ZG
 9A0AA=KZ
@@ -181,6 +181,7 @@
 9A4CW=SB
 9A4DK=DA
 9A4DU=DU
+9A4EH=DA
 9A4FB=BJ
 9A4FM=OS
 9A4GE=VK

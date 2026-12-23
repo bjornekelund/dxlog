@@ -1,6 +1,6 @@
 # SP DX Contest prefill database
 # Based on data from https://supercheckhistory.com/
-# Last updated 2026-12-15
+# Last updated 2026-12-23
 3Z0A=Z
 3Z0R=K
 3Z0X=R
@@ -32,7 +32,6 @@ HF0HT=L
 HF0LOK=G
 HF0TT=D
 HF0WFF=R
-HF0ZZ=Z
 HF100SZ=S
 HF1A=Z
 HF1D=Z

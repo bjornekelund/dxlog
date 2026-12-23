@@ -1,7 +1,7 @@
 # Battle of Riachuelo Contest prefill database
 # Based on data from https://supercheckhistory.com/
 # Contains only exhanges that differ from by DXLog's rule based prefill
-# Last updated 2026-12-11
+# Last updated 2026-12-23
 PP1JE=MIL
 PP2RON=MIL
 PP5BM=MIL
@@ -72,7 +72,6 @@ PU5ALE=QRP
 PU5GAT=YL
 PU5MVO=SC
 PU5NAO=SC
-PU5SGS=MIL
 PV4T=MG
 PV8AJ=MIL
 PW1E=RJ
@@ -156,7 +155,6 @@ PY6GOE=QRP
 PY7AC=MIL
 PY7AHA=QRP
 PY7BR=MIL
-PY7OJ=MIL
 ZV1AK=RJ
 ZV1BA=RJ
 ZV1D=RJ

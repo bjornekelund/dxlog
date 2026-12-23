@@ -1,6 +1,6 @@
 # PACC prefill database
 # Based on data from https://supercheckhistory.com/
-# Last updated 2026-12-11
+# Last updated 2026-12-23
 PA0A=GR
 PA0AA=UT
 PA0AAC=LB

@@ -14,7 +14,7 @@ BEGIN {
   {
     printf("%s=%s\n", $call, $exch);
   }
-  else if ($0 !~ /^(!|#|$)/)
+  else if ($0 !~ /^(!|#|$)/ && $exch !~ /^[0-9]/)
   {
     printf("Ignored: \"%s\"\n", $0) > "/dev/stderr";
   }
