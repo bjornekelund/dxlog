@@ -1,6 +1,6 @@
 # Louisiana QSO Party prefill database
 # Based on data from https://supercheckhistory.com/
-# Last updated 2026-12-23
+# Last updated 2026-12-24
 AA0AC=MN
 AA0AI=IA
 AA0AJ=MN
@@ -1753,6 +1753,7 @@ KI5WWT=TX
 KI5ZQZ=MS
 KI5ZUT=TX
 KI6BWO=CA
+KI6DPT=NE
 KI6DY=OH
 KI6EAB=CA
 KI6KGC=NM
@@ -2645,7 +2646,6 @@ N8II=WV
 N8JAA=WV
 N8KH=FL
 N8KP=MI
-N8KR=IN
 N8KS=FL
 N8LJ=MI
 N8LLP=MI

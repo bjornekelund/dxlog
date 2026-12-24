@@ -1,6 +1,6 @@
 # REF CW Contest prefill database
 # Based on data from https://supercheckhistory.com/
-# Last updated 2026-12-23
+# Last updated 2026-12-24
 F1AAE=14
 F1AAG=75
 F1AAK=60
@@ -9278,7 +9278,7 @@ F5USV=81
 F5UTC=67
 F5UTE=83
 F5UTL=76
-F5UTN=27
+F5UTN=61
 F5UU=24
 F5VA=59
 F5VAD=91

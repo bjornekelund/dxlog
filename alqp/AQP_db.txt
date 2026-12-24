@@ -1,6 +1,6 @@
 # Alabama QSO Party prefill database
 # Based on data from https://supercheckhistory.com/
-# Last updated 2026-12-23
+# Last updated 2026-12-24
 AA0AC=MN
 AA0AI=IA
 AA0AO=MN
@@ -2293,7 +2293,6 @@ N8IQV=OH
 N8JAA=WV
 N8KH=FL
 N8KP=MI
-N8KR=IN
 N8KS=FL
 N8LJ=MI
 N8LR=MI

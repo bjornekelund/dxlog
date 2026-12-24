@@ -1,6 +1,6 @@
 # Kentucky QSO Party prefill database
 # Based on data from https://supercheckhistory.com/
-# Last updated 2026-12-23
+# Last updated 2026-12-24
 AA0AC=MN
 AA0AI=IA
 AA0AO=MN
@@ -1264,6 +1264,7 @@ KB5GA=LA
 KB5IRL=OK
 KB5JJJ=AR
 KB5MZI=LA
+KB5NJU=MI
 KB5RW=OK
 KB6JFL=CA
 KB6KB=CA

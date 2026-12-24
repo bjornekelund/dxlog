@@ -1,6 +1,6 @@
 # Tennessee QSO Party prefill database
 # Based on data from https://supercheckhistory.com/
-# Last updated 2026-12-23
+# Last updated 2026-12-24
 AA0AC=MN
 AA0AI=IA
 AA0AO=MN
@@ -303,6 +303,7 @@ AI8O=NC
 AI9K=IL
 AI9T=IL
 AJ0O=MN
+AJ1K=ME
 AJ3M=MD
 AJ4D=FL
 AJ4EZ=VA

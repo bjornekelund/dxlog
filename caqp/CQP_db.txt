@@ -1,6 +1,6 @@
 # California QSO Party prefill database
 # Based on data from https://supercheckhistory.com/
-# Last updated 2026-12-23
+# Last updated 2026-12-24
 AA0A=MO
 AA0AC=MN
 AA0AI=IA
@@ -2043,6 +2043,7 @@ K8CX=OH
 K8DE=MI
 K8DEV=OH
 K8DF=OH
+K8DFD=MI
 K8DJR=MI
 K8DP=MI
 K8DSS=MI
@@ -3178,6 +3179,7 @@ KD9SJW=WI
 KD9SMA=IN
 KD9TQH=IN
 KD9UFQ=WI
+KD9UJU=IN
 KD9UYC=IN
 KD9V=IN
 KD9VAN=IL
@@ -7916,6 +7918,7 @@ W9AEB=IL
 W9AFB=WI
 W9AFK=IL
 W9ARO=FL
+W9ATE=WI
 W9ATU=WI
 W9AV=WI
 W9AVM=WI

@@ -1,6 +1,6 @@
 # Virginia QSO Party prefill database
 # Based on data from https://supercheckhistory.com/
-# Last updated 2026-12-23
+# Last updated 2026-12-24
 AA0AC=MN
 AA0AI=IA
 AA0AJ=MN
@@ -5619,7 +5619,7 @@ KD8VTT=MI
 KD8VUX=OH
 KD8W=OH
 KD8WCJ=OH
-KD8YNG=OH
+KD8YNG=IN
 KD8YWF=WV
 KD8ZEQ=MI
 KD8ZJO=OH

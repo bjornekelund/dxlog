@@ -1,6 +1,6 @@
 # CQMM DX Contest prefill database
 # Based on data maintained by VE2FK and from https://site.cwjf.com.br
-# Last updated 2026-12-08
+# Last updated 2026-12-24
 2E0FFT=EUQ
 3B8DB=AFM
 3B8HH=AFM
@@ -43,6 +43,7 @@
 9A2AJ=EUM
 9A2X=EUM
 9A3FO=EUM
+9A4N=EUM
 9A5O=EUM
 9A5W=EUM
 9A7R=EUM

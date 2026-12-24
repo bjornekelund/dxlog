@@ -7,7 +7,7 @@ HELPERS=../_helpers/helpers.awk
 
 rm -f $DOWNLOAD
 curl -fsSL --connect-timeout 5 --max-time 20 https://epc-mc.eu/download/epcdlde/epccall.txt -o $DOWNLOAD || {\
-    echo "ERROR! Download of member data failed. Aborting."
+    echo "ERROR! Download of member data file $WEBFILE failed. Aborting."
     rm -f $DOWNLOAD
     exit 1
 }
@@ -23,7 +23,7 @@ fi
 mv $DOWNLOAD $WEBFILE
 
 if [ ! -f $WEBFILE ] || [ $(stat -c%s $WEBFILE 2>/dev/null) -lt 1000 ]; then
-    echo "ERROR! Download of member data failed. Aborting."
+    echo "ERROR! Download of member data file $WEBFILE failed. Aborting."
     rm -f $WEBFILE
     exit 1
 fi

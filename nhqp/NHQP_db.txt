@@ -1,6 +1,6 @@
 # New Hampshire QSO Party prefill database
 # Based on data from https://supercheckhistory.com/
-# Last updated 2026-12-23
+# Last updated 2026-12-24
 AA0AC=MN
 AA0AI=IA
 AA0AO=MN
@@ -3501,6 +3501,7 @@ K8DE=MI
 K8DGY=MI
 K8DJC=OH
 K8DO=MI
+K8DOJ=OH
 K8DSS=MI
 K8DV=OH
 K8DX=OH
@@ -6232,6 +6233,7 @@ KI5ZLF=TX
 KI5ZND=AR
 KI6CG=CA
 KI6CK=CA
+KI6DPT=NE
 KI6DY/0=KS
 KI6DY=OH
 KI6FF=CA

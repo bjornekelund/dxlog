@@ -1,6 +1,6 @@
 # North Carolina QSO Party prefill database
 # Based on data from https://supercheckhistory.com/
-# Last updated 2026-12-23
+# Last updated 2026-12-24
 AA0AC=MN
 AA0AI=IA
 AA0AO=MN
@@ -690,6 +690,7 @@ AD8Y=OH
 AD9CA=IL
 AD9EA=IN
 AD9I=IL
+AD9IA=IN
 AD9T=IN
 AE0A=SD
 AE0BC=MN

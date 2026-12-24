@@ -1,6 +1,6 @@
 # New Jersey QSO Party prefill database
 # Based on data from https://supercheckhistory.com/
-# Last updated 2026-12-23
+# Last updated 2026-12-24
 AA0AC=MN
 AA0AI=IA
 AA0AJ=MN
@@ -129,7 +129,6 @@ AA4NU=TN
 AA4P=GA
 AA4Q=AZ
 AA4R=NC
-AA4RO=TN
 AA4RX=FL
 AA4SD=SC
 AA4SS=VA
@@ -5430,7 +5429,7 @@ KD8VRX=OH
 KD8VTT=MI
 KD8VUX=OH
 KD8W=OH
-KD8YNG=OH
+KD8YNG=IN
 KD8YWF=WV
 KD8ZEQ=MI
 KD8ZJO=OH

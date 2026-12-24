@@ -1,6 +1,6 @@
 # New York QSO Party prefill database
 # Based on data from https://supercheckhistory.com/
-# Last updated 2026-12-23
+# Last updated 2026-12-24
 AA0AC=MN
 AA0AI=IA
 AA0AO=MN
@@ -6885,6 +6885,7 @@ KI5ZSA=LA
 KI5ZUT=TX
 KI6CG=CA
 KI6CK=CA
+KI6DPT=NE
 KI6DY/0=KS
 KI6DY=OH
 KI6EAB=CA
@@ -11378,6 +11379,7 @@ NU4Y=FL
 NU5A=TX
 NU5C=AR
 NU5O=TN
+NU6E=OR
 NU6I=CA
 NU6N=CA
 NU6O=CA
@@ -14378,6 +14380,7 @@ W9AKX=FL
 W9AMX=IL
 W9ARO=FL
 W9AS=IL
+W9ATE=WI
 W9AU=IN
 W9AV=WI
 W9AVM=WI

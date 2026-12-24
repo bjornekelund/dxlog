@@ -150,7 +150,6 @@ DJ5MO,Jelmer
 DJ5MW,Fred
 DR0W,Fred
 DJ5MY,Harald
-DJ5TT,Gerd
 DJ6RN,Eckhard
 DJ6TB,Tom
 DJ7EO,Markus
@@ -293,6 +292,7 @@ DL2PR,Peter
 DL2QT,Heinz
 DN2MQT,Heinz
 DL2RMC,Thomas
+9J2FI,Thomas
 A65CW,Thomas
 DL2SKY,Stefan
 DL2VFR,Enrico
@@ -302,6 +302,8 @@ DL2ZA,Hans
 DL2ZAV,Udo
 DL3ABL,Andrea
 DL3BPC,Ron
+DU3T,Ron
+DZ3T,Ron
 DL3DW,Daniel
 DL3DXX,Dietmar
 DL3JAN,Jan

@@ -1,6 +1,6 @@
 # Montana QSO Party prefill database
 # Based on data from https://supercheckhistory.com/
-# Last updated 2026-12-23
+# Last updated 2026-12-24
 AA0A=STL
 AA0AC=MN
 AA0AI=IA
@@ -251,6 +251,7 @@ AD8MP=MI
 AD8WA=MI
 AD9BK=IL
 AD9CA=IL
+AD9IA=IN
 AE0A=SD
 AE0DC=LCN
 AE0DX=IA
@@ -3825,7 +3826,6 @@ N8JAA=WV
 N8JEE=OH
 N8KH=FL
 N8KP=MI
-N8KR=IN
 N8KS=FL
 N8LJ=MI
 N8LLP=MI
@@ -4085,6 +4085,7 @@ NM2R=NY
 NM3A=PA
 NM4AA=FL
 NM5BG=NM
+NM5DX=NM
 NM5M=TX
 NM5S=NM
 NM5Z=MS

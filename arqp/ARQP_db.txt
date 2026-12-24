@@ -1,6 +1,6 @@
 # Arkansas QSO Party prefill database
 # Based on data from https://supercheckhistory.com/
-# Last updated 2026-12-23
+# Last updated 2026-12-24
 AA0AC=MN
 AA0AI=IA
 AA0AO=MN
@@ -881,6 +881,7 @@ K8BTU=OH
 K8BZ=MI
 K8CW=OH
 K8CX=OH
+K8DFD=MI
 K8DJR=MI
 K8DP=MI
 K8DU=MI
@@ -2559,7 +2560,6 @@ N8II=WV
 N8JAA=WV
 N8KH=FL
 N8KP=MI
-N8KR=IN
 N8KS=FL
 N8LJ=MI
 N8LLP=MI
