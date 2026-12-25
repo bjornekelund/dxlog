@@ -1,6 +1,6 @@
 # RCWC members prefill database based on data from https://rcwc.ru/?do=members
-# Contains members up to #1533
-# Last updated 2026-12-23
+# Contains members up to #1534
+# Last updated 2026-12-25
 4L1MA=CM919
 4L3T=CM919
 4L6QC=CM271
@@ -115,6 +115,7 @@ E77CW=CM950
 EA1AOQ=CM1249
 EA1DP=CM1340
 EA1DR=CM904
+EA3IPU=CM1534
 EA3NO=CM73
 EA4M=CM1300
 EA5/RV2A=CM320
