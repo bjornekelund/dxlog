@@ -1,6 +1,6 @@
 !!Order!!, Call, Name, Exch1, UserText,
-# Last edit,2026-10-13
-# Last number listed 318 PA0KVA
+# Last edit,2026-12-14
+# Last number listed 327 KE5AKL
 # NTC_QP
 # Original file from Club list via VE2FK
 # Send any info, corrections direct to pa3hen@gmail.com	
@@ -9,7 +9,7 @@
 
 
 2E0YEM,Alan,NM,
-5X8C,Anton,154,(ON6NL)  Entebbe Uganda
+5X8C,Anton,154,(ON6NL) Entebbe Uganda
 9A1AA,Ivo,37,
 9A3SM,Mato,136,
 AA2CW,Phil,251,
@@ -19,6 +19,7 @@ AL3T,Veit,286,
 CT7AUP,David,118,
 CT7BTL,Enno,40, 
 DC8ED,Karl,77,
+DD7CW,Mario,321,
 DF0VK,Bert,235,
 DF1XC,Doc,279,
 DF7DJ,Bert,235,
@@ -41,6 +42,7 @@ DK8KK,Karl,79,
 DK8RE,Hans,199,
 DK9HE,Andy,89,
 DL0BRA,Hans,199,(DK8RE)
+DL0SLW,Club,319,AGCW Club station
 DL1DXL,Lothar,72,
 DL1JDQ,Stan,193,
 DL1LAF,Joachim,58,
@@ -71,7 +73,7 @@ DP4E,Ralf,125,(DL4YR)
 DA0CAT,Micha,83,
 DU1/PG5V,Ger,212,
 E79D,Dal,307,
-EA1ARW,Luis,75,
+EC1M,Luis,75,(ex. EA1ARW)
 EA1IQ,Xesus,68,
 EA3NO,LLuis,69,
 EA5FID,Juan,67,
@@ -138,6 +140,7 @@ K5QR,Andy,109,(TX)
 K7KYR,Jos,280,
 KA1ULN,Niece,258,(MA)
 KD2ECB,Tilio,263,(IU3BRO)
+KE5AKL,Mike,327,(NM)
 KF0CR,Luc,98,
 KQ4MHE, Mike,310,
 LA0HY,Memo,NM,
@@ -156,6 +159,7 @@ N1GKE,Myrt,206,(RI)
 N2JJS,Gio,103, 
 N4WEN,Carl,135,
 NK2Y,Jay,299,
+NN1RR,Mario,321,(DD7CW)
 OE3JRC,Hans,14,
 OE5ESR,ERIK,NM,
 OE6FYG,Herbert,134,
@@ -246,6 +250,7 @@ PA2PCH,Ad,170,
 PA2PWM,Paul,244,
 PA2REH,Eric,194,
 PA2RG,Roel,13, 
+PA2RU,Rene,323,
 PA2SQ,Simon,71,
 PA2WLE, Bert,239,
 PA2V,Peter,129,
@@ -272,6 +277,7 @@ PA3EEG,Ruud,5,
 PA3EQN,Peter,101,
 PA3EYM,Gert,90,
 PA3FOE,Cor,82,
+PA3FRC,Frank,NM,
 PA3FTP,Louis,28,
 PA3FYE,Jacob,55,
 PA3GBK,Aeilko,130,
@@ -287,6 +293,7 @@ PA3HK,Henry,126,
 PA3JD,Joop,112,
 PA3KL,Kees,NM
 PA3MM,Jan,293,
+PA3MVE,Maurice,325,
 PA3PKO,Peter,201,
 PA3Y,Nico,19,
 PA4HJB,Hans,292,
@@ -302,6 +309,8 @@ PA5KT,Henk,56,
 PA5MI,Mike,204,
 PA5OES,Andre,78,
 PA5PEX,Pim,315,
+PA5T,Peter,NM,
+PA5WT,Kees,326,
 PA5Z,Kees,93,
 PA6F,Andre,78,
 PA6FBE,Peter,243,(PA0PJE)
@@ -330,10 +339,11 @@ PD0JMH,Jos,117,
 PD0SOT,Edwin,15,
 PD0WLM,William,25,
 PD1RDY,Ruud,224,
-PD4EMI,Emiel,285,
+PD2PD,Emiel,285,
 PD4LR,Lub,290,
 PD5N,Eric,179,
 PD7FCC,Frans,218,
+PD7MA,Jan,324,
 PD7Q,Jacob,178,
 PD8GZ,Gerrit,246,
 PD8MD,Anthonie,268,
@@ -348,6 +358,7 @@ PE1RCT,Andreas,122,
 PE2A,Frank,21,
 PE2V,Vincent,252,
 PE2JB,Jaco,188,
+PE3T,Wil,322,
 PE4BAS,Bas,284,
 PE4KH,Koos,165,
 PE6Q,Ad,121,
@@ -379,6 +390,7 @@ SM6OEF,Ben,274,(also SC6O)
 SM7GVF,Kjell,298,9Also SM7T)
 SM7T,Kjell,298,(also SM7GVF)
 SO5CW,Fabian,99,
+SP5DNA,Pawel,320,
 SP7N,Piotr,111,
 SP7OGP,Piotr,111, 
 SP9BRP,Jan,202,
@@ -390,11 +402,10 @@ SV2SKD,Panos,228,
 SV9RPE,Dick,210,
 SV9RNG,Pol,42,
 UA6AX,Yuri,174,
-UR3AMP,Mike,204,(PD5MI)
+UR3AMP,Mike,204,(PA5MI)
 US3LX,Len,301,
 V31HE,Andreas,89,
-VE2FK,Dub,180,
-W4WEN,Carl,135,
+VE2FK,Dub,180,(QC)
 WA3AAN,Grant,216,(PA)
 WG5ZV,Chris,213,(G5ZV)
 WZ4M,Tom,149,

@@ -204,7 +204,7 @@ BEGIN {
     {
       printf("%s=%s;%s\n", call, name, id);
 
-      if (int(id) > max_member)
+      if (int(id + 0.0) > max_member)
         max_member = int(id);
 
       if (length(name) > length(longest_name))
