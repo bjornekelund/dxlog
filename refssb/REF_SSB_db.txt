@@ -1,6 +1,6 @@
 # REF SSB Contest prefill database
 # Based on data from https://supercheckhistory.com/
-# Last updated 2026-12-24
+# Last updated 2026-12-29
 F1AAE=14
 F1AAG=75
 F1AAK=60
@@ -4375,7 +4375,7 @@ F4FQT=29
 F4FQV=56
 F4FQW=57
 F4FQY=81
-F4FQZ=77
+F4FQZ=89
 F4FRC=69
 F4FRD=34
 F4FRF=69

@@ -1,6 +1,6 @@
 # Ham Spirit Contest prefill database
 # Based on data from https://supercheckhistory.com/
-# Last updated 2026-12-23
+# Last updated 2026-12-29
 2E0CVN=27IO
 2E0GKW=27IO
 2E0KKH=27JO
@@ -1831,7 +1831,6 @@ UA9XO=20LP
 UA9XX=20LP
 UB0A=32NO
 UB0ABG=32NO
-UB0AKK=31NO
 UB1AHY=29KP
 UB2F=29KO
 UB3A=29KO

@@ -1,6 +1,6 @@
 # ARI DX prefill database
 # Based on data from https://supercheckhistory.com/
-# Last updated 2026-12-23
+# Last updated 2026-12-29
 4U9A=BR
 I0GIA=PG
 I0GOJ=RM
@@ -544,6 +544,7 @@ IQ7YU=BA
 IQ8CS=CS
 IQ8LR=CZ
 IQ8NA=NA
+IQ8SN=CZ
 IQ8UC=NA
 IQ9MY=ME
 IQ9SR=ME

@@ -1,6 +1,6 @@
 # Japan International DX Contest prefill database
 # Based on data from https://supercheckhistory.com/
-# Last updated 2026-12-23
+# Last updated 2026-12-29
 7J1ABD/1=11
 7J1ABD=10
 7J1ADJ=47
@@ -18061,7 +18061,7 @@ JL2VZJ=18
 JL2WNA=20
 JL2XMW/2=20
 JL2XMW=20
-JL3AMK=25
+JL3AMK=27
 JL3APM=24
 JL3AVR=25
 JL3AYP=25
@@ -22672,7 +22672,7 @@ JR4PUR/1=10
 JR4PUR=35
 JR4QE/1=11
 JR4QED/1=12
-JR4QED=11
+JR4QED=35
 JR4QPD/4=34
 JR4QZH=35
 JR4QZT=35

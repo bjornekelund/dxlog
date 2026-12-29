@@ -1,6 +1,6 @@
 # North Dakota QSO Party prefill database
 # Based on data from https://supercheckhistory.com/
-# Last updated 2026-12-23
+# Last updated 2026-12-29
 AA0AC=MN
 AA0AI=IA
 AA0AO=MN
@@ -1198,7 +1198,6 @@ KD0ZV=IA
 KD0ZYL=MN
 KD1MC=ME
 KD1OW=ME
-KD2BBC=NY
 KD2CWA=NY
 KD2FSS=AZ
 KD2KEH=NY
@@ -2218,7 +2217,6 @@ N7AGP=MT
 N7AME=WA
 N7AME=WA
 N7CW=AZ
-N7DBI=ID
 N7DSX=AZ
 N7DX=WA
 N7EPD=WA
@@ -3360,7 +3358,6 @@ WI0O=MN
 WI2A=NY
 WI2X=NJ
 WI3W=PA
-WI6NG=CA
 WI6NG=CA
 WI6X=CA
 WI7J=UT

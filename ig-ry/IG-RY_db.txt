@@ -1,6 +1,6 @@
 # Prefill database for IG-RY, SCC RTTY and RTTYops WW DX contests
 # Based on data from https://supercheckhistory.com/
-# Last updated 2026-11-19
+# Last updated 2026-12-29
 2E0CEY=2010
 2E0CVN=2007
 2E0GBC=2006
@@ -2153,7 +2153,6 @@ KA2D=1978
 KA2F=1976
 KA3CRC=1979
 KA3DCO=1979
-KA3YGL=1991
 KA4JAM=2022
 KA4KOE=1979
 KA4NWS=1967

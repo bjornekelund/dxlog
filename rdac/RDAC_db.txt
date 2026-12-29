@@ -1,6 +1,6 @@
 # RDA Contest prefill database
 # Based on data from https://supercheckhistory.com/
-# Last updated 2026-12-23
+# Last updated 2026-12-29
 R0AA=KK08
 R0AAP=KK70
 R0AB=KK24
@@ -44,6 +44,7 @@ R0RD=IR26
 R0RG/P=IR50
 R0RG=IR55
 R0SBI=IR26
+R0SCV=IR20
 R0SR=IR26
 R0TU=IR46
 R0TV=IR25
@@ -2645,7 +2646,6 @@ UD6M=RO24
 UD6X=KB01
 UD7G=ST19
 UD7K=RK20
-UD7R=SE04
 UD8A=CB23
 UD8F=PM14
 UD8V=KE23
