@@ -33,15 +33,13 @@ rm -f $XDTFILE
 curl -sS https://www.bavarian-contest-club.de/data/$XDTFILE -O
 
 if [ ! -s $XDTFILE ]; then
-  echo "ERROR! Download of member roster failed. Aborting."
+  echo "ERROR! Download of $XDTFILE failed. Aborting."
   exit 1
 else
-  echo Downloaded $XDTFILE
   iconv -f ISO-8859-1 -t UTF-8 $XDTFILE -o $XDTFILE
   unix2dos -q $XDTFILE
+  echo Downloaded $XDTFILE
   ../_xdt/upload.sh $XDTFILE
-  echo Created $XDTFILE
 fi
-
 
 exit 0

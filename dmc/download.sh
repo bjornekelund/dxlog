@@ -20,8 +20,8 @@ else
   mv $DOWNLOAD $MEMFILE
 
   gawk -f dmc.awk $MEMFILE > $DBFILE
-  echo Downloaded $DBFILE
   unix2dos -q $DBFILE
+  echo Downloaded $DBFILE
  
   ../_helpers/copytosourcetree.sh $DBFILE
   ../_helpers/uploaddb.sh $DBFILE
