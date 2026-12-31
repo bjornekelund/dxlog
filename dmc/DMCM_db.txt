@@ -1,4 +1,4 @@
-# Digital Modes Club member database
+# Digital Modes Club members database
 # Last updated 2026-12-31
 1B1AB=M
 2D0YLX=M
@@ -8563,6 +8563,7 @@ UB6LIJ=M
 UB6LOA=M
 UB8AER=M
 UB8KAA=M
+UB8QCB=M
 UB8SII=M
 UB9AAJ=M
 UB9CAC=M

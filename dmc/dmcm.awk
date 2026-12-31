@@ -1,15 +1,14 @@
 BEGIN {
-  printf("# Digital Modes Club member database\n");
+  printf("# Digital Modes Club members database\n");
   printf("# Last updated %s\n", strftime("%Y-%m-%d"));
   call = 0;
 }
 {
-  if ($call ~ /^[0-9A-Z]/ && linex[$call] == "")
+  if (IsValidCall($call))
   {
       printf("%s=M\n", $call);
-      lines[$call] = $0;
   }
-  else if ($0 !~ /^(!|#|$)/)
+  else if ($0 !~ /^(#|$)/)
   {
     printf("Ignored: \"%s\"\n", $0) > "/dev/stderr";
   }

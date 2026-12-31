@@ -52,7 +52,7 @@ BEGIN {
   }
   else if ($0 !~ /^(#|!|[A-Za-z]|$)/ && $0 !~ /SWL/)
   {
-      printf("ignored: \"%s\"\n", $0) > "/dev/stderr";
+      printf("Ignored: \"%s\"\n", $0) > "/dev/stderr";
   }
 }
 END {

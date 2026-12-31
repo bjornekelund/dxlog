@@ -18,7 +18,7 @@ BEGIN {
   {
     printf("Problem category: \"%s\"\n", $0) > "/dev/stderr";
   }
-  else if (IsUScall($call) && $call !~ /\/V[EYO][0-9]$/)
+  else if (IsUScall($call))
   {
     if ($sect ~ /^(AK|AL|AR|AZ|CO|CT|DE|EB|EMA|ENY|EPA|EWA|GA|IA|ID|IL|IN|KS|KY|LA|LAX|MDC|ME|MI|MN|MO|MS|MT|NC|ND|NE|NFL|NH|NLI|NM|NNJ|NNY|NTX|NV|OH|OK|OR|ORG|PAC|PR|RI|SB|SC|SCV|SD|SDG|SF|SFL|SJV|SNJ|STX|SV|TN|UT|VA|VI|VT|WCF|WI|WMA|WNY|WPA|WTX|WV|WWA|WY)$/)
     {
@@ -34,7 +34,8 @@ BEGIN {
   {
     if ($sect == "GTA") $sect = "GH";
     if ($sect == "NT") $sect = "TER";
-    if ($sect ~ /^(AB|BC|GH|MB|NB|NL|NS|ONE|ONN|ONS|PE|QC|SK|TER)$/)
+    if ($sect == "MAR") $sect = "";
+    if ($sect ~ /^(|AB|BC|GH|MB|NB|NL|NS|ONE|ONN|ONS|PE|QC|SK|TER)$/)
     {
       printf("%s=%s;%s\n", $call, $exch, $sect);
       line[$call] = $0;

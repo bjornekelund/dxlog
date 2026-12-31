@@ -39,7 +39,6 @@ VE4XT,Kelly,ELM,Edmonton Manning
 VE4YL,Dave,WSC,Winnipeg South Centre
 VE5CPU,Bart,RGQ,Regina Qu'Appelle
 VE5GC,Gray,SOU,Souris - Moose Mountain
-VE5KS,John,CYP,
 VE5MX,Todd,SOU,Souris - Moose Mountain
 VE5SF,Sam,RGW,Regina Wascana
 VE5TJW,Trent,RGQ,Regina Qu'Appelle
@@ -60,10 +59,6 @@ VE6FT,Hubert,PRK,
 VE6GTX,Claude,FTH,Ft. McMurray - Cold Lake
 VE6JF,Jim,CNH,Calgary Nose Hill
 VE6JY,Don,LAK,Lakeland
-VE6KS,,,
-VE6LB,Gerry,,
-VE6LRR,Lindsay,CRR,
-VE6MCL,Mark,,
 VE6PR,Doug,AIR,
 VE6RST,Max,EDW,Edmonton Wetaskiwin
 VE6SV,Gord,SPK,Sherwood Park Saskatchewan

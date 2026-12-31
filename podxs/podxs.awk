@@ -12,7 +12,7 @@ BEGIN {
     max = $1 > max ? $1 : max;
     printf("%s=%s\n", $2, $1);
   }
-  else if ($0 !~ /^(!|#|$)/ && $1 != "nr")
+  else if ($0 !~ /^(!|#|$)/ && $1 !~ /^(nr|)$/)
   {
     printf("Ignored: \"%s\"\n", $0) > "/dev/stderr";
   }

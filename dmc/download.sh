@@ -4,6 +4,7 @@ CDBFILE=DMCC_db.txt
 MEMFILE=dmc-members.txt
 CLUBFILE=dmc-stations.txt
 DOWNLOAD=.downloaded
+HELPERS=../_helpers/helpers.awk
 
 curl -s https://digitalmodes.club/$MEMFILE -o $DOWNLOAD
 
@@ -17,7 +18,7 @@ else
     rm $DOWNLOAD
   else
     mv $DOWNLOAD $MEMFILE
-    gawk -f dmcm.awk $MEMFILE > $MDBFILE
+    gawk -f $HELPERS -f dmcm.awk $MEMFILE > $MDBFILE
     unix2dos -q $MDBFILE
     echo Downloaded $MDBFILE
     ../_helpers/copytosourcetree.sh $MDBFILE
@@ -37,7 +38,7 @@ else
     rm $DOWNLOAD
   else
     mv $DOWNLOAD $CLUBFILE
-    gawk -f dmcc.awk $CLUBFILE > $CDBFILE
+    gawk -f $HELPERS -f dmcc.awk $CLUBFILE > $CDBFILE
     unix2dos -q $CDBFILE
     echo Downloaded $CDBFILE
     ../_helpers/copytosourcetree.sh $CDBFILE

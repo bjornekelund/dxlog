@@ -1,7 +1,7 @@
 # PODXS 070 members prefill database
 # Based on data from https://www.podxs070.com/member-files
-# Contains members up to #3076
-# Last updated 2026-12-08
+# Contains members up to #3077
+# Last updated 2026-12-31
 2E0DKH=2261
 2E0GBK=1870
 2E0HPI=2118
@@ -1630,6 +1630,7 @@ N0OKS=152
 N0RQ=553
 N0RSN=2452
 N0STN=2729
+N0TU=3077
 N0TUN=799
 N0TXW=2835
 N0VPL=589

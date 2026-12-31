@@ -1,4 +1,4 @@
-# Digital Modes Club club station database
+# Digital Modes Club stations database
 # Last updated 2026-12-31
 GM1DMC=C
 G1DMC=C
