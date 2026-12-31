@@ -1,6 +1,6 @@
 # South Dakota QSO Party prefill database
 # Based on data from https://supercheckhistory.com/
-# Last updated 2026-12-29
+# Last updated 2026-12-31
 AA0AC=MN
 AA0AI=IA
 AA0AO=MN
@@ -4683,6 +4683,7 @@ KB7ZZ=NC
 KB8AQ=TX
 KB8BSW=MI
 KB8DEU=MI
+KB8DWE=MI
 KB8DX=WV
 KB8ECG=MI
 KB8ERA=WV
@@ -6421,6 +6422,7 @@ KJ4LEN=FL
 KJ4LTA=AL
 KJ4M=AL
 KJ4ND=KY
+KJ4NKL=FL
 KJ4OAP=VA
 KJ4QF=VA
 KJ4RR=FL

@@ -1,6 +1,6 @@
 # South Carolina QSO Party prefill database
 # Based on data from https://supercheckhistory.com/
-# Last updated 2026-12-29
+# Last updated 2026-12-31
 AA0AC=MN
 AA0AI=IA
 AA0AO=MN
@@ -12020,7 +12020,6 @@ W3RE=PA
 W3RGA=PA
 W3RJ=PA
 W3RJA=PA
-W3RJP=PA
 W3RLO=IN
 W3RMS=PA
 W3ROW=MD
@@ -13771,7 +13770,6 @@ W9GI=MI
 W9GIG=IL
 W9GM=WI
 W9GNW=VA
-W9GQK=IL
 W9GRR=IN
 W9GT=IN
 W9GTA=IN

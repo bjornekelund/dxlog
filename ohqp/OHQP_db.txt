@@ -1,6 +1,6 @@
 # Ohio QSO Party prefill database
 # Based on data from https://supercheckhistory.com/
-# Last updated 2026-12-29
+# Last updated 2026-12-31
 AA0AC=MN
 AA0AI=IA
 AA0AO=MN
@@ -3660,7 +3660,6 @@ W2HDI=VT
 W2IKN=NC
 W2IOC=VT
 W2JCT=NY
-W2JEK=NJ
 W2JLD=NY
 W2JSJ=PA
 W2JV=NY
@@ -3848,6 +3847,7 @@ W4RJF=NC
 W4RJJ=AL
 W4RN=VA
 W4SDX=TN
+W4SFZ=TX
 W4SIG=NY
 W4SO=FL
 W4SPR=FL

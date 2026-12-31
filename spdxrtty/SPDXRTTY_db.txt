@@ -1,6 +1,6 @@
 # SP DX RTTY Contest prefill database
 # Based on data from https://supercheckhistory.com/
-# Last updated 2026-12-23
+# Last updated 2026-12-31
 3Z0A=ZE
 3Z0R=PE
 3Z0X=OG
@@ -3787,6 +3787,7 @@ SQ3MKW=GZ
 SQ3MU=GP
 SQ3MVC=NN
 SQ3MVE=SR
+SQ3MZ=PO
 SQ3MZM=GP
 SQ3MZS=KD
 SQ3MZU=NG

@@ -1,7 +1,7 @@
 # AGCW members prefill database
 # Based on official member roster at www.agcw.de
-# Contains members up to #4524
-# Last updated 2026-12-29
+# Contains members up to #4525
+# Last updated 2026-12-31
 3A2LF=2048
 3A2LV=2064
 3A2LW=2065
@@ -81,7 +81,6 @@ DC3SHL=3814
 DC4LV=1236
 DC4OT=3261
 DC4SB=4482
-DC5FN=4110
 DC5GD=4402
 DC6MT=4267
 DC7BTS=3413
@@ -99,6 +98,7 @@ DD4WK=3806
 DD5AM=3815
 DD5CF=4404
 DD5KG=4066
+DD5OO=4525
 DD5XX=4103
 DD6DO=4161
 DD7CW=3787

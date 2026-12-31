@@ -1,7 +1,7 @@
 # ICWS Medium Speed Test prefill database
 # Based on data from https://supercheckhistory.com/
 # Longest name is "FRANCESCO" with 9 characters
-# Last updated 2026-12-29
+# Last updated 2026-12-31
 2E0DCW=GERALD
 2E0IIV=STEVE
 2E0OBO=BOB
@@ -304,6 +304,7 @@ AC9VC=MARK
 AD0AB=JIM
 AD0BI=LAR
 AD0DX=RON
+AD0IM=KEV
 AD0IU=ROB
 AD0IV=KEVIN
 AD0K=DON
@@ -3724,6 +3725,7 @@ KQ1I=BILL
 KQ1O=SANTI
 KQ1RP=SCOTT
 KQ1S=BILL
+KQ2N=GARY
 KQ3H=TONY
 KQ3Q=LIDI
 KQ4AAR=IKE

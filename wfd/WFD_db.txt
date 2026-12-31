@@ -1,6 +1,6 @@
 # Winter Field Day prefill database
 # Based on data from https://supercheckhistory.com/
-# Last updated 2026-12-29
+# Last updated 2026-12-31
 6Y5PW=1H;DX
 AA0AJ=1H;MN
 AA0AM=1M;IA
@@ -4205,6 +4205,7 @@ N8UC=1H;MI
 N8UOA=1H;WV
 N8URE=1H;MDC
 N8UZF=1H;OH
+N8VFR=1H;WV
 N8VLC=1H;MI
 N8VOX=1H;MI
 N8VU=1H;GA

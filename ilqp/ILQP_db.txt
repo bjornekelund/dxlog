@@ -1,6 +1,6 @@
 # Illinois QSO Party prefill database
 # Based on data from https://supercheckhistory.com/
-# Last updated 2026-12-29
+# Last updated 2026-12-31
 AA0AC=MN
 AA0AI=IA
 AA0AO=MN
@@ -4118,7 +4118,6 @@ W2GSP=VA
 W2HDI=VT
 W2IKN=NC
 W2IOC=NJ
-W2JEK=NJ
 W2JLD=NY
 W2JV=NY
 W2KGO=IA

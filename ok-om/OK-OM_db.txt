@@ -1,6 +1,6 @@
 # OK-OM DX prefill database
 # Based on data from https://supercheckhistory.com/
-# Last updated 2026-12-29
+# Last updated 2026-12-31
 OK1A=DPM
 OK1AAI=FHK
 OK1ABA=FHK
@@ -2493,7 +2493,6 @@ OL3T=BPV
 OL3W=GVY
 OL3X=BPB
 OL3Z=APD
-OL40QRP=BPV
 OL4A=EMO
 OL4ACF=ELO
 OL4N=ETE

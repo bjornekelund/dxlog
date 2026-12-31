@@ -1,6 +1,6 @@
 # Hawaii QSO Party prefill database
 # Based on data from https://supercheckhistory.com/
-# Last updated 2026-12-29
+# Last updated 2026-12-31
 AA0AC=MN
 AA0AI=IA
 AA0AJ=MN
@@ -101,6 +101,7 @@ AB6A=CA
 AB7LW=AZ
 AB7MP=WA
 AB7R=ID
+AB8KP=MI
 AB8KT=OH
 AB8OU=OH
 AB8PS=MI
@@ -3540,7 +3541,6 @@ W3OU=MD
 W3RE=PA
 W3RGA=PA
 W3RJ=PA
-W3RJP=PA
 W3RZ=TX
 W3SA=NC
 W3SD=PA

@@ -1,6 +1,6 @@
 # Colorado QSO Party prefill database
 # Based on data from https://supercheckhistory.com/
-# Last updated 2026-12-29
+# Last updated 2026-12-31
 AA0AC=MN
 AA0AI=IA
 AA0AJ=MN
@@ -4665,6 +4665,7 @@ KB7ZZ=NC
 KB8AQ=TX
 KB8BSW=MI
 KB8DEU=MI
+KB8DWE=MI
 KB8DX=WV
 KB8ECG=MI
 KB8ERA=WV

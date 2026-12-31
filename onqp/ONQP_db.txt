@@ -1,6 +1,6 @@
 # Ontario QSO Party prefill database
 # Based on data from https://supercheckhistory.com/
-# Last updated 2026-12-29
+# Last updated 2026-12-31
 AA0AC=MN
 AA0AI=IA
 AA0AO=MN
@@ -105,6 +105,7 @@ AB5ZA/7=MT
 AB7LW=AZ
 AB7R=ID
 AB8DF=MI
+AB8KP=MI
 AB8KT=OH
 AB8OU=OH
 AB8PS=MI
@@ -4595,6 +4596,7 @@ WA5DTK=TX
 WA5FWC=TX
 WA5LFD=TX
 WA5LXS=TX
+WA5MS=TX
 WA5OBV=OK
 WA5SNL=TX
 WA5SOG=AR

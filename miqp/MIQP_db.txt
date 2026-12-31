@@ -1,6 +1,6 @@
 # Michigan QSO Party prefill database
 # Based on data from https://supercheckhistory.com/
-# Last updated 2026-12-29
+# Last updated 2026-12-31
 AA0AC=MN
 AA0AI=IA
 AA0AO=MN
@@ -115,6 +115,7 @@ AB7LW=AZ
 AB7R=ID
 AB8CI=VA
 AB8DF=OAKL
+AB8KP=IONI
 AB8KT=OH
 AB8OU=OH
 AB8SF=ALLE
@@ -4094,6 +4095,7 @@ WA5IEX=TX
 WA5JMZ=TX
 WA5LFD=TX
 WA5LXS=TX
+WA5MS=TX
 WA5OBV=OK
 WA5PFJ=TX
 WA5SOG=AR

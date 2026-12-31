@@ -1,6 +1,6 @@
 # SP DX Contest prefill database
 # Based on data from https://supercheckhistory.com/
-# Last updated 2026-12-29
+# Last updated 2026-12-31
 3Z0A=Z
 3Z0R=K
 3Z0X=R
@@ -3801,6 +3801,7 @@ SQ3MKW=W
 SQ3MU=B
 SQ3MVC=W
 SQ3MVE=W
+SQ3MZ=W
 SQ3MZM=B
 SQ3MZS=B
 SQ3MZU=B

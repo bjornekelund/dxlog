@@ -1,6 +1,6 @@
 # UKEI DX Contest prefill database
 # Based on data from https://supercheckhistory.com/
-# Last updated 2026-12-29
+# Last updated 2026-12-31
 2D0YLX=IM
 2E0AOZ=WF
 2E0AUU=CM
@@ -2043,6 +2043,7 @@ MW0LKX=LD
 MW0TBI=CF
 MW0UAA=LD
 MW0UPH=LL
+MW0USK=NP
 MW0VRQ=CF
 MW0YVK=NP
 MW0ZZK=CH

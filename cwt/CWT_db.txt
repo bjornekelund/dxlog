@@ -2,7 +2,7 @@
 # Based on data from https://supercheckhistory.com/
 # Longest name is "CHRISTINE" with 9 characters
 # Contains members up to #4063
-# Last updated 2026-12-29
+# Last updated 2026-12-31
 2E0DCW=GERALD;G
 2E0IER=BRIAN;3702
 2E0ISD=IAN;G
@@ -3790,7 +3790,7 @@ LZ3AW=TOTI;3674
 LZ3ND=NICK;LZ
 LZ3ZZ=ALEKO;LZ
 LZ4YJ=ROSENH;LZ
-LZ55ZF=GOSHO;2824
+LZ55ZF=BOSHO;LZ
 LZ5DB=MILEN;LZ
 LZ5DI=DAVE;LZ
 LZ5GB=EUGEN;LZ
