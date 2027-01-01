@@ -30,7 +30,7 @@ fi
 
 echo Downloaded $WEBFILE, parsing...
 dos2unix -q $WEBFILE
-gawk -f $HELPERS -f epc.awk $WEBFILE | sort | sed 's/^#0. /# /g' > $OUTFILE
+gawk -f $HELPERS -f download.awk $WEBFILE | sort | sed 's/^#0. /# /g' > $OUTFILE
 echo Created $OUTFILE
 unix2dos -q $OUTFILE
 

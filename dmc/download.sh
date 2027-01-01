@@ -18,7 +18,7 @@ else
     rm $DOWNLOAD
   else
     mv $DOWNLOAD $MEMFILE
-    gawk -f $HELPERS -f dmcm.awk $MEMFILE > $MDBFILE
+    gawk -f $HELPERS -f downloadm.awk $MEMFILE > $MDBFILE
     unix2dos -q $MDBFILE
     echo Downloaded $MDBFILE
     ../_helpers/copytosourcetree.sh $MDBFILE
@@ -38,7 +38,7 @@ else
     rm $DOWNLOAD
   else
     mv $DOWNLOAD $CLUBFILE
-    gawk -f $HELPERS -f dmcc.awk $CLUBFILE > $CDBFILE
+    gawk -f $HELPERS -f downloadc.awk $CLUBFILE > $CDBFILE
     unix2dos -q $CDBFILE
     echo Downloaded $CDBFILE
     ../_helpers/copytosourcetree.sh $CDBFILE

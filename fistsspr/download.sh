@@ -28,7 +28,7 @@ else
 
   echo Parsing $WEBFILE
  
-  cat $WEBFILE | gawk -f fistsspr.awk | sort | sed 's/^#0. /# /g' > $OUTFILE
+  cat $WEBFILE | gawk -f download.awk | sort | sed 's/^#0. /# /g' > $OUTFILE
 
   unix2dos -q $OUTFILE
   echo Created $OUTFILE

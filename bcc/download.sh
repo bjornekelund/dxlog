@@ -22,7 +22,7 @@ if [ ! -s $DOWNLOAD ]; then
   exit 1
 else
   mv $DOWNLOAD $WEBFILE
-  gawk -f $HELPERS -f bcc.awk $WEBFILE | sort | sed 's/^#0. /# /g' > $DBFILE
+  gawk -f $HELPERS -f download.awk $WEBFILE | sort | sed 's/^#0. /# /g' > $DBFILE
   unix2dos -q $DBFILE
   echo Downloaded $DBFILE 
   ../_helpers/copytosourcetree.sh $DBFILE

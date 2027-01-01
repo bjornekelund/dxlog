@@ -27,7 +27,7 @@ if [ ! -f $WEBFILE ] || [ $(stat -c%s $WEBFILE 2>/dev/null) -lt 100 ]; then
 else
     echo Downloaded $WEBFILE, parsing...
     dos2unix -q $WEBFILE
-    cat $WEBFILE | sed 's/Ø/0/g' | sed 's/ //g' | gawk -f agcw.awk | sort | sed 's/^#0. /# /g' > $OUTFILE
+    cat $WEBFILE | sed 's/Ø/0/g' | sed 's/ //g' | gawk -f download.awk | sort | sed 's/^#0. /# /g' > $OUTFILE
     echo Created $OUTFILE
     unix2dos -q $OUTFILE
     ../_helpers/copytosourcetree.sh $OUTFILE

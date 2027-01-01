@@ -26,7 +26,7 @@ fi
 mv $DOWNLOAD $WEBFILE
 echo Downloaded $WEBFILE
 dos2unix -q $WEBFILE
-sed 's/\"//g' $WEBFILE | gawk -f podxs.awk | sort | sed 's/#.. /# /g' > $OUTFILE
+sed 's/\"//g' $WEBFILE | gawk -f download.awk | sort | sed 's/#.. /# /g' > $OUTFILE
 unix2dos -q $OUTFILE
 echo Created $OUTFILE
 ../_helpers/copytosourcetree.sh $OUTFILE

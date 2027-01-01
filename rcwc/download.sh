@@ -30,7 +30,7 @@ mv $DOWNLOAD $WEBFILE
 echo Downloaded $WEBFILE, parsing...
 
 dos2unix -q $WEBFILE
-gawk -f rcwc.awk $WEBFILE | sort | sed 's/^\#0. /\# /g' > $OUTFILE
+gawk -f download.awk $WEBFILE | sort | sed 's/^\#0. /\# /g' > $OUTFILE
 
 unix2dos -q $OUTFILE
 echo Created $OUTFILE

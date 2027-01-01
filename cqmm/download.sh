@@ -38,7 +38,7 @@ else
     # Non-members are automatically prefilled
     gawk 'BEGIN{FS=","}{if($2~/^(NA|EU|AS|AF|OC|SA)[CQY]$/){print $0}}' $REFFILE >> $COMBINED
 
-    gawk -f $HELPERS -f cqmm.awk $COMBINED | sort | sed 's/^#0. /# /g' > $OUTFILE
+    gawk -f $HELPERS -f download.awk $COMBINED | sort | sed 's/^#0. /# /g' > $OUTFILE
 
     unix2dos -q $OUTFILE
     echo $OUTFILE created

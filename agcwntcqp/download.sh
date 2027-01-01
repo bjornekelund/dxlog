@@ -20,13 +20,13 @@ cp $NNTCFILE $NTCFILE
 dos2unix -q $AGCWFILE $NTCFILE
 
 echo Parsing $AGCWFILE
-cat $AGCWFILE | tr 'üéöáàåä' 'ueoaaaa' | tr 'Ø' '0' |sed 's/\s*$//' | sed 's/\s*;\s*/;/g' | gawk -f $HELPERS -f agcw.awk > $TEMP1
+cat $AGCWFILE | tr 'üéöáàåä' 'ueoaaaa' | tr 'Ø' '0' |sed 's/\s*$//' | sed 's/\s*;\s*/;/g' | gawk -f $HELPERS -f downloadagcw.awk > $TEMP1
 
 echo Parsing $NTCFILE
-cat $NTCFILE | sed 's/[ \t]*$//' | sed 's/ ;/;/g' | gawk -f $HELPERS -f ntc.awk > $TEMP2
+cat $NTCFILE | sed 's/[ \t]*$//' | sed 's/ ;/;/g' | gawk -f $HELPERS -f downloadntc.awk > $TEMP2
 
 echo Creating $OUTFILE
-cat $TEMP1 $TEMP2 | gawk -f $HELPERS -f newagcwntcqp.awk | sort | sed 's/^#0. /# /g' > $OUTFILE
+cat $TEMP1 $TEMP2 | gawk -f $HELPERS -f download.awk | sort | sed 's/^#0. /# /g' > $OUTFILE
 
 unix2dos -q $OUTFILE
 
