@@ -9,7 +9,7 @@ BEGIN {
   {
     call = FindColumn("Call");
     col = FindColumn("Sect");
-  # printf\("%s --> call=%d col=%d\n", $0, call, col) > "/dev/stderr";
+  # printf("%s --> call=%d col=%d\n", $0, call, col) > "/dev/stderr";
   }
   else if (IsValidCall($call) && $col ~ /^TRC$/)
   {

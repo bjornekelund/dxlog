@@ -8,7 +8,7 @@ BEGIN {
   {
     call = FindColumn("Call");
     name = FindColumn("Name");
-  # printf\("%s --> call=%d name=%d\n", $0, call, name) > "/dev/stderr";
+  # printf("%s --> call=%d name=%d\n", $0, call, name) > "/dev/stderr";
   }
   else
   {

@@ -7,7 +7,7 @@ if ($1 ~ /!!Order!!/)
   {
     call = FindColumn("Call");
     exch = FindColumn("Exch1|Loc1");
-  # printf\("%s --> call=%d exch=%d\n", $0, call, exch) > "/dev/stderr";
+  # printf("%s --> call=%d exch=%d\n", $0, call, exch) > "/dev/stderr";
   }
   else if (IsValidCall($call) && $exch ~ /[A-R]{2}[0-9]{2}$/)
   {

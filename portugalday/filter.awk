@@ -7,7 +7,7 @@ BEGIN {
   {
     call = FindColumn("Call");
     exch = FindColumn("Sect|Exch1");
-  # printf\("%s --> call=%d exch=%d\n", $0, call, exch) > "/dev/stderr";
+  # printf("%s --> call=%d exch=%d\n", $0, call, exch) > "/dev/stderr";
   }
   else if (IsValidCall($call) && \
     $exch ~ /^(AH|AV|BG|BJ|BR|CA|CAL|CB|CMB|CO|CV|EV|FC|FR|FU|GD|HT|LG|LR|LX|LJF|LJP|MC|MD|ND|PD|PG|PM|PO|PS|PT|PTS|PV|RB|RG|SCF|SCG|SCM|SR|SRP|ST|STM|SV|VC|VL|VP|VR|VS)$/)

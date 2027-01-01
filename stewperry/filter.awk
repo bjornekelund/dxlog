@@ -9,7 +9,7 @@ BEGIN {
   {
     call = FindColumn("Call");
     loc = FindColumn("Loc1|Exch1");
-  # printf\("%s --> call=%d loc=%d\n", $0, call, loc) > "/dev/stderr";
+  # printf("%s --> call=%d loc=%d\n", $0, call, loc) > "/dev/stderr";
   }
   else if (IsValidCall($call) && $loc ~ /^[A-R]{2}[0-9]{2}$/)
   {

@@ -7,7 +7,7 @@ BEGIN {
   {
     call = FindColumn("Call");
     exch = FindColumn("Exch1");
-  # printf\("%s --> call=%d exch=%d\n", $0, call, exch) > "/dev/stderr";
+  # printf("%s --> call=%d exch=%d\n", $0, call, exch) > "/dev/stderr";
   }
   else if ( \
     $call ~ /^Y[OPQR][0-9]{1,3}[A-Z]+(\/[0-9PM])?$/ && \

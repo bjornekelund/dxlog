@@ -7,7 +7,7 @@ BEGIN {
   {
     call = FindColumn("Call");
     state = FindColumn("State|Exch1");
-  # printf\("%s --> call=%d state=%d\n", $0, call, state) > "/dev/stderr";
+  # printf("%s --> call=%d state=%d\n", $0, call, state) > "/dev/stderr";
   }
   if ( \
     (IsUScall($call) && $state ~ /^(AL|AK|AZ|AR|CA|CO|CT|DC|DE|FL|GA|HI|ID|IL|IN|IA|KS|KY|LA|ME|MD|MA|MI|MN|MS|MO|MT|NE|NV|NH|NJ|NM|NY|NC|ND|OH|OK|OR|PA|RI|SC|SD|TN|TX|UT|VA|VT|WA|WV|WI|WY)$/) || \

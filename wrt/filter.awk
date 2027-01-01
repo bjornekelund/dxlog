@@ -9,12 +9,12 @@ BEGIN {
     call = FindColumn("Call");
     nm = FindColumn("Name");
     exch = FindColumn("Exch1");
-  # printf\("%s --> call=%d name=%s exch=%s\n", $0, call, nm, exch) > "/dev/stderr";
+  # printf("%s --> call=%d name=%s exch=%s\n", $0, call, nm, exch) > "/dev/stderr";
   }
   else
   {
     name = toupper($nm);
-    namevalid = name ~ /^[A-Za-z]{2,}$/;
+    namevalid = name ~ /^[A-Z]{2,}$/;
     ok = 0;
 
     if (!namevalid && name != "" && $0 !~ /^(#|!|$)/)
@@ -23,14 +23,14 @@ BEGIN {
       name = "";
     }
 
-    if (IsValidCall($call) && namevalid)
+    if (IsValidCall($call) && (namevalid || name == ""))
     {
       # printf("$call=%s name=%s ID=%s\n", $call, name, ID) > "/dev/stderr";
       if ($call ~ /^(A[A-L]|[KNW][A-Z]?)|\/(KL|KH|W)[0-9]$/ && $call !~ /V[EOY][0-9]$/)
       {
         if ($call ~ /^(A[A-L]|[KNW][A-Z]?[0-9]([A-Z]+(\/[0-9M])?$|\/))|\/(KL|KH|W)[0-9]$/ && \
             $exch ~ /^(|KP[234]|AL|AK|AZ|AR|CA|CO|CT|DC|DE|FL|GA|HI|ID|IL|IN|IA|KS|KY|LA|ME|MD|MA|MI|MN|MS|MO|MT|NE|NV|NH|NJ|NM|NY|NC|ND|OH|OK|OR|PA|RI|SC|SD|TN|TX|UT|VA|VT|WA|WV|WI|WY)$/ && \
-            $exch !~ /VE[0-9]$/ )
+            $exch !~ /VE[0-9]$/ && ($exch != "" || name != ""))
         {
           printf("%s=%s;%s\n", $call, name, $exch);
           longest = length(name) > length(longest) ? name : longest;

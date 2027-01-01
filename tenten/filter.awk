@@ -10,7 +10,7 @@ BEGIN {
     name = FindColumn("Name");
     loc = FindColumn("Exch1");
     memnumber = FindColumn("Misc");
-  # printf\("%s --> call=%d name=%d loc=%d memnumber=%d\n", $0, call, name, loc, memnumber) > "/dev/stderr";
+  # printf("%s --> call=%d name=%d loc=%d memnumber=%d\n", $0, call, name, loc, memnumber) > "/dev/stderr";
   }
   else if (IsValidCall($call) && $name ~ /^([a-zA-Z]{2,10}|)$/ && $loc ~ /^[A-Z]+|$/ && $memnumber ~ /^([0-9]*|)$/)
   {

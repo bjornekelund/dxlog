@@ -14,7 +14,7 @@ BEGIN {
     if ($3 ~ /Exch1/) state = 2;
     if ($4 ~ /Exch1/) state = 3;
     if ($5 ~ /Exch1/) state = 4;
-  # printf\("%s --> state=%d\n", $0, state) > "/dev/stderr";
+  # printf("%s --> state=%d\n", $0, state) > "/dev/stderr";
   }
   else if ( \
       (IsUScall($call) &&

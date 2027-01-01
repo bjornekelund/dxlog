@@ -10,7 +10,7 @@ BEGIN {
   {
     call = FindColumn("Call");
     state = FindColumn("Exch1");
-  # printf\("%s --> call=%d state=%d\n", $0, call, state) > "/dev/stderr";
+  # printf("%s --> call=%d state=%d\n", $0, call, state) > "/dev/stderr";
   }
   if (IsValidCall($call) && $state ~ /^(01|[1-9][0-9])$/ && $state !~ /^(99|00)$/)
   {

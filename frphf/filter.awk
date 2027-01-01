@@ -10,7 +10,7 @@ BEGIN {
   {
     call = FindColumn("Call");
     exch = FindColumn("State|Exch1");
-  # printf\("%s --> call=%d exch=%d\n", $0, call, exch) > "/dev/stderr";
+  # printf("%s --> call=%d exch=%d\n", $0, call, exch) > "/dev/stderr";
   }
   else if ( \
     $call ~ /^(P[P-Y]|Z[V-Z])[1-9][0-9]{,2}[A-Z]{1,3}(\/(P[TUVY][1-9]|[0-9]))?$/ && \

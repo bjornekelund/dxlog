@@ -8,7 +8,7 @@ BEGIN {
   {
     call = FindColumn("Call");
     name = FindColumn("Name");
-  # printf\("%s --> call=%d state=%d\n", $0, call, state) > "/dev/stderr";
+  # printf("%s --> call=%d state=%d\n", $0, call, state) > "/dev/stderr";
   }
   else if ($1 ~ /^[0-9A-Z]/)
   {

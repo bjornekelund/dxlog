@@ -7,7 +7,7 @@ BEGIN {
   {
     call = FindColumn("Call");
     exch = FindColumn("Sect|Exch1");
-  # printf\("%s --> call=%d col=%d\n", $0, call, col) > "/dev/stderr";
+  # printf("%s --> call=%d col=%d\n", $0, call, col) > "/dev/stderr";
   }
   else if ( \
     $call ~ /^LZ[0-9]{1,4}[A-Z]{1,5}(\/([MP0-9]|QRP))?$/ && \

@@ -7,7 +7,7 @@ BEGIN {
   {
     call = FindColumn("Call");
     exch = FindColumn("Misc|Exch1");
-  # printf\("%s --> call=%d exch=%d\n", $0, call, exch) > "/dev/stderr";
+  # printf("%s --> call=%d exch=%d\n", $0, call, exch) > "/dev/stderr";
   }
   else if (IsValidCall($call) && $exch ~ /^[1-9][0-9]*$/)
   {
