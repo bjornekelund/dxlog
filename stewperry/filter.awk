@@ -30,5 +30,5 @@ BEGIN {
   }
 }
 END {
-      printf("File contained %d calls\n", count) > "/dev/stderr";
+      # printf("File contained %d calls\n", count) > "/dev/stderr";
 }

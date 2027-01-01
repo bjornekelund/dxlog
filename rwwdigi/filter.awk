@@ -10,7 +10,8 @@ if ($1 ~ /!!Order!!/)
     exch = FindColumn("Exch1");
   # printf\("%s --> call=%d exch=%d\n", $0, call, exch) > "/dev/stderr";
   }
-  else if (IsValidCall($call) && $exch ~ /^(AD|AL|AM|AN|AO|AR|BA|BO|BR|BU|CB|CK|CN|CU|DA|DO|EA|FJ|GA|HA|HE|HK|HM|IN|IR|IV|KA|KB|KC|KE|KG|KI|KK|KL|KM|KN|KO|KR|KS|KT|KU|LO|LP|LU|MA|MD|MG|MO|MR|MU|NN|NO|NS|NV|OB|OM|OR|PE|PK|PM|PS|RA|RK|RO|SA|SE|SL|SM|SO|SP|SR|ST|SV|TA|TB|TL|TN|TO|TU|TV|UD|UL|VG|VL|VO|VR|YA|YN|YR|ZK|ZP)$/)
+  else if (IsUAcall($call) && \
+    $exch ~ /^(AD|AL|AM|AN|AO|AR|BA|BO|BR|BU|CB|CK|CN|CU|DA|DO|EA|FJ|GA|HA|HE|HK|HM|IN|IR|IV|KA|KB|KC|KE|KG|KI|KK|KL|KM|KN|KO|KR|KS|KT|KU|LO|LP|LU|MA|MD|MG|MO|MR|MU|NN|NO|NS|NV|OB|OM|OR|PE|PK|PM|PS|RA|RK|RO|SA|SE|SL|SM|SO|SP|SR|ST|SV|TA|TB|TL|TN|TO|TU|TV|UD|UL|VG|VL|VO|VR|YA|YN|YR|ZK|ZP)$/)
   {
     oblast ="";
     if ($call ~ /^RI1AN/) oblast="AN";
@@ -114,7 +115,7 @@ if ($1 ~ /!!Order!!/)
       lines[$call] = $0;
     }
 
-    if ($call ~ /^([A-Z1-9]+0?\/)?[1-9]?[A-Z]{1,2}[0-9]+[A-Z]+(\/[A-Z0-9]+)?$/ && $exch != oblast && $call !~ /\/(QRP|M)/)
+    if ($exch != oblast && $call !~ /\/(QRP|M)$/)
     {
       # if (oblast == "")
       #   printf("%s: file: %s\n", $call, $exch) > "/dev/stderr";

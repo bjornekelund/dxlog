@@ -9,7 +9,7 @@ BEGIN {
     exch = FindColumn("State|Exch1");
   # printf\("%s --> call=%d exch=%d\n", $0, call, exch) > "/dev/stderr";
   }
-  else if ($call ~ /^([78][J-N]|J[A-S])[0-9]{1,4}[A-Z]{1,5}(\/(QRP|[M0-9]))?$/ && $exch ~/[0-9]{1,2}/)
+  else if ($call ~ /^([78][J-N]|J[A-S])[0-9]{1,4}[A-Z]{1,5}(\/(J[ADR][0-9]|QRP|[M0-9]))?$/ && $exch ~/[0-9]{1,2}/)
   {
     if (lines[$call] != "")
     {

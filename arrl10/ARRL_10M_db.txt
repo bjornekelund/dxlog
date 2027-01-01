@@ -1,6 +1,6 @@
 # ARRL 10m Contest prefill database
 # Based on data from https://supercheckhistory.com/
-# Last updated 2026-12-31
+# Last updated 2027-01-01
 4U1WB=DC
 6D5C=JAL
 AA0A=MO

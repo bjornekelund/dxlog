@@ -42,7 +42,8 @@ function GuessBrazil(call)
 
 function IsValidCall(call)
 {
-  return call ~ /^([A-Z1-9]+0?\/)?[1-9]?[A-Z]{1,2}[0-9]+[A-Z]+(\/[A-Z0-9]+)?$/;
+  # Do not accept mobile calls but accept calls in other locations
+  return call ~ /^([A-Z1-9]+0?\/)?[1-9]?[A-Z]{1,2}[0-9]+[A-Z]+(\/([A-Z0-9]{2,3}|[AMP0-9]))?$/;
 }
 
 function Trim(s) {
@@ -101,6 +102,30 @@ function IsUScall(call)
 function IsNAcall(call)
 {
   if (IsUScall(call) || IsVEcall(call))
+  {
+    return 1;
+  }
+  else
+  {
+    return 0;
+  }
+}
+
+function IsXEcall(call)
+{
+  if (call ~ /^(XE|6D)[0-9][A-Z]{1,3}(\/XE[0-9])?$/)
+  {
+    return 1;
+  }
+  else
+  {
+    return 0;
+  }
+}
+
+function IsUAcall(call)
+{
+  if (call ~ /^[RU]A?[0-9]?\/|^[RU][0-9]{1,4}[A-Z]|^R[A-Z][0-9]{1,4}[A-Z]|^U[A-I][0-9]{1,4}[A-Z]/)
   {
     return 1;
   }

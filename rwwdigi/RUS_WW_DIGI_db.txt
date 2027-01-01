@@ -1,9 +1,7 @@
 # Russian WW Digi Contest exchanges prefill database
 # Based on data from https://supercheckhistory.com/
 # Contains only exceptions to rule based prefill
-# Last updated 2026-11-29
-R0/KE5JA=SL
-R0/N6TCZ=PK
+# Last updated 2027-01-01
 R0AIB/3=VR
 R0XAC/1=LO
 R1941MB=MO
@@ -60,6 +58,7 @@ R5AJ=MO
 R5AN=MO
 R5AV=MO
 R5AV=MO
+R5BD=MO
 R5QA/4=SA
 R5QQ/1=KO
 R5RQQ/3=MO
