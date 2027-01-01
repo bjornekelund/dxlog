@@ -1,5 +1,5 @@
 ------------+------------------
-Job started 2027-01-01 15:33:49 UTC
+Job started 2027-01-01 16:24:15 UTC
 Nothing new: RRCW.txt
 Parsing RRCW.txt
 Created ARRL_RR_db.txt
@@ -270,18 +270,12 @@ Updated /mnt/c/Users/SM7IUN/source/repos/k1xm/DXLog.net/DXLog.net/Database/BCQP_
 Uploaded BCQP_db.txt with 16689 lines
 Nothing new: QSOP_CA.txt
 Appended base file to QSOP_CA.txt
-Ignored: "KA3JPE,DC,"
 Ignored: "VE1OP,MR,"
 Ignored: "VE9VIC,MR,"
-Ignored: "VO1COD,NF,"
-Ignored: "VO1GU,NF,"
 Irregular exchange NT for Canadian call VY1JA
-Ignored: "W3DQ,DC,"
-Ignored: "W3HAC,DC,"
-Ignored: "W5EIM,DC,"
 Created CQP_db.txt
 Updated /mnt/c/Users/SM7IUN/source/repos/k1xm/DXLog.net/DXLog.net/Database/CQP_db.txt
-Uploaded CQP_db.txt with 8907 lines
+Uploaded CQP_db.txt with 8911 lines
 Nothing new: CBNR.txt
 Appended base file to CBNR.txt
 Created CBNR_db.txt
@@ -1100,69 +1094,12 @@ Updated /mnt/c/Users/SM7IUN/source/repos/k1xm/DXLog.net/DXLog.net/Database/WIQP_
 Uploaded WIQP_db.txt with 5051 lines
 Nothing new: WRT.txt
 Appended base file to WRT.txt
-Ignored: "AC3LW,,PA,"
-Ignored: "AC6DF,,WA,"
-Ignored: "AD8B,,OH,"
-Ignored: "AF1R,,MA,"
-Ignored: "AG4TT,,NC,"
-Ignored: "AI4ZD,,NC,"
-Ignored: "AJ2Y,,GA,"
-Ignored: "K0DKR,,OK,"
-Ignored: "K0KT,,IA,"
-Ignored: "K0VM,,IA,"
-Ignored: "K0WA,,KS,"
-Ignored: "K3VAR,,PA,"
-Ignored: "K4ISU,,NC,"
-Ignored: "K4RU,,FL,"
-Ignored: "K4TCG,,TN,"
-Ignored: "K5FNQ,,LA,"
-Ignored: "K5LSU,,LA,"
-Ignored: "K7AP,,FL,"
-Ignored: "K8VAN,,NJ,"
-Ignored: "KB5DJX,,MS,"
-Ignored: "KD0PO,,OK,"
-Ignored: "KE5TC,,OK,"
-Ignored: "KG1S,,FL,"
-Ignored: "KI4RBI,,NC,"
-Ignored: "KL2WX,,AK,"
-Ignored: "KO2Q,,NC,"
-Ignored: "KQ4RKQ,,VA,"
-Ignored: "KZ0US,,MO,"
-Ignored: "N0CDA,,CO,"
-Ignored: "N0TU,,KS,"
-Ignored: "N2LO,,NJ,"
-Ignored: "N7OR,,OR,"
-Ignored: "NC7M,,OR,"
-Ignored: "NN7A,,CO,"
-Ignored: "NZ2C,,VT,"
-Ignored: "VA3LML,,ON,"
 Problem Canadian entry: "VE2HB,DUB,,"
 Problem Canadian entry: "VE2XAA,DUB,,"
-Ignored: "VE3GKT,,ON,"
-Ignored: "VE4DL,,MB,"
-Ignored: "W0LM,,MN,"
-Ignored: "W0RTA,,CO,"
-Ignored: "W2NC,,AZ,"
-Ignored: "W3USR,,PA,"
-Ignored: "W4LT,,FL,"
-Ignored: "W4MLB,,FL,"
-Ignored: "W5EIT,,AR,"
-Ignored: "W6DSG,,NV,"
-Ignored: "W7DK,,WA,"
-Ignored: "W9HHX,,WI,"
-Ignored: "WA1SXK,,NC,"
-Ignored: "WA1X,,OH,"
-Ignored: "WA1YZN,,NH,"
-Ignored: "WA2TMC,,NY,"
-Ignored: "WA3FRP,,PA,"
-Ignored: "WF4DX,,FL,"
-Ignored: "WK9U,,WI,"
-Ignored: "WN4AAA,,OR,"
-Ignored: "WZ9Q,,IL,"
 Longest name is "CHRISTOPHER" with 11 characters
 Created WRT_db.txt
 Updated /mnt/c/Users/SM7IUN/source/repos/k1xm/DXLog.net/DXLog.net/Database/WRT_db.txt
-Uploaded WRT_db.txt with 4000 lines
+Uploaded WRT_db.txt with 4057 lines
 Nothing new: QSOP_WV.txt
 Appended base file to QSOP_WV.txt
 Ignored: "AG6AU,SV,"
@@ -1291,4 +1228,4 @@ Created RCWC_db.txt
 Updated /mnt/c/Users/SM7IUN/source/repos/k1xm/DXLog.net/DXLog.net/Database/RCWC_db.txt
 Uploaded RCWC_db.txt with 1674 lines
 -----
-Job ended 2027-01-01 15:37:38 UTC and took 229 seconds
+Job ended 2027-01-01 16:27:42 UTC and took 207 seconds
