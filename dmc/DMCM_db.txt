@@ -1,5 +1,5 @@
 # Digital Modes Club members database
-# Last updated 2026-12-31
+# Last updated 2027-01-01
 1B1AB=M
 2D0YLX=M
 2E0AIV=M
@@ -6516,6 +6516,7 @@ PF1BRE=M
 PG3N=M
 PG4X=M
 PG5V=M
+PG7M=M
 PH0NH=M
 PH3BDJ=M
 PH50YA=M

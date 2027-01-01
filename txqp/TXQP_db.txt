@@ -1,6 +1,6 @@
 # Texas QSO Party prefill database
 # Based on data from https://supercheckhistory.com/
-# Last updated 2026-12-31
+# Last updated 2027-01-01
 AA0AJ=MN
 AA0AO=MN
 AA0AW=MN

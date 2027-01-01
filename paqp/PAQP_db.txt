@@ -1,6 +1,6 @@
 # Pennsylvania QSO Party database
 # Based on data from https://supercheckhistory.com/
-# Last updated 2026-12-31
+# Last updated 2027-01-01
 AA0A=MO
 AA0AI=IA
 AA0AJ=MN

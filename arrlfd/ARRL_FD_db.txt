@@ -1,6 +1,6 @@
 # ARRL Field Day prefill database
 # Based on data from https://supercheckhistory.com/
-# Last updated 2026-12-31
+# Last updated 2027-01-01
 2E0FHM=1D;DX
 4M1W=1D;DX
 4U1WB=;MDC

@@ -1,7 +1,7 @@
 # North American QSO Party CW prefill database
 # Based on data from https://supercheckhistory.com/
 # Longest name is "GIANFRANCO" with 10 characters
-# Last updated 2026-12-31
+# Last updated 2027-01-01
 4A2MAX=MAX;XE
 4U1WB=MASA;DC
 4X6GP=VIC;
@@ -13730,7 +13730,6 @@ WP3C=AL;PR
 WP3GW=ANGEL;PR
 WP4OUE=ELI;FL
 WP4TZ=MANU;PR
-WP4Z=MANU;
 WQ0A=BRIAN;KS
 WQ0RVO=MAX;FL
 WQ0X=TERRANCE;IN

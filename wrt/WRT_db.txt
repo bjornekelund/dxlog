@@ -1,7 +1,7 @@
 # Weekly RTTY Contest prefill database
 # Based on data from https://supercheckhistory.com/
 # Longest name is "CHRISTOPHER" with 11 characters
-# Last updated 2026-12-29
+# Last updated 2027-01-01
 4M5A=TONY;
 4U1UN=YOSHI;
 4U1WB=MASA;

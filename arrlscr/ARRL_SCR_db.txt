@@ -1,6 +1,6 @@
 # ARRL School Club Roundup prefill database
 # Based on data from https://supercheckhistory.com/
-# Last updated 2026-12-31
+# Last updated 2027-01-01
 AA0A=I;MO
 AA0AA=I;NE
 AA0AO=I;MN

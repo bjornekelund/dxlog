@@ -1,6 +1,6 @@
 # URC DX RTTY prefill database
 # Based on data from https://supercheckhistory.com/
-# Last updated 2026-12-23
+# Last updated 2027-01-01
 2E0BLN=YAH
 2E0CEY=ESE
 2E0OBO=ESE
@@ -9958,7 +9958,6 @@ VY2/AJ6V=PEI
 VY2CC=PEI
 VY2LI=PEI
 VY2SS=PEI
-W0/OA4ABC=MNS
 W0AA=MNS
 W0AAE=MNS
 W0AAW=MIS

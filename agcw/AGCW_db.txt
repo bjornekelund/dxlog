@@ -1,7 +1,7 @@
 # AGCW members prefill database
 # Based on official member roster at www.agcw.de
-# Contains members up to #4525
-# Last updated 2026-12-31
+# Contains members up to #4527
+# Last updated 2027-01-01
 3A2LF=2048
 3A2LV=2064
 3A2LW=2065
@@ -1164,6 +1164,7 @@ DL5SE=2583
 DL5WK=2307
 DL5WM=2759
 DL5WS=2694
+DL5XAS=4527
 DL5XAT=2353
 DL5XJ=4002
 DL5XL=1502
@@ -2332,6 +2333,7 @@ YU1JU=2723
 YU1RS=432
 YU1VT=1334
 YU1XW=3191
+YU1ZJ=4526
 YU7AE=4331
 YU7NP=456
 Z32U=3995

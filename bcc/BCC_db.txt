@@ -1,5 +1,5 @@
 # Bavarian Contest Club member database
-# Last updated 2026-12-30
+# Last updated 2027-01-01
 4K0CW=M
 5P2C=M
 5P5CW=M

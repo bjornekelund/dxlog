@@ -1,7 +1,7 @@
 # EPC members prefill database
 # Based on data from https://epc-mc.eu/download/epcdlde/epccall.txt
 # Contains members up to #38100
-# Last updated 2026-12-31
+# Last updated 2027-01-01
 1B1AAO=05301
 1B1AB=03847
 2D0YLX=13496
@@ -2752,7 +2752,6 @@ CX5UR=08416
 CX6DT=16294
 CX6TU=34937
 CX7BBR=03120
-CX7OC/E=13450
 CX7RT=23886
 CX7SS=35105
 CX8ABF=07398
