@@ -27,7 +27,7 @@ else
   # sed -i '1i\' $WEBFILE
 
   echo Parsing $WEBFILE
- 
+
   cat $WEBFILE | gawk -f download.awk | sort | sed 's/^#0. /# /g' > $OUTFILE
 
   unix2dos -q $OUTFILE

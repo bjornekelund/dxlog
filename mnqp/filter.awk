@@ -12,7 +12,7 @@ BEGIN {
     # printf("%s --> call=%d state=%d name=%d\n", $0, call, state, name) > "/dev/stderr";
   }
   else if (IsUScall($call) || IsVEcall($call))
-  {   
+  {  
     if ( \
       ((IsUScall($call) && \
         ($state ~ /^(AL|AK|AZ|AR|CA|CO|CT|DC|DE|FL|GA|HI|ID|IL|IA|IN|KS|KY|LA|ME|MD|MA|MI|MS|MO|MT|NE|NV|NH|NJ|NM|NY|NC|ND|OH|OK|OR|PA|RI|SC|SD|TN|TX|UT|VT|VA|WA|WV|WI|WY|)$/ || \
@@ -37,7 +37,7 @@ BEGIN {
 END {
   for (c in calls)
   {
-    if (states[c] != "") 
+    if (states[c] != "")
     {
       printf("%s=%s;%s\n", c, names[c], states[c]);
     }

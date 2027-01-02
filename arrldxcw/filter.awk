@@ -13,7 +13,7 @@ BEGIN {
     col2 = FindColumn("Power");
     # printf("%s --> call=%d col1=%d col2=%d\n", $0, call, col1, col2) > "/dev/stderr";
   }
-  else 
+  else
   {
     exch = $col1 == "" ? $col2 : $col1;
     if (lines[$call] != "")

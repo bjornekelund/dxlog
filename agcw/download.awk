@@ -15,7 +15,7 @@ BEGIN {
     {
       printf("\"%s\" reoccurs as \"%s\"\n", lines[$call], $0) > "/dev/stderr";
     }
-    else 
+    else
     {
       max = ($1 > max) ? $1 : max;
       printf("%s=%s\n", $2, $1);

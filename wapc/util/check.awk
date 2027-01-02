@@ -8,7 +8,7 @@ BEGIN {
 }
 {
   guess = "";
-  
+ 
   if ($call ~ /^(B[A-IY]0[A-F])/) guess = "XJ";
   else if ($call ~ /^B[A-IY]?0[G-Z]/) guess = "XZ";
   else if ($call ~ /^B[A-IY]?1/) guess = "BJ";
@@ -39,7 +39,7 @@ BEGIN {
   else if ($call ~ /^B[A-IY]?9[A-F]/) guess = "SN";
   else if ($call ~ /^B[A-IY]?9[G-L]/) guess = "GS";
   else if ($call ~ /^B[A-IY]?9[M-R]/) guess = "NX";
-  else if ($call ~ /^B[A-IY]?9[S-Z]/) guess = "QH";    
+  else if ($call ~ /^B[A-IY]?9[S-Z]/) guess = "QH";   
   else if ($call ~ /^VR/) guess = "HK";
   else if ($call ~ /^XX9/) guess = "MO";
   else if ($call ~ /^B[M-X]/) guess = "TW";
@@ -47,10 +47,10 @@ BEGIN {
   # }
 
   calls++;
-  if (guess == "" && $0 !~ /^(#)/) 
+  if (guess == "" && $0 !~ /^(#)/)
   {
       empty++
-      printf("No match        : \"%s\" in \"%s\"\n", $state, $0);  
+      printf("No match        : \"%s\" in \"%s\"\n", $state, $0); 
   }
   else if ($state != guess)
   {

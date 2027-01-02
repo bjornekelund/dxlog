@@ -30,7 +30,7 @@ BEGIN {
       names[$call] = "";
       printf("Name is \"%s\" for %s\n", $name, $call) > "/dev/stderr";
     }
- 
+
     num[$call] = $memnumber ~ /^[0-9]+$/ ? $memnumber : "0";
 
     if ( \

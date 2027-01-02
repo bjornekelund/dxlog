@@ -9,7 +9,7 @@ BEGIN {
     state = FindColumn("State|Exch1");
   # printf("%s --> call=%d state=%d\n", $0, call, state) > "/dev/stderr";
   }
-  else 
+  else
   {
     if ($state == "GTA") $state = "GH";
     if ($state == "NT") $state = "TER";

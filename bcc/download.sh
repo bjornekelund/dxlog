@@ -24,7 +24,7 @@ else
   mv $DOWNLOAD $WEBFILE
   gawk -f $HELPERS -f download.awk $WEBFILE | sort | sed 's/^#0. /# /g' > $DBFILE
   unix2dos -q $DBFILE
-  echo Downloaded $DBFILE 
+  echo Downloaded $DBFILE
   ../_helpers/copytosourcetree.sh $DBFILE
   ../_helpers/uploaddb.sh $DBFILE
 fi

@@ -9,7 +9,7 @@ BEGIN {
     state = FindColumn("State|Exch1");
     # printf("%s --> call=%d state=%d\n", $0, call, state) > "/dev/stderr";
   }
-  else if ($0 !~ /^(#|!|$)/) 
+  else if ($0 !~ /^(#|!|$)/)
   {
     if (lines[$call] != "")
     {

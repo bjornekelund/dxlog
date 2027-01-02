@@ -165,20 +165,20 @@ BEGIN {
   original_id = toupper($3);
   id = "";
 
-  if (IsValidCall(call) && (name != "" || original_id != "") && lines[call] == "") 
+  if (IsValidCall(call) && (name != "" || original_id != "") && lines[call] == "")
   {
     id = predicted_id(call);
 
-    if (id != "" && original_id != "" && id != original_id && 
-        original_id !~ /^([1-9][0-9]{0,3}|CWA)$/ && 
-        !known_exchange_exception(call, original_id)) 
+    if (id != "" && original_id != "" && id != original_id &&
+        original_id !~ /^([1-9][0-9]{0,3}|CWA)$/ &&
+        !known_exchange_exception(call, original_id))
     {
       printf("Exchange is \"%s\" for %s but should probably be \"%s\"\n", original_id, call, id) > "/dev/stderr";
     }
 
     # An exchange in the source file takes precedence over the predicted one.
     if (original_id != "") id = original_id;
-    else if (id == "" && call != "N4DL") 
+    else if (id == "" && call != "N4DL")
     {
       # printf("Empty member/location for %s\n", call) > "/dev/stderr";
     }
@@ -188,19 +188,19 @@ BEGIN {
 
     name_is_valid = valid_name(name);
 
-    if (!name_is_valid && name != "") 
+    if (!name_is_valid && name != "")
     {
       printf("Problem name ignored: \"%s\"\n", $0) > "/dev/stderr";
       name = "";
     }
 
-    if ((!name_is_valid && !id_is_valid) || id_problem || (!name_is_valid && id !~ /^([0-9]+|[A-Z]{2})$/)) 
+    if ((!name_is_valid && !id_is_valid) || id_problem || (!name_is_valid && id !~ /^([0-9]+|[A-Z]{2})$/))
     {
 
       # printf("namevalid=%d idvalid=%d ID=%s\n", name_is_valid, id_is_valid, id) > "/dev/stderr";
       printf("Ignored1: \"%s\"\n", $0) > "/dev/stderr";
     }
-    else 
+    else
     {
       printf("%s=%s;%s\n", call, name, id);
 
@@ -213,7 +213,7 @@ BEGIN {
       lines[call] = $0;
     }
   }
-  else if ($0 !~ /^(#|!|$)/ && !(name == "" && id == "")) 
+  else if ($0 !~ /^(#|!|$)/ && !(name == "" && id == ""))
   {
     if (lines[call] != "")
     {

@@ -26,7 +26,7 @@ END {
   for (cs in call)
     if (name[cs] != "" && mult[cs] != "")
     {
-      nm = name[cs] != "CLUB" ? name[cs] : "";   
+      nm = name[cs] != "CLUB" ? name[cs] : "";  
       printf("%s=%s;%s;%s\n", cs, nm, check[cs], mult[cs]);
     }
 }

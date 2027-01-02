@@ -12,7 +12,7 @@ BEGIN {
     prec = FindColumn("Exch1");
     # printf("%s --> call=%d check=%d sect=%d\n", $0, call, check, sect) > "/dev/stderr";
   }
-  else 
+  else
   {
     if ($check == "-1") $check = "";
     if (IsVEcall($call) && $sect ~/^(MAR|GTA|NT)$/) $sect = "";

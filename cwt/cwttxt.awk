@@ -14,7 +14,7 @@ BEGIN {
   ID = "";
   if (call ~ /^([A-Z1-9]+0?\/)?[1-9]?[A-Z]{1,2}[0-9]{1,2}[A-Z]{1,4}(\/[A-Z0-9]+)?$/ && (name != "" || OID != "") && lines[call] == "")
   {
-#    printf("call=%s name=%s ID=%s\n", call, name, ID) > "/dev/stderr"; 
+#    printf("call=%s name=%s ID=%s\n", call, name, ID) > "/dev/stderr";
     if (1)
     {
       if (ID == "" && call ~ /^3B9/) ID = "3B9";
@@ -137,7 +137,7 @@ BEGIN {
       if (ID == "" && call ~ /^ZP/) ID = "ZP";
       if (ID == "" && call ~ /^Z[R-S]/) ID = "ZS";
     }
-    
+   
     if (ID != "" && OID != "" && ID != OID && OID !~ /^([1-9][0-9]{0,3}|CWA)$/)
     {
       if ( \
@@ -150,12 +150,12 @@ BEGIN {
         printf("Exchange is \"%s\" for %s but should probably be \"%s\"\n", OID, call, ID) > "/dev/stderr";
       }
     }
- 
+
     # if (OID == ID || OID == "")
     # {
     #   ID = ""; # Rule based prefill will handle predictable exchanges
     # }
-    # else 
+    # else
     if (OID != "")
     {
       ID = OID; # The source file had an exchange, use it
@@ -164,7 +164,7 @@ BEGIN {
     {
       printf("Empty member/location for %s\n", call) > "/dev/stderr";
     }
- 
+
     idvalid = ID ~ /^(|[1-9][0-9]{0,3}|CWA|[IGF]|3DA|9M[26]|VP2M|[0-9][A-Z]|[A-Z]{1,2}[0-9]?)$/;
     problemid = !idvalid && !(ID == "" && call ~ /^(N|K|W|V[A-G])/)
 

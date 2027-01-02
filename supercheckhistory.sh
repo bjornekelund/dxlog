@@ -31,7 +31,7 @@ if [ -s "schfile.txt" ] && [ -s "dbfile.txt" ]; then
   #   echo "ERROR! Download of $SCHFILE failed. Aborting."
   #   rm -f $TMPFILE1
 
- 
+
   # Keep temporary files beside their destinations so mv stays on the same filesystem.
 
   trap 'rm -f "$TMPFILE1" "$ETAGTMP"' EXIT

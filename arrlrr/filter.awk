@@ -59,5 +59,5 @@ BEGIN {
         printf("Problem DX station  : \"%s\"\n", $0) > "/dev/stderr";
       }
   }
-  }   
+  }  
 }

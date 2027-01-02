@@ -28,7 +28,7 @@ BEGIN {
       printf("%s=%s\n", $call, $state);
       lines[$call] = $0;
     }
-    else 
+    else
     {
       printf("Ignored: \"%s\"\n", $0) > "/dev/stderr";
     }

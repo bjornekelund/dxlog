@@ -13,13 +13,13 @@ BEGIN {
     {
       printf("%s,%s,\n", $1, $col + 1);
     }
-    else 
+    else
     {
       printf("%s,%s,\n", $1, $col);
       printf("Kept number: \"%s\"\n", $0) > "/dev/stderr";
     }
   }
-  else if ($0 !~ /^(!|#|$)/) 
+  else if ($0 !~ /^(!|#|$)/)
   {
     printf("Ignored: \"%s\"\n", $0) > "/dev/stderr";
   }

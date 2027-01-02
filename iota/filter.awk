@@ -11,7 +11,7 @@ BEGIN {
     state = FindColumn("Sect|Exch1");
     # printf("\"%s\" --> call=%d state=%d\n", $0, call, state) > "/dev/stderr";
   }
-  else 
+  else
   {
     lengthcall = length($call);
     iota = toupper($state);
@@ -27,5 +27,5 @@ BEGIN {
       printf("(isprefix = %s, ", isprefix ? "true" : "false") > "/dev/stderr";
       printf("valid = %s)\n", valid ? "true" : "false") > "/dev/stderr";
     }
-  } 
+  }
 }

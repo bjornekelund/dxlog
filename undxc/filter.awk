@@ -58,7 +58,7 @@ BEGIN {
     # if ($exch == "N05") dist = ""; else	
     # if ($exch == "N13") dist = ""; else	
     # if ($exch == "P10") dist = ""; else	
-    # if ($exch == "Q18") dist = ""; else 
+    # if ($exch == "Q18") dist = ""; else
     dist = $exch;
     if ( \
       $call ~ /^U[NOPQ][0-9]{1,2}[A-Z]{1,3}(\/[AMP0-9])?$/ && \
@@ -79,5 +79,5 @@ BEGIN {
       printf("Ignored: \"%s\"\n", $0) > "/dev/stderr";
     }
   }
-  
+ 
 }

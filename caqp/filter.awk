@@ -9,7 +9,7 @@ BEGIN {
     state = FindColumn("Exch1");
     # printf("%s --> call=%d state=%d\n", $0, call, state) > "/dev/stderr";
   }
-  else 
+  else
   {
     if (IsUScall($call) && $state ~/^DC$/) $state = "MD";
     if (IsVEcall($call) && $state ~/^(NF|LB)$/) $state = "NL";

@@ -46,7 +46,7 @@ BEGIN {
         nagcw = $agcw;
         gsub(/[^0-9]/, "", nagcw);
         if (int(nagcw) > maxagcw)
-        {       
+        {      
           maxagcw = int(nagcw);
         }
 
@@ -79,7 +79,7 @@ BEGIN {
         nntc = $ntc;
         gsub(/[^0-9]/, "", nntc);
         if (int(nntc) > maxntc)
-        {       
+        {      
           maxntc = int(nntc);
         }
 
@@ -105,7 +105,7 @@ BEGIN {
           }
         }
       }
-      
+     
       if (length($name) > length(maxname) && nameok)
       {
         maxcall = $call;

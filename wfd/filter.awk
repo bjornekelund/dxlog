@@ -24,7 +24,7 @@ BEGIN {
     {
       # printf("Ignored: \"%s\"\n", $0) > "/dev/stderr";
     }
-  } 
+  }
 }
 END {
   for (c in callsign)

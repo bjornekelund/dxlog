@@ -135,7 +135,7 @@ function IsUAcall(call)
   }
 }
 
-function NotPredictableVE13(call, state) 
+function NotPredictableVE13(call, state)
 {
   if (! IsVEcall(call) || state ~ /[A-Z]{3,5}/)
   {
@@ -168,7 +168,7 @@ function NotPredictableVE13(call, state)
   }
 }
 
-function NotPredictableVE11(call, state) 
+function NotPredictableVE11(call, state)
 {
   if (! IsVEcall(call) || state ~ /[A-Z]{3,5}/)
   {
@@ -420,5 +420,5 @@ function NotPredictableWAPC(call, state)
   {
     # printf("Predictable Chinese call %s with exchange %s\n", call, state) > "/dev/stderr";
     return 0;
-  }   
+  }  
 }
