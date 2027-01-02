@@ -1,6 +1,6 @@
 # Indonesian provinces prefill database
 # Based on data from https://supercheckhistory.com/
-# Last updated 2027-01-01
+# Last updated 2027-01-02
 7A0C=JK
 7A2B=JT
 7B1E=JB

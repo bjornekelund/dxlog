@@ -1,6 +1,6 @@
 # OK-OM DX prefill database
 # Based on data from https://supercheckhistory.com/
-# Last updated 2027-01-01
+# Last updated 2027-01-02
 OK1A=DPM
 OK1AAI=FHK
 OK1ABA=FHK

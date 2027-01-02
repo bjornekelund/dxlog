@@ -1,6 +1,6 @@
 # NRAU Baltic Contest prefill database
 # Based on data from https://supercheckhistory.com/
-# Last updated 2027-01-01
+# Last updated 2027-01-02
 5P2DX=NJ
 7S3A=VN
 7S3X=NB

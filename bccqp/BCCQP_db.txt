@@ -1,6 +1,6 @@
 # Bavarian Contest Club QSO Party prefill database
 # Based on data from https://supercheckhistory.com/
-# Last updated 2027-01-01
+# Last updated 2027-01-02
 3Z25POT=XL
 8S0DX=M
 9A5KV=4XL

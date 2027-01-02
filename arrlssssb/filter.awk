@@ -24,7 +24,7 @@ BEGIN {
     {
       if (calls[$call] != "" && (precs[$call] != "" || checks[$call] != $check || sects[$call] != $sect))
       {
-        printf("\"%s\" reoccurs as \"%s\"\n", lines[$call], $0) > "/dev/stderr";
+        # printf("\"%s\" reoccurs as \"%s\"\n", lines[$call], $0) > "/dev/stderr";
       }
       else
       {

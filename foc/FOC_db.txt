@@ -1,4 +1,4 @@
-# Updated up to FOC #2270 - VX7ZO. Updates to fabian@fkurz.net.
+# Updated up to FOC #2272 - K4MW. Updates to fabian@fkurz.net.
 # This file is always up to date at: https://foc.telegraphy.de/db/FOC_db.txt
 2E0HTZ=Enzo;2213
 3B8VV=Ian;2233
@@ -600,6 +600,7 @@ K4BSK=Earl;2190
 K4EWG=Pete;1263
 K4FOC=Amanda;2215
 K4JJW=Dick;1967
+K4MW=Peter;2272
 K4OSO=Milt;1927
 K4QS=Chuck;2125
 K4UX=Al;2183
@@ -869,6 +870,7 @@ OX50HRH=Peter;1376
 OY/LA9SN=Harald;2225
 OY1CT=Caen;1668
 OZ/LA9SN/p=Harald;2225
+OZ1ING=Henrik;2271
 OZ1JHM=Jalmar;2073
 OZ1LO=Leif;1205
 OZ4UN=Paul;1554

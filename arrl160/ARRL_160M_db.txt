@@ -1,6 +1,6 @@
 # ARRL 160m Contest prefill database
 # Based on data from https://supercheckhistory.com/
-# Last updated 2027-01-01
+# Last updated 2027-01-02
 4U1WB=MDC
 AA0A=MO
 AA0AA=NE

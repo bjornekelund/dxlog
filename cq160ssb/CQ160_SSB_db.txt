@@ -1,6 +1,6 @@
 # CQ 160M SSB Contest prefill database
 # Based on data from https://supercheckhistory.com/
-# Last updated 2027-01-01
+# Last updated 2027-01-02
 4U1WB=DC
 AA0AC=MN
 AA0AI=IA

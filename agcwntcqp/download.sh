@@ -1,8 +1,8 @@
 #!/bin/bash
 NAGCWFILE="../agcw/Mitglieder.csv"
-AGCWFILE="Mitglieder.csv"
+AGCWFILE=".AGCW.csv"
 NNTCFILE="../ntc/NTC-QP.txt"
-NTCFILE="NTC-QP.txt"
+NTCFILE=".NTC.txt"
 OUTFILE=AGCWNTCQP_db.txt
 HELPERS=../_helpers/helpers.awk
 

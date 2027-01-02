@@ -20,7 +20,7 @@ BEGIN {
     {
       if (line[ucall] != "")
       {
-        printf("\"%s\" reoccurs as \"%s\"\n", line[ucall], $0) > "/dev/stderr";
+        # printf("\"%s\" reoccurs as \"%s\"\n", line[ucall], $0) > "/dev/stderr";
       }
       else if (uname != "")
       {

@@ -1,5 +1,5 @@
 # Bavarian Contest Club member database
-# Last updated 2027-01-01
+# Last updated 2027-01-02
 4K0CW=M
 5P2C=M
 5P5CW=M
@@ -340,7 +340,6 @@ DL8LAS=M
 DL8LR=M
 DL8MAS=M
 DL8MBS=M
-DL8NY=M
 DL8OH=M
 DL8RB=M
 DL8RDL=M
@@ -392,7 +391,6 @@ DN1VN=M
 DN2DB=M
 DN2FM=M
 DN2MQT=M
-DN3NY=M
 DN3YD=M
 DN4KP=M
 DN4MM=M

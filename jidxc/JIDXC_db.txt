@@ -1,6 +1,6 @@
 # Japan International DX Contest prefill database
 # Based on data from https://supercheckhistory.com/
-# Last updated 2027-01-01
+# Last updated 2027-01-02
 7J1ABD/1=11
 7J1ABD=10
 7J1ADJ=47

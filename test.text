@@ -1,0 +1,1232 @@
+------------+------------------
+Job started 2027-01-02 15:18:37 UTC
+Nothing new: RSGBBERU_2026-014.txt
+Parsing RSGBBERU_2026-014.txt
+Created COMMONW_db.txt
+Updated /mnt/c/Users/bjorn/source/repos/k1xm/DXLog.net/DXLog.net/Database/COMMONW_db.txt
+Uploaded COMMONW_db.txt with 38 lines
+-----
+Nothing new: KCJ-2025-001.txt
+Parsing KCJ-2025-001.txt
+"JA2WSP,SO" reoccurs as "JA2WSP,SO"
+Ignored: "JAQOS,KT"
+Ignored: "JAWFQ,HG"
+Ignored: "JGCQJ,WK"
+"JH4UYB,HS" reoccurs as "JH4UYB,HS"
+Ignored: "JJJJL,SI"
+Ignored: "JKHFN,HG"
+Created KCJ_db.txt
+Updated /mnt/c/Users/bjorn/source/repos/k1xm/DXLog.net/DXLog.net/Database/KCJ_db.txt
+Uploaded KCJ_db.txt with 1290 lines
+-----
+Nothing new: Names_VE2FK-089.txt
+Parsing Names_VE2FK-089.txt
+"AK6GR,TOM,CA," reoccurs as "AK6GR,Tom,Huntington Beach CA"
+"KG4O,Scott," reoccurs as "KG4O,SCOTT,FL,"
+Ignored: "MIKE,FRANK,MA,"
+"NP4E,JOE,DX," reoccurs as "NP4E,Joe,Jose"
+"WB0VGI,NOEL,MN" reoccurs as "WB0VGI,NOEL,MN,"
+Longest name is "ALESSANDRO" with 10 characters
+Created NAMES_db.txt
+Updated /mnt/c/Users/bjorn/source/repos/k1xm/DXLog.net/DXLog.net/Database/NAMES_db.txt
+Uploaded NAMES_db.txt with 22784 lines
+-----
+Nothing new: RUSYLOM-002.txt
+Parsing RUSYLOM-002.txt
+"UB3T,88," reoccurs as "UB3T,73,"
+"UA6U,88," reoccurs as "UA6U,73,"
+"RZ5Z,88," reoccurs as "RZ5Z,73,"
+"RU4LM,73," reoccurs as "RU4LM,73,"
+Created RADIOYLOM_db.txt
+Updated /mnt/c/Users/bjorn/source/repos/k1xm/DXLog.net/DXLog.net/Database/RADIOYLOM_db.txt
+Uploaded RADIOYLOM_db.txt with 596 lines
+-----
+Nothing new: RCCCUP_2025.txt
+Parsing RCCCUP_2025.txt
+Created RCC_db.txt
+Updated /mnt/c/Users/bjorn/source/repos/k1xm/DXLog.net/DXLog.net/Database/RCC_db.txt
+Uploaded RCC_db.txt with 618 lines
+-----
+Nothing new: 13COLONIES-001.txt
+Parsing 13COLONIES-001.txt
+"!!Order!!,Call,Name,Exch1,UserText," --> call=1 state=3
+Created 13COLONIES_db.txt
+Updated /mnt/c/Users/bjorn/source/repos/k1xm/DXLog.net/DXLog.net/Database/13COLONIES_db.txt
+Uploaded 13COLONIES_db.txt with 2551 lines
+-----
+Nothing new: AWT.txt
+Appended base file to AWT.txt
+Name length limit set to 10
+Longest name is "GIANFRANCO" with 10 characters
+Created A1CWC_db.txt
+Updated /mnt/c/Users/bjorn/source/repos/k1xm/DXLog.net/DXLog.net/Database/A1CWC_db.txt
+Uploaded A1CWC_db.txt with 20254 lines
+Nothing new: QSOP_AC.txt
+Appended base file to QSOP_AC.txt
+Created ACQP_db.txt
+Updated /mnt/c/Users/bjorn/source/repos/k1xm/DXLog.net/DXLog.net/Database/ACQP_db.txt
+Uploaded ACQP_db.txt with 2695 lines
+Nothing new: QSOP_AL.txt
+Appended base file to QSOP_AL.txt
+Ignored: "DL3DXX,DL,"
+Ignored: "F8PDR,F,"
+Ignored: "HA8IB,HA,"
+Ignored: "LA8OM,LA,"
+Ignored: "OM2VL,OM,"
+Ignored: "SP5SA,SP,"
+Ignored: "UA3AGW,UA,"
+Ignored: "W3ZJ,DC,"
+Created AQP_db.txt
+Updated /mnt/c/Users/bjorn/source/repos/k1xm/DXLog.net/DXLog.net/Database/AQP_db.txt
+Uploaded AQP_db.txt with 4260 lines
+Nothing new: ARI-DX.txt
+Appended base file to ARI-DX.txt
+Created ARI_DX_db.txt
+Updated /mnt/c/Users/bjorn/source/repos/k1xm/DXLog.net/DXLog.net/Database/ARI_DX_db.txt
+Uploaded ARI_DX_db.txt with 1122 lines
+Nothing new: QSOP_AR.txt
+Appended base file to QSOP_AR.txt
+Ignored: "K5UR,PULA,"
+Ignored: "W3ZJ,DC,"
+Ignored: "W5EIM,DC,"
+Created ARQP_db.txt
+Updated /mnt/c/Users/bjorn/source/repos/k1xm/DXLog.net/DXLog.net/Database/ARQP_db.txt
+Uploaded ARQP_db.txt with 3845 lines
+Nothing new: ARRL-10M.txt
+Appended base file to ARRL-10M.txt
+Ignored: "AA7JV,R2,"
+Irregular exchange NS for Canadian call VA2MM
+Irregular exchange QC for Canadian call VA3WA
+Irregular exchange NB for Canadian call VE1AFY
+Irregular exchange NB for Canadian call VE1RF
+Irregular exchange ON for Canadian call VE2JM
+Irregular exchange QC for Canadian call VE3FK
+Ignored: "VE8GER,NWT,"
+Ignored: "VO1OP,NL,"
+Ignored: "W0ODS,R3,"
+Created ARRL_10M_db.txt
+Updated /mnt/c/Users/bjorn/source/repos/k1xm/DXLog.net/DXLog.net/Database/ARRL_10M_db.txt
+Uploaded ARRL_10M_db.txt with 19940 lines
+Nothing new: ARRL-160M.txt
+Appended base file to ARRL-160M.txt
+Irregular exchange QC for Canadian call VA3WA
+Problem RAC section : "VE1ANU,MAR,"
+Problem RAC section : "VE1DX,MAR,"
+Problem RAC section : "VE1OP,MAR,"
+Problem RAC section : "VE1ZJ,MAR,"
+Problem RAC section : "VE1ZZ,MAR,"
+Problem RAC section : "VE8EV,NT,"
+Problem RAC section : "VE9AA,MAR,"
+Problem RAC section : "VE9MM,MAR,"
+Problem RAC section : "VE9OA,MAR,"
+Problem RAC section : "VE9SF,MAR,"
+Problem RAC section : "VY1AAA,NT,"
+Problem RAC section : "VY2LI,MAR,"
+Problem ARRL section: "WF2W,NY,"
+Irregular exchange QC for Canadian call VE6EX
+Created ARRL_160M_db.txt
+Updated /mnt/c/Users/bjorn/source/repos/k1xm/DXLog.net/DXLog.net/Database/ARRL_160M_db.txt
+Uploaded ARRL_160M_db.txt with 13331 lines
+Nothing new: ARRL-DX-CW.txt
+Appended base file to ARRL-DX-CW.txt
+Created ARRL_DX_CW_db.txt
+Updated /mnt/c/Users/bjorn/source/repos/k1xm/DXLog.net/DXLog.net/Database/ARRL_DX_CW_db.txt
+Uploaded ARRL_DX_CW_db.txt with 32571 lines
+Nothing new: ARRL-DX-SSB.txt
+Appended base file to ARRL-DX-SSB.txt
+Created ARRL_DX_SSB_db.txt
+Updated /mnt/c/Users/bjorn/source/repos/k1xm/DXLog.net/DXLog.net/Database/ARRL_DX_SSB_db.txt
+Uploaded ARRL_DX_SSB_db.txt with 31669 lines
+Nothing new: ARRL-FD.txt
+Appended base file to ARRL-FD.txt
+Problem DX station  : "9Y4D,599,2A,"
+Problem ARRL section: "K1BZM,4E,MA,"
+Problem ARRL section: "K4LOJ,2A,NB,"
+Problem ARRL section: "KC1VSQ,1A,MA,"
+Problem ARRL section: "KD2VRL,1D,ENJ,"
+Problem ARRL section: "KF0LJM,1D,DX,"
+Problem DX station  : "OK2TS,3A,GA,"
+Created ARRL_FD_db.txt
+Updated /mnt/c/Users/bjorn/source/repos/k1xm/DXLog.net/DXLog.net/Database/ARRL_FD_db.txt
+Uploaded ARRL_FD_db.txt with 20157 lines
+Nothing new: ARRL-RTTY.txt
+Appended base file to ARRL-RTTY.txt
+Ignored: "CO7DSR,CUBA,"
+Ignored: "CX7SS,URUGUAY,"
+Ignored: "F6AGM,FRANCE,"
+Ignored: "HH2AA,HAITI,"
+Ignored: "HI3K,HI,"
+Ignored: "HI3MM,HI,"
+Ignored: "HP3SS,PANAMA,"
+Ignored: "IV3ARJ,ITALY,"
+Ignored: "J35X,GRENADA,"
+Ignored: "J42L,GREECE,"
+Ignored: "LW2EIY,ARGENTINA,"
+Ignored: "NP4TX,PR,"
+Ignored: "ON6NL,BELGIUM,"
+Ignored: "P49X,ARUBA,"
+Ignored: "PP5DZ,SC,"
+Ignored: "PP5FZ,SC,"
+Ignored: "PP5TG,SC,"
+Ignored: "PP5TI,SC,"
+Ignored: "PY2MNL,BRAZIL,"
+Ignored: "PY2SHF,BRAZIL,"
+Ignored: "PY4AZ,BRAZIL,"
+Ignored: "PZ5RA,SURINAME,"
+Ignored: "S52D,SLOVENIA,"
+Ignored: "S53M,SLOVENIA,"
+Ignored: "SN7Q,POLAND,"
+Ignored: "TG9ADQ,GUATEMALA,"
+Ignored: "TG9ANF,GUATEMALA,"
+Ignored: "V31MA,BELIZE,"
+Ignored: "WP3C,PR,"
+Ignored: "XE2BCS,MEXICO,"
+Ignored: "XE2N,NL,"
+Ignored: "YV4ABR,VENEZUELA,"
+Ignored: "YV4BCD,VENEZUELA,"
+Created ARRL_RTTY_db.txt
+Updated /mnt/c/Users/bjorn/source/repos/k1xm/DXLog.net/DXLog.net/Database/ARRL_RTTY_db.txt
+Uploaded ARRL_RTTY_db.txt with 14990 lines
+Nothing new: ARRL-SCR.txt
+Appended base file to ARRL-SCR.txt
+Ignored: "6Y5CB,I,,"
+Ignored: "CT7AZT,I,,"
+Ignored: "EI9JU,I,EI,"
+Ignored: "HI8RD,,HI,"
+Ignored: "KA4PJZ,I,,"
+Ignored: "N2NWK,I,,"
+Ignored: "OK4YL,,OK,"
+Ignored: "PD1JN,I,,"
+Ignored: "PD7V,I,,"
+Ignored: "PP5KE,,SC,"
+Ignored: "S51DX,I,S5,"
+Ignored: "T77LA,I,,"
+Ignored: "VO1GO,,NF,"
+Ignored: "VO1GU,,NF,"
+Ignored: "VO1TH,,NF,"
+Ignored: "VO1VOC,,NF,"
+Ignored: "W3IJZ,I,,"
+Ignored: "WQ0X,I,,"
+Created ARRL_SCR_db.txt
+Updated /mnt/c/Users/bjorn/source/repos/k1xm/DXLog.net/DXLog.net/Database/ARRL_SCR_db.txt
+Uploaded ARRL_SCR_db.txt with 13402 lines
+Nothing new: ARRL-SS-CW.txt
+Problem entry: "S52AW,,00,,"
+Created ARRL_SS_CW_db.txt
+Updated /mnt/c/Users/bjorn/source/repos/k1xm/DXLog.net/DXLog.net/Database/ARRL_SS_CW_db.txt
+Uploaded ARRL_SS_CW_db.txt with 10692 lines
+Nothing new: ARRL-SS-SSB.txt
+Created ARRL_SS_SSB_db.txt
+Updated /mnt/c/Users/bjorn/source/repos/k1xm/DXLog.net/DXLog.net/Database/ARRL_SS_SSB_db.txt
+Uploaded ARRL_SS_SSB_db.txt with 9738 lines
+Nothing new: QSOP_AZ.txt
+Appended base file to QSOP_AZ.txt
+Ignored: "AG6AU,SV,"
+Irregular exchange NB for Canadian call VE1AFY
+Ignored: "VO1TH,NF,"
+Ignored: "W7WW,AZYMA,"
+Ignored: "W7YS,AZCNO,"
+Ignored: "WA6FWN,SV,"
+Created AZQP_db.txt
+Updated /mnt/c/Users/bjorn/source/repos/k1xm/DXLog.net/DXLog.net/Database/AZQP_db.txt
+Uploaded AZQP_db.txt with 16503 lines
+Nothing new: QSOP_BCC.txt
+Created BCCQP_db.txt
+Updated /mnt/c/Users/bjorn/source/repos/k1xm/DXLog.net/DXLog.net/Database/BCCQP_db.txt
+Uploaded BCCQP_db.txt with 361 lines
+Nothing new: QSOP_BC.txt
+Appended base file to QSOP_BC.txt
+Ignored: "VA3WEZ,AZ,"
+Ignored: "VA7LTX,RIC,"
+Ignored: "VA7OM,MMF,"
+Irregular exchange NB for Canadian call VE1AFY
+Irregular exchange NB for Canadian call VE1RF
+Ignored: "VE7ARN,KTC,"
+Ignored: "VE7BLW,NVA,"
+Ignored: "VE7CA,NVA,"
+Ignored: "VE7DDG,RIC,"
+Ignored: "VE7IIF,MMF,"
+Ignored: "VE7JAR,NOS,"
+Ignored: "VE7JBQ,SWK,"
+Ignored: "VE7WJ,NVA,"
+Ignored: "VO1COD,NF,"
+Ignored: "VO1GO,NF,"
+Ignored: "VO1KGZ,NF,"
+Ignored: "VO2AC,LB,"
+Ignored: "VO2NS,LB,"
+Created BCQP_db.txt
+Updated /mnt/c/Users/bjorn/source/repos/k1xm/DXLog.net/DXLog.net/Database/BCQP_db.txt
+Uploaded BCQP_db.txt with 16689 lines
+Nothing new: QSOP_CA.txt
+Appended base file to QSOP_CA.txt
+Ignored: "VE1OP,MR,"
+Ignored: "VE9VIC,MR,"
+Irregular exchange NT for Canadian call VY1JA
+Created CQP_db.txt
+Updated /mnt/c/Users/bjorn/source/repos/k1xm/DXLog.net/DXLog.net/Database/CQP_db.txt
+Uploaded CQP_db.txt with 8911 lines
+Nothing new: CBNR.txt
+Appended base file to CBNR.txt
+Created CBNR_db.txt
+Updated /mnt/c/Users/bjorn/source/repos/k1xm/DXLog.net/DXLog.net/Database/CBNR_db.txt
+Uploaded CBNR_db.txt with 234 lines
+Nothing new: CISADANE-CONTEST.txt
+Created CISADANE_db.txt
+Updated /mnt/c/Users/bjorn/source/repos/k1xm/DXLog.net/DXLog.net/Database/CISADANE_db.txt
+Uploaded CISADANE_db.txt with 623 lines
+Nothing new: QSOP_CO.txt
+Appended base file to QSOP_CO.txt
+Created COQP_db.txt
+Updated /mnt/c/Users/bjorn/source/repos/k1xm/DXLog.net/DXLog.net/Database/COQP_db.txt
+Uploaded COQP_db.txt with 15452 lines
+Nothing new: QSOP_CP.txt
+Appended base file to QSOP_CP.txt
+Ignored: "VA6CNC,EWE,"
+Ignored: "VA6WLT,CFL,"
+Ignored: "VE4MG,DAU,"
+Ignored: "VE4MR,BRS,"
+Ignored: "VE5KS,CYP,"
+Ignored: "VE6AX,CSD,"
+Ignored: "VE6KK,CRR,"
+Ignored: "VE6RST,EWE,"
+Ignored: "VE6WMS,CRR,"
+Created CPQP_db.txt
+Updated /mnt/c/Users/bjorn/source/repos/k1xm/DXLog.net/DXLog.net/Database/CPQP_db.txt
+Uploaded CPQP_db.txt with 14797 lines
+Nothing new: CQ-160-CW.txt
+Appended base file to CQ-160-CW.txt
+Irregular exchange NB for Canadian call VE1RF
+Ignored: "VY2LI,PEI,"
+Irregular exchange NF for Canadian call VO2FF
+Created CQ160_CW_db.txt
+Updated /mnt/c/Users/bjorn/source/repos/k1xm/DXLog.net/DXLog.net/Database/CQ160_CW_db.txt
+Uploaded CQ160_CW_db.txt with 15628 lines
+Nothing new: CQ-160-SSB.txt
+Appended base file to CQ-160-SSB.txt
+Irregular exchange NB for Canadian call VE1RF
+Ignored: "VY2LI,PEI,"
+Irregular exchange NF for Canadian call VO2FF
+Created CQ160_SSB_db.txt
+Updated /mnt/c/Users/bjorn/source/repos/k1xm/DXLog.net/DXLog.net/Database/CQ160_SSB_db.txt
+Uploaded CQ160_SSB_db.txt with 15593 lines
+Nothing new: CQ-WW-RTTY.txt
+Appended base file to CQ-WW-RTTY.txt
+Ignored: "HI3K,HI,"
+Ignored: "HI3MM,HI,"
+Ignored: "HI3R,HI,"
+Ignored: "HI6M,HI,"
+Ignored: "HI8RD,HI,"
+Ignored: "LA8OM,LA,"
+Ignored: "OK1AY,OK,"
+Ignored: "OK1DXX,OK,"
+Ignored: "OK1OA,OK,"
+Ignored: "ON4ATK,ON,"
+Ignored: "OT6M,ON,"
+Ignored: "PA3ARM,PA,"
+Ignored: "PC4H,PA,"
+Ignored: "PP5AB,SC,"
+Ignored: "PP5AX,SC,"
+Ignored: "PP5BA,SC,"
+Ignored: "PP5BC,SC,"
+Ignored: "PP5BK,SC,"
+Ignored: "PP5BP,SC,"
+Ignored: "PP5BZ,SC,"
+Ignored: "PP5CG,SC,"
+Ignored: "PP5CIT,SC,"
+Ignored: "PP5DKM,SC,"
+Ignored: "PP5DZ,SC,"
+Ignored: "PP5FB,SC,"
+Ignored: "PP5FZ,SC,"
+Ignored: "PP5JR,SC,"
+Ignored: "PP5KC,SC,"
+Ignored: "PP5KG,SC,"
+Ignored: "PP5KJ,SC,"
+Ignored: "PP5KP,SC,"
+Ignored: "PP5KR,SC,"
+Ignored: "PP5NY,SC,"
+Ignored: "PP5RG,SC,"
+Ignored: "PP5RP,SC,"
+Ignored: "PP5TG,SC,"
+Ignored: "PP5TI,SC,"
+Ignored: "PP5VX,SC,"
+Ignored: "PP5WX,SC,"
+Ignored: "PP5XA,SC,"
+Ignored: "PP5ZB,SC,"
+Ignored: "PP5ZF,SC,"
+Ignored: "PP5ZM,SC,"
+Ignored: "PP5ZP,SC,"
+Ignored: "PP5ZW,SC,"
+Ignored: "PP7DX,AL,"
+Ignored: "PP7LP,AL,"
+Ignored: "PT5J,SC,"
+Ignored: "PT9TI,MS,"
+Ignored: "PU7ASP,AL,"
+Ignored: "PY7BC,PE,"
+Ignored: "PY7GB,PE,"
+Ignored: "PY7KG,PE,"
+Ignored: "PY7RP,PE,"
+Ignored: "PY7XC,PE,"
+Ignored: "PY7ZB,PE,"
+Ignored: "PY8ML,PA,"
+Ignored: "PY8WW,PA,"
+Irregular exchange ON for Canadian call VE6BIR
+Ignored: "VE8DAV,NT,"
+Ignored: "VE8NSD,NT,"
+Ignored: "VO1OP,NL,"
+Ignored: "XE1UYS,IL,"
+Ignored: "XE2N,NL,"
+Ignored: "XE2OK,NL,"
+Ignored: "XE2W,NL,"
+Ignored: "YO7ARY,CT,"
+Ignored: "ZY5A,SC,"
+Irregular exchange NF for Canadian call VO2FF
+Created CQWWR_db.txt
+Updated /mnt/c/Users/bjorn/source/repos/k1xm/DXLog.net/DXLog.net/Database/CQWWR_db.txt
+Uploaded CQWWR_db.txt with 16018 lines
+Nothing new: 9A-DX.txt
+Appended base file to 9A-DX.txt
+Created 9ADX_db.txt
+Updated /mnt/c/Users/bjorn/source/repos/k1xm/DXLog.net/DXLog.net/Database/9ADX_db.txt
+Uploaded 9ADX_db.txt with 298 lines
+Nothing new: CVA-DX-CW.txt
+Appended base file to CVA-DX-CW.txt
+Ignored: "PP5AX,RB,"
+Ignored: "PP5RG,RB,"
+Ignored: "PR2MM,15,"
+Ignored: "PS7KC,RB,"
+Ignored: "PU4MMZ,RB,"
+Ignored: "PY1FJ,15,"
+Ignored: "PY1GAM,RB,"
+Ignored: "PY2AA,GA,"
+Ignored: "PY2CTF,15,"
+Ignored: "PY2DPM,15,"
+Ignored: "PY2IAX,QRP,"
+Ignored: "PY2MLO,QRP,"
+Ignored: "PY2NNM,QRP,"
+Ignored: "PY2TI,RB,"
+Ignored: "PY2XV,RB,"
+Ignored: "PY2ZW,RB,"
+Ignored: "PY4GG,QRP,"
+Ignored: "PY4TC,RB,"
+Ignored: "PY5HR,RB,"
+Ignored: "PY7AHA,QRP,"
+Ignored: "PY8RG,QRP,"
+Ignored: "ZW7M,13,"
+Ignored: "ZZ2T,15,"
+Created CVADX_db.txt
+Updated /mnt/c/Users/bjorn/source/repos/k1xm/DXLog.net/DXLog.net/Database/CVADX_db.txt
+Uploaded CVADX_db.txt with 196 lines
+Nothing new: CWOPS.txt
+Appended base file to CWOPS.txt
+Ignored1: "4O3RB,,4O,"
+Ignored1: "9A2UI,,9A,"
+Problem name ignored: "CO8ZZ,RAúL,1682,"
+Ignored1: "D4DX,,D4,"
+Ignored1: "E77F,,E7,"
+Ignored1: "F8BCU,,F,"
+Exchange is "EXCH" for G0LLX but should probably be "G"
+Ignored1: "G0LLX,NAME,EXCH,"
+Ignored1: "G3RTU,,G,"
+Ignored1: "G3WPF,,G,"
+Ignored1: "G4AAV,,G,"
+Ignored1: "G4ENZ,,G,"
+Exchange is "EXCH" for G4YTK but should probably be "G"
+Ignored1: "G4YTK,NAME,EXCH,"
+Ignored1: "G4ZYU,,G,"
+Exchange is "20003" for GW2CWO but should probably be "GW"
+Ignored1: "GW2CWO,WALES,20003,"
+Ignored1: "IK1PMR,,I,"
+Ignored1: "IK3QAR,,I,"
+Ignored1: "IN3MNS,,I,"
+Problem name ignored: "K4AEN,TOM/TOMMY,1861,"
+Ignored1: "KE2CWO,HUDSON,20006,"
+Problem name ignored: "KS4CR,MARTY PRICE,3985,"
+Problem name ignored: "N4IN,DAVE/DES,3677,"
+Exchange is "R9" for R9AE but should probably be "UA9"
+Problem name ignored: "TA7I,ÖZKAN,2646,"
+Problem name ignored: "VU3SPD,SPEED OR SREE,3499,"
+Ignored1: "W4LOO,NONAME,NONO,"
+Highest member number is 4063
+Longest name is "CHRISTINE" with 9 characters
+Created CWT_db.txt
+Updated /mnt/c/Users/bjorn/source/repos/k1xm/DXLog.net/DXLog.net/Database/CWT_db.txt
+Uploaded CWT_db.txt with 7742 lines
+Nothing new: WAG.txt
+Appended base file to WAG.txt
+Longest DOK is "26ILLW" with 6 characters
+Created DOK_db.txt
+Updated /mnt/c/Users/bjorn/source/repos/k1xm/DXLog.net/DXLog.net/Database/DOK_db.txt
+Uploaded DOK_db.txt with 6403 lines
+Nothing new: EA-MAJESTAD-CW.txt
+Appended base file to EA-MAJESTAD-CW.txt
+Created EA_db.txt
+Updated /mnt/c/Users/bjorn/source/repos/k1xm/DXLog.net/DXLog.net/Database/EA_db.txt
+Uploaded EA_db.txt with 25826 lines
+Nothing new: EUDXC.txt
+Appended base file to EUDXC.txt
+Ignored: "OK1YR,CZ20,"
+Created EUDXC_db.txt
+Updated /mnt/c/Users/bjorn/source/repos/k1xm/DXLog.net/DXLog.net/Database/EUDXC_db.txt
+Uploaded EUDXC_db.txt with 4875 lines
+Nothing new: QSOP_FL.txt
+Appended base file to QSOP_FL.txt
+Irregular exchange NB for Canadian call VE1AFY
+Irregular exchange NS for Canadian call VE9EZ
+Ignored: "VO1TH,NF,"
+Ignored: "VO1VOC,NF,"
+Ignored: "VO2NS,LB,"
+Created FLQP_db.txt
+Updated /mnt/c/Users/bjorn/source/repos/k1xm/DXLog.net/DXLog.net/Database/FLQP_db.txt
+Uploaded FLQP_db.txt with 8139 lines
+Nothing new: FRPHF.txt
+Appended base file to FRPHF.txt
+Ignored: "PY2AA,GA,"
+Created FRPHF_db.txt
+Updated /mnt/c/Users/bjorn/source/repos/k1xm/DXLog.net/DXLog.net/Database/FRPHF_db.txt
+Uploaded FRPHF_db.txt with 196 lines
+Nothing new: GC.txt
+Appended base file to GC.txt
+Created GAGARIN_KUP_db.txt
+Updated /mnt/c/Users/bjorn/source/repos/k1xm/DXLog.net/DXLog.net/Database/GAGARIN_KUP_db.txt
+Uploaded GAGARIN_KUP_db.txt with 45 lines
+Nothing new: QSOP_GA.txt
+Appended base file to QSOP_GA.txt
+Irregular exchange NB for Canadian call VE1AFY
+Ignored: "VO1COD,NF,"
+Ignored: "VO1GU,NF,"
+Ignored: "VO2MS,LB,"
+Created GAQP_db.txt
+Updated /mnt/c/Users/bjorn/source/repos/k1xm/DXLog.net/DXLog.net/Database/GAQP_db.txt
+Uploaded GAQP_db.txt with 6103 lines
+Nothing new: HA3NS-SPRINT.txt
+Appended base file to HA3NS-SPRINT.txt
+Created HACWG_db.txt
+Updated /mnt/c/Users/bjorn/source/repos/k1xm/DXLog.net/DXLog.net/Database/HACWG_db.txt
+Uploaded HACWG_db.txt with 250 lines
+Nothing new: HA-DX.txt
+Appended base file to HA-DX.txt
+Ignored: "HA1ZH,154,"
+Ignored: "HA3LI,128,"
+Ignored: "HA3MN,101,"
+Ignored: "HA3MQ,105,"
+Ignored: "HA3MY,104,"
+Ignored: "HA4XH,020,"
+Ignored: "HA5MY,007,"
+Ignored: "HA5NB,175,"
+Ignored: "HA8MT,078,"
+Ignored: "HA8VK,150,"
+Ignored: "HG1S,023,"
+Ignored: "HG3DX,030,"
+Created HADX_db.txt
+Updated /mnt/c/Users/bjorn/source/repos/k1xm/DXLog.net/DXLog.net/Database/HADX_db.txt
+Uploaded HADX_db.txt with 3033 lines
+Nothing new: HAM-SPIRIT.txt
+Created HAMSPIRIT_db.txt
+Updated /mnt/c/Users/bjorn/source/repos/k1xm/DXLog.net/DXLog.net/Database/HAMSPIRIT_db.txt
+Uploaded HAMSPIRIT_db.txt with 2075 lines
+Nothing new: HELVETIA.txt
+Appended base file to HELVETIA.txt
+Created Helvetia_db.txt
+Updated /mnt/c/Users/bjorn/source/repos/k1xm/DXLog.net/DXLog.net/Database/Helvetia_db.txt
+Uploaded Helvetia_db.txt with 3158 lines
+Nothing new: QSOP_HI.txt
+Appended base file to QSOP_HI.txt
+Ignored: "KH6FA,BK29,"
+Ignored: "KH6RDO,BK29,"
+Ignored: "VO1CH,NF,"
+Created HIQP_db.txt
+Updated /mnt/c/Users/bjorn/source/repos/k1xm/DXLog.net/DXLog.net/Database/HIQP_db.txt
+Uploaded HIQP_db.txt with 4521 lines
+Nothing new: QSOP_IA.txt
+Appended base file to QSOP_IA.txt
+Created IAQP_db.txt
+Updated /mnt/c/Users/bjorn/source/repos/k1xm/DXLog.net/DXLog.net/Database/IAQP_db.txt
+Uploaded IAQP_db.txt with 14531 lines
+Nothing new: ICWC-MST.txt
+Appended base file to ICWC-MST.txt
+Longest name is "FRANCESCO" with 9 characters
+Created ICWCMST_db.txt
+Updated /mnt/c/Users/bjorn/source/repos/k1xm/DXLog.net/DXLog.net/Database/ICWCMST_db.txt
+Uploaded ICWCMST_db.txt with 8039 lines
+Nothing new: QSOP_ID.txt
+Appended base file to QSOP_ID.txt
+Ignored: "DJ5MW,DL,"
+Ignored: "F1EBN,F,"
+Ignored: "F5FRM,F,"
+Ignored: "F8PDR,F,"
+Ignored: "G3WPF,G,"
+Ignored: "LA8OM,LA,"
+Ignored: "LY5W,LY,"
+Ignored: "OM2VL,OM,"
+Ignored: "OZ6CM,OZ,"
+Ignored: "SP5SA,SP,"
+Ignored: "VO1GO,NF,"
+Ignored: "XE2N,NL,"
+Created IDQP_db.txt
+Updated /mnt/c/Users/bjorn/source/repos/k1xm/DXLog.net/DXLog.net/Database/IDQP_db.txt
+Uploaded IDQP_db.txt with 2971 lines
+Nothing new: SCRY.txt
+Appended base file to SCRY.txt
+Created IG-RY_db.txt
+Updated /mnt/c/Users/bjorn/source/repos/k1xm/DXLog.net/DXLog.net/Database/IG-RY_db.txt
+Uploaded IG-RY_db.txt with 4629 lines
+Nothing new: QSOP_IL.txt
+Appended base file to QSOP_IL.txt
+Irregular exchange NB for Canadian call VE1AFY
+Irregular exchange NS for Canadian call VE9EZ
+Ignored: "VO1GU,NF,"
+Ignored: "VO1NE,NF,"
+Ignored: "VO1VOC,NF,"
+Created ILQP_db.txt
+Updated /mnt/c/Users/bjorn/source/repos/k1xm/DXLog.net/DXLog.net/Database/ILQP_db.txt
+Uploaded ILQP_db.txt with 5283 lines
+Nothing new: QSOP_IN7QPNE_DE.txt
+Appended base file to QSOP_IN7QPNE_DE.txt
+Created IN7QPNEDE_db.txt
+Updated /mnt/c/Users/bjorn/source/repos/k1xm/DXLog.net/DXLog.net/Database/IN7QPNEDE_db.txt
+Uploaded IN7QPNEDE_db.txt with 10436 lines
+Nothing new: JIDX-CW.txt
+Appended base file to JIDX-CW.txt
+Created JIDXC_db.txt
+Updated /mnt/c/Users/bjorn/source/repos/k1xm/DXLog.net/DXLog.net/Database/JIDXC_db.txt
+Uploaded JIDXC_db.txt with 23596 lines
+Nothing new: K1USNSST.txt
+Appended base file to K1USNSST.txt
+Problem line: "HI3K,TINO,HI,"
+Problem line: "OK4YL,ALENA,OK,"
+Problem line: "PP5VX,,SC,"
+Problem line: "PP5WX,,SC,"
+Problem line: "SM4IVE,LARS,SM,"
+Problem Canadian exchange: "VO1AW,BRIAN,NL,"
+Problem line: "VO1AW,BRIAN,NL,"
+Longest name is "FREDERICK" with 9 characters
+Created K1USN_SST_db.txt
+Updated /mnt/c/Users/bjorn/source/repos/k1xm/DXLog.net/DXLog.net/Database/K1USN_SST_db.txt
+Uploaded K1USN_SST_db.txt with 11524 lines
+Nothing new: QSOP_KS.txt
+Appended base file to QSOP_KS.txt
+Irregular exchange NB for Canadian call VE1AFY
+Irregular exchange NS for Canadian call VE9EZ
+Ignored: "VO1SW,NF,"
+Ignored: "W5EIM,DC,"
+Created KSQP_db.txt
+Updated /mnt/c/Users/bjorn/source/repos/k1xm/DXLog.net/DXLog.net/Database/KSQP_db.txt
+Uploaded KSQP_db.txt with 6606 lines
+Nothing new: QSOP_KY.txt
+Appended base file to QSOP_KY.txt
+Irregular exchange NB for Canadian call VE1AFY
+Created KYQP_db.txt
+Updated /mnt/c/Users/bjorn/source/repos/k1xm/DXLog.net/DXLog.net/Database/KYQP_db.txt
+Uploaded KYQP_db.txt with 4216 lines
+Nothing new: LABRE-DX.txt
+Appended base file to LABRE-DX.txt
+Created LABREDX_db.txt
+Updated /mnt/c/Users/bjorn/source/repos/k1xm/DXLog.net/DXLog.net/Database/LABREDX_db.txt
+Uploaded LABREDX_db.txt with 90 lines
+Nothing new: LABRE-QRS10.txt
+Appended base file to LABRE-QRS10.txt
+Ignored: "PR1T,GA,"
+Ignored: "PY2AA,ORG,"
+Ignored: "PY2GEG,GA,"
+Ignored: "PY3ML,BP,"
+Created LABREQRS_db.txt
+Updated /mnt/c/Users/bjorn/source/repos/k1xm/DXLog.net/DXLog.net/Database/LABREQRS_db.txt
+Uploaded LABREQRS_db.txt with 61 lines
+Nothing new: QSOP_LA.txt
+Appended base file to QSOP_LA.txt
+Ignored: "VO1AW,NF,"
+Ignored: "VO1GO,NF,"
+Created LAQP_db.txt
+Updated /mnt/c/Users/bjorn/source/repos/k1xm/DXLog.net/DXLog.net/Database/LAQP_db.txt
+Uploaded LAQP_db.txt with 3955 lines
+Nothing new: LZ-DX.txt
+Appended base file to LZ-DX.txt
+Created LZDX_db.txt
+Updated /mnt/c/Users/bjorn/source/repos/k1xm/DXLog.net/DXLog.net/Database/LZDX_db.txt
+Uploaded LZDX_db.txt with 618 lines
+Nothing new: MARATONA-QRS10-CW.txt
+Appended base file to MARATONA-QRS10-CW.txt
+Ignored: "PY1AA,GA,"
+Ignored: "PY2AA,GA,"
+Ignored: "ZW2CNN,GA,"
+Created MARATONAQRS_db.txt
+Updated /mnt/c/Users/bjorn/source/repos/k1xm/DXLog.net/DXLog.net/Database/MARATONAQRS_db.txt
+Uploaded MARATONAQRS_db.txt with 68 lines
+Nothing new: QSOP_MDC.txt
+Appended base file to QSOP_MDC.txt
+Created MDQP_db.txt
+Updated /mnt/c/Users/bjorn/source/repos/k1xm/DXLog.net/DXLog.net/Database/MDQP_db.txt
+Uploaded MDQP_db.txt with 3848 lines
+Nothing new: QSOP_ME.txt
+Appended base file to QSOP_ME.txt
+Ignored: "VO1OP,NL,"
+Created MEQP_db.txt
+Updated /mnt/c/Users/bjorn/source/repos/k1xm/DXLog.net/DXLog.net/Database/MEQP_db.txt
+Uploaded MEQP_db.txt with 15723 lines
+Nothing new: QSOP_MI.txt
+Appended base file to QSOP_MI.txt
+Irregular exchange SK for Canadian call VA2WY
+Ignored: "VO1TH,NF,"
+Created MIQP_db.txt
+Updated /mnt/c/Users/bjorn/source/repos/k1xm/DXLog.net/DXLog.net/Database/MIQP_db.txt
+Uploaded MIQP_db.txt with 4480 lines
+Nothing new: QSOP_MN.txt
+Appended base file to QSOP_MN.txt
+Irregular exchange NB for Canadian call VE1AFY
+Collected 18823 calls
+Longest name is "CHRISTOPHER" with 11 characters
+Created MNQP_db.txt
+Updated /mnt/c/Users/bjorn/source/repos/k1xm/DXLog.net/DXLog.net/Database/MNQP_db.txt
+Uploaded MNQP_db.txt with 5766 lines
+Nothing new: QSOP_MO.txt
+Appended base file to QSOP_MO.txt
+Ignored: "VE1RSM,MAR,"
+Ignored: "VE9AA,MAR,"
+Ignored: "VO1GU,NF,"
+Ignored: "VO1TH,NF,"
+Created MOQP_db.txt
+Updated /mnt/c/Users/bjorn/source/repos/k1xm/DXLog.net/DXLog.net/Database/MOQP_db.txt
+Uploaded MOQP_db.txt with 5761 lines
+Nothing new: QSOP_MS.txt
+Appended base file to QSOP_MS.txt
+Ignored: "VE9RLW,MAR,"
+Ignored: "VO1GO,NF,"
+Created MSQP_db.txt
+Updated /mnt/c/Users/bjorn/source/repos/k1xm/DXLog.net/DXLog.net/Database/MSQP_db.txt
+Uploaded MSQP_db.txt with 3752 lines
+Nothing new: NAQP-CW.txt
+Appended base file to NAQP-CW.txt
+Irregular exchange NB for Canadian call VE1AFY
+Created MTQP_db.txt
+Updated /mnt/c/Users/bjorn/source/repos/k1xm/DXLog.net/DXLog.net/Database/MTQP_db.txt
+Uploaded MTQP_db.txt with 13648 lines
+Nothing new: NAQP-CW.txt
+Appended base file to NAQP-CW.txt
+Ignored: "KH0W,TOM,DX,"
+Irregular exchange NB for Canadian call VE1AFY
+Ignored: "VO1CH,,NF,"
+Ignored: "VO1GO,GREG,NF,"
+Ignored: "VO1KVT,KEN,NF,"
+Ignored: "VO1TX,CHRIS,NF,"
+Ignored: "VO1VOC,,NF,"
+Ignored: "VO2VC,,LB,"
+Ignored: "WP3X,MAX,DX,"
+Longest name is "GIANFRANCO" with 10 characters
+Created NAQP_CW_db.txt
+Updated /mnt/c/Users/bjorn/source/repos/k1xm/DXLog.net/DXLog.net/Database/NAQP_CW_db.txt
+Uploaded NAQP_CW_db.txt with 14040 lines
+Nothing new: NAQP-RTTY.txt
+Appended base file to NAQP-RTTY.txt
+Ignored: "KH0W,TOM,DX,"
+Irregular exchange NB for Canadian call VE1AFY
+Ignored: "VO1CH,CHRIS,NF,"
+Ignored: "VO1GO,GREG,NF,"
+Ignored: "VO1KVT,KEN,NF,"
+Ignored: "VO1TX,CHRIS,NF,"
+Ignored: "VO1VOC,,NF,"
+Ignored: "VO2VC,,LB,"
+Ignored: "WP3X,MAX,DX,"
+Longest name is "GIANFRANCO" with 10 characters
+Created NAQP_RTTY_db.txt
+Updated /mnt/c/Users/bjorn/source/repos/k1xm/DXLog.net/DXLog.net/Database/NAQP_RTTY_db.txt
+Uploaded NAQP_RTTY_db.txt with 14043 lines
+Nothing new: NAQP-SSB.txt
+Appended base file to NAQP-SSB.txt
+Ignored: "KH0W,TOM,DX,"
+Irregular exchange NB for Canadian call VE1AFY
+Irregular exchange NB for Canadian call VE1RF
+Ignored: "VO1CH,,NF,"
+Ignored: "VO1KVT,KEN,NF,"
+Ignored: "VO1TX,CHRIS,NF,"
+Ignored: "VO1VOC,,NF,"
+Ignored: "VO2VC,,LB,"
+Longest name is "CHRISTIAN" with 9 characters
+Created NAQP_SSB_db.txt
+Updated /mnt/c/Users/bjorn/source/repos/k1xm/DXLog.net/DXLog.net/Database/NAQP_SSB_db.txt
+Uploaded NAQP_SSB_db.txt with 13805 lines
+Nothing new: QSOP_NC.txt
+Appended base file to QSOP_NC.txt
+Ignored: "VA3HES,ONS,"
+Irregular exchange NB for Canadian call VE1AFY
+Ignored: "VE1RPX,MAR,"
+Ignored: "VE3JSO,ONS,"
+Ignored: "VO1TH,NF,"
+Created NCQP_db.txt
+Updated /mnt/c/Users/bjorn/source/repos/k1xm/DXLog.net/DXLog.net/Database/NCQP_db.txt
+Uploaded NCQP_db.txt with 15690 lines
+Nothing new: QSOP_ND.txt
+Appended base file to QSOP_ND.txt
+Ignored: "VO1TH,NF,"
+Created NDQP_db.txt
+Updated /mnt/c/Users/bjorn/source/repos/k1xm/DXLog.net/DXLog.net/Database/NDQP_db.txt
+Uploaded NDQP_db.txt with 3460 lines
+Nothing new: QSOP_NE.txt
+Appended base file to QSOP_NE.txt
+Ignored: "K1TR,ROCNH,"
+Ignored: "KB1W,BERMA,"
+Ignored: "VO1GO,NF,"
+Created NEQP_db.txt
+Updated /mnt/c/Users/bjorn/source/repos/k1xm/DXLog.net/DXLog.net/Database/NEQP_db.txt
+Uploaded NEQP_db.txt with 4227 lines
+Nothing new: QSOP_NH.txt
+Appended base file to QSOP_NH.txt
+Ignored: "VO1SW,NF,"
+Created NHQP_db.txt
+Updated /mnt/c/Users/bjorn/source/repos/k1xm/DXLog.net/DXLog.net/Database/NHQP_db.txt
+Uploaded NHQP_db.txt with 15215 lines
+Nothing new: QSOP_NJ.txt
+Appended base file to QSOP_NJ.txt
+Created NJQP_db.txt
+Updated /mnt/c/Users/bjorn/source/repos/k1xm/DXLog.net/DXLog.net/Database/NJQP_db.txt
+Uploaded NJQP_db.txt with 15289 lines
+Nothing new: QSOP_NM.txt
+Appended base file to QSOP_NM.txt
+Ignored: "W3ZJ,DC,"
+Created NMQP_db.txt
+Updated /mnt/c/Users/bjorn/source/repos/k1xm/DXLog.net/DXLog.net/Database/NMQP_db.txt
+Uploaded NMQP_db.txt with 3481 lines
+Nothing new: NRAU-BALTIC-CW.txt
+Appended base file to NRAU-BALTIC-CW.txt
+Created NRAU_db.txt
+Updated /mnt/c/Users/bjorn/source/repos/k1xm/DXLog.net/DXLog.net/Database/NRAU_db.txt
+Uploaded NRAU_db.txt with 726 lines
+Nothing new: NTC-QP.txt
+Appended base file to NTC-QP.txt
+Ignored: "G5C,,NM,"
+Ignored: "IZ3GOM,,NM,"
+Ignored: "OH5MQ,,NM,"
+Longest name is "MARIANNE" with 8 characters
+Contains members up to #327
+Created NTC_db.txt
+Updated /mnt/c/Users/bjorn/source/repos/k1xm/DXLog.net/DXLog.net/Database/NTC_db.txt
+Uploaded NTC_db.txt with 458 lines
+Nothing new: QSOP_NV.txt
+Appended base file to QSOP_NV.txt
+Ignored: "VA3ONO,GTA,"
+Ignored: "VE3AYR,GTA,"
+Created NVQP_db.txt
+Updated /mnt/c/Users/bjorn/source/repos/k1xm/DXLog.net/DXLog.net/Database/NVQP_db.txt
+Uploaded NVQP_db.txt with 11082 lines
+Nothing new: QSOP_NY.txt
+Appended base file to QSOP_NY.txt
+Irregular exchange NB for Canadian call VE1AFY
+Irregular exchange NS for Canadian call VE9EZ
+Ignored: "VO1AW,NF,"
+Ignored: "VO1COD,NF,"
+Ignored: "VO1TX,NF,"
+Ignored: "VO2AC,LB,"
+Created NYQP_db.txt
+Updated /mnt/c/Users/bjorn/source/repos/k1xm/DXLog.net/DXLog.net/Database/NYQP_db.txt
+Uploaded NYQP_db.txt with 16590 lines
+Nothing new: QSOP_OH.txt
+Appended base file to QSOP_OH.txt
+Created OHQP_db.txt
+Updated /mnt/c/Users/bjorn/source/repos/k1xm/DXLog.net/DXLog.net/Database/OHQP_db.txt
+Uploaded OHQP_db.txt with 4770 lines
+Nothing new: OK-OM-DX.txt
+Appended base file to OK-OM-DX.txt
+Created OK-OM_db.txt
+Updated /mnt/c/Users/bjorn/source/repos/k1xm/DXLog.net/DXLog.net/Database/OK-OM_db.txt
+Uploaded OK-OM_db.txt with 4610 lines
+Nothing new: QSOP_OK.txt
+Appended base file to QSOP_OK.txt
+Created OKQP_db.txt
+Updated /mnt/c/Users/bjorn/source/repos/k1xm/DXLog.net/DXLog.net/Database/OKQP_db.txt
+Uploaded OKQP_db.txt with 3510 lines
+Nothing new: QSOP_ON.txt
+Appended base file to QSOP_ON.txt
+Irregular exchange NS for Canadian call VE9EZ
+Created ONQP_db.txt
+Updated /mnt/c/Users/bjorn/source/repos/k1xm/DXLog.net/DXLog.net/Database/ONQP_db.txt
+Uploaded ONQP_db.txt with 4922 lines
+Nothing new: PABEKER-CW.txt
+Appended base file to PABEKER-CW.txt
+Created PABEKER_CW_db.txt
+Updated /mnt/c/Users/bjorn/source/repos/k1xm/DXLog.net/DXLog.net/Database/PABEKER_CW_db.txt
+Uploaded PABEKER_CW_db.txt with 511 lines
+Nothing new: PABEKER-SSB.txt
+Appended base file to PABEKER-SSB.txt
+Created PABEKER_db.txt
+Updated /mnt/c/Users/bjorn/source/repos/k1xm/DXLog.net/DXLog.net/Database/PABEKER_db.txt
+Uploaded PABEKER_db.txt with 548 lines
+Nothing new: PACC.txt
+Appended base file to PACC.txt
+Created PACC_db.txt
+Updated /mnt/c/Users/bjorn/source/repos/k1xm/DXLog.net/DXLog.net/Database/PACC_db.txt
+Uploaded PACC_db.txt with 13703 lines
+Nothing new: QSOP_PA.txt
+Appended base file to QSOP_PA.txt
+Created PAQP_db.txt
+Updated /mnt/c/Users/bjorn/source/repos/k1xm/DXLog.net/DXLog.net/Database/PAQP_db.txt
+Uploaded PAQP_db.txt with 11163 lines
+Nothing new: PORTUGAL-DAY.txt
+Appended base file to PORTUGAL-DAY.txt
+Created PortugalDay_db.txt
+Updated /mnt/c/Users/bjorn/source/repos/k1xm/DXLog.net/DXLog.net/Database/PortugalDay_db.txt
+Uploaded PortugalDay_db.txt with 4382 lines
+Nothing new: QSOP_QC.txt
+Appended base file to QSOP_QC.txt
+Irregular exchange NS for Canadian call VE9EZ
+Created QCQP_db.txt
+Updated /mnt/c/Users/bjorn/source/repos/k1xm/DXLog.net/DXLog.net/Database/QCQP_db.txt
+Uploaded QCQP_db.txt with 4167 lines
+Nothing new: RAEM.txt
+Appended base file to RAEM.txt
+Ignored: "IW2CNM,45N09E,"
+Created RAEM_db.txt
+Updated /mnt/c/Users/bjorn/source/repos/k1xm/DXLog.net/DXLog.net/Database/RAEM_db.txt
+Uploaded RAEM_db.txt with 2247 lines
+Nothing new: RDAC.txt
+Appended base file to RDAC.txt
+Ignored: "D0AG,0000,"
+Ignored: "HA8TP,0187,"
+Ignored: "LZ1HM,0028,"
+Ignored: "OY1CT,0023,"
+Ignored: "RM9A,CB,"
+Ignored: "RU1A,LO,"
+Ignored: "UR7MZ,0000,"
+Created RDAC_db.txt
+Updated /mnt/c/Users/bjorn/source/repos/k1xm/DXLog.net/DXLog.net/Database/RDAC_db.txt
+Uploaded RDAC_db.txt with 2691 lines
+Nothing new: RDXC.txt
+Appended base file to RDXC.txt
+Created RDXC_db.txt
+Updated /mnt/c/Users/bjorn/source/repos/k1xm/DXLog.net/DXLog.net/Database/RDXC_db.txt
+Uploaded RDXC_db.txt with 534 lines
+Nothing new: REF-CW.txt
+Appended base file to REF-CW.txt
+Created REF_CW_db.txt
+Updated /mnt/c/Users/bjorn/source/repos/k1xm/DXLog.net/DXLog.net/Database/REF_CW_db.txt
+Uploaded REF_CW_db.txt with 13644 lines
+Nothing new: REF-SSB.txt
+Appended base file to REF-SSB.txt
+Created REF_SSB_db.txt
+Updated /mnt/c/Users/bjorn/source/repos/k1xm/DXLog.net/DXLog.net/Database/REF_SSB_db.txt
+Uploaded REF_SSB_db.txt with 13705 lines
+Nothing new: RF-CUP.txt
+Appended base file to RF-CUP.txt
+Created Russian_Cup_db.txt
+Updated /mnt/c/Users/bjorn/source/repos/k1xm/DXLog.net/DXLog.net/Database/Russian_Cup_db.txt
+Uploaded Russian_Cup_db.txt with 875 lines
+Nothing new: RADIO-WW-RTTY.txt
+Appended base file to RADIO-WW-RTTY.txt
+Created RUS_WW_DIGI_db.txt
+Updated /mnt/c/Users/bjorn/source/repos/k1xm/DXLog.net/DXLog.net/Database/RUS_WW_DIGI_db.txt
+Uploaded RUS_WW_DIGI_db.txt with 439 lines
+Nothing new: SARTG-NY-RTTY.txt
+Longest name is "CHRISTOPH" with 9 characters
+Created SARTG_HNY_db.txt
+Updated /mnt/c/Users/bjorn/source/repos/k1xm/DXLog.net/DXLog.net/Database/SARTG_HNY_db.txt
+Uploaded SARTG_HNY_db.txt with 364 lines
+Nothing new: QSOP_SC.txt
+Appended base file to QSOP_SC.txt
+Irregular exchange NS for Canadian call VE9EZ
+Ignored: "VO1NE,NF,"
+Ignored: "VO2MS,LB,"
+Created SCQP_db.txt
+Updated /mnt/c/Users/bjorn/source/repos/k1xm/DXLog.net/DXLog.net/Database/SCQP_db.txt
+Uploaded SCQP_db.txt with 15906 lines
+Nothing new: QSOP_SD.txt
+Appended base file to QSOP_SD.txt
+Ignored: "VO1GO,NF,"
+Created SDQP_db.txt
+Updated /mnt/c/Users/bjorn/source/repos/k1xm/DXLog.net/DXLog.net/Database/SDQP_db.txt
+Uploaded SDQP_db.txt with 15492 lines
+Nothing new: SP-DX.txt
+Appended base file to SP-DX.txt
+Created SPDX_db.txt
+Updated /mnt/c/Users/bjorn/source/repos/k1xm/DXLog.net/DXLog.net/Database/SPDX_db.txt
+Uploaded SPDX_db.txt with 4885 lines
+Nothing new: SP-DX-RTTY.txt
+Appended base file to SP-DX-RTTY.txt
+Ignored: "SP3DOF,B,"
+Ignored: "SP4TXI,J,"
+Ignored: "SP6CZ,D,"
+Ignored: "SQ1OD,Z,"
+Ignored: "SQ5LTL,R,"
+Created SPDXRTTY_db.txt
+Updated /mnt/c/Users/bjorn/source/repos/k1xm/DXLog.net/DXLog.net/Database/SPDXRTTY_db.txt
+Uploaded SPDXRTTY_db.txt with 4875 lines
+Nothing new: STEW-PERRY.txt
+Appended base file to STEW-PERRY.txt
+Created StewPerry_db.txt
+Updated /mnt/c/Users/bjorn/source/repos/k1xm/DXLog.net/DXLog.net/Database/StewPerry_db.txt
+Uploaded StewPerry_db.txt with 17866 lines
+Nothing new: TENTEN.txt
+Appended base file to TENTEN.txt
+Ignored: "AF9W,BOB,,,"
+Ignored: "K1AJ,BRUCE,,,"
+Ignored: "K2MYQ,BILL,,,"
+Ignored: "K6WDE,DAVE,,,"
+Ignored: "K9PY,JERRY,,,"
+Name is "CLUB" for KL5DX
+Ignored: "KQ4Y,RICK,,,"
+Ignored: "N9TF,GENE,,,"
+Ignored: "W0RRC,PAUL,,,"
+Ignored: "W1CTN,DAVE,,,"
+Name is "CLUB" for W1NRG
+Ignored: "WA8YVF,GEORGE,,,"
+Ignored: "WB4WXE,HOWARD,,7010,"
+Longest name is "WELLINGTON" with 10 characters
+Created TENTEN_db.txt
+Updated /mnt/c/Users/bjorn/source/repos/k1xm/DXLog.net/DXLog.net/Database/TENTEN_db.txt
+Uploaded TENTEN_db.txt with 5779 lines
+Nothing new: QSOP_TN.txt
+Appended base file to QSOP_TN.txt
+Ignored: "VO1TH,NF,"
+Ignored: "VO2NS,LB,"
+Created TNQP_db.txt
+Updated /mnt/c/Users/bjorn/source/repos/k1xm/DXLog.net/DXLog.net/Database/TNQP_db.txt
+Uploaded TNQP_db.txt with 4931 lines
+Nothing new: QSOP_TX.txt
+Appended base file to QSOP_TX.txt
+Ignored: "KP2M,VI,"
+Created TXQP_db.txt
+Updated /mnt/c/Users/bjorn/source/repos/k1xm/DXLog.net/DXLog.net/Database/TXQP_db.txt
+Uploaded TXQP_db.txt with 4297 lines
+Nothing new: RUSSIAN-MEMORIAL-CUP-ALRS-UA1DZ.txt
+Appended base file to RUSSIAN-MEMORIAL-CUP-ALRS-UA1DZ.txt
+Created UA1DZ_db.txt
+Updated /mnt/c/Users/bjorn/source/repos/k1xm/DXLog.net/DXLog.net/Database/UA1DZ_db.txt
+Uploaded UA1DZ_db.txt with 15909 lines
+Nothing new: UBA-ON-CONTEST.txt
+Appended base file to UBA-ON-CONTEST.txt
+Created UBA_Sections_db.txt
+Updated /mnt/c/Users/bjorn/source/repos/k1xm/DXLog.net/DXLog.net/Database/UBA_Sections_db.txt
+Uploaded UBA_Sections_db.txt with 2862 lines
+Nothing new: UKEICC-80M.txt
+Appended base file to UKEICC-80M.txt
+Ignored: "G0CKP,JO01,"
+Ignored: "G3RSD,IO93,"
+Ignored: "G3YCH,IO80,"
+Ignored: "G4CTY,JO01,"
+Ignored: "G4DDX,IO91,"
+Ignored: "G4FAD,IO82,"
+Ignored: "G4OZG,JO02,"
+Ignored: "G7T,IO92,"
+Ignored: "GM3WOJ,IO77,"
+Ignored: "GM4Z,IO87,"
+Ignored: "GW4W,IO83,"
+Ignored: "ON3ND,JO20,"
+Ignored: "SM6IQD,JO57,"
+Created UKEI80_db.txt
+Updated /mnt/c/Users/bjorn/source/repos/k1xm/DXLog.net/DXLog.net/Database/UKEI80_db.txt
+Uploaded UKEI80_db.txt with 1320 lines
+Nothing new: UKEI-DX.txt
+Appended base file to UKEI-DX.txt
+Ignored: "HB7X,AG,"
+Ignored: "HB9AMO,GE,"
+Created UKEIDX_db.txt
+Updated /mnt/c/Users/bjorn/source/repos/k1xm/DXLog.net/DXLog.net/Database/UKEIDX_db.txt
+Uploaded UKEIDX_db.txt with 2069 lines
+Nothing new: UN-DX.txt
+Appended base file to UN-DX.txt
+Ignored: "UN4PD,P17,"
+Ignored: "UN4PG,P17,"
+Ignored: "UN5J,J16,"
+Ignored: "UN7JID,J16,"
+Ignored: "UN7JX,J16,"
+Ignored: "UN8PF,P17,"
+Created UNDXC_db.txt
+Updated /mnt/c/Users/bjorn/source/repos/k1xm/DXLog.net/DXLog.net/Database/UNDXC_db.txt
+Uploaded UNDXC_db.txt with 658 lines
+Nothing new: URC-DX-RY.txt
+Appended base file to URC-DX-RY.txt
+Ignored: "DJ5FS,NDS,"
+Ignored: "IK1XPK,ITA,"
+Ignored: "LT4E,LUD,"
+Ignored: "OK1DLA,BPB,"
+Ignored: "ON8FAB,ON,"
+Created URCDXRTTY_db.txt
+Updated /mnt/c/Users/bjorn/source/repos/k1xm/DXLog.net/DXLog.net/Database/URCDXRTTY_db.txt
+Uploaded URCDXRTTY_db.txt with 14159 lines
+Nothing new: QSOP_VA.txt
+Appended base file to QSOP_VA.txt
+Ignored: "VO1TX,NF,"
+Created VAQP_db.txt
+Updated /mnt/c/Users/bjorn/source/repos/k1xm/DXLog.net/DXLog.net/Database/VAQP_db.txt
+Uploaded VAQP_db.txt with 15749 lines
+Nothing new: QSOP_VT.txt
+Appended base file to QSOP_VT.txt
+Ignored: "VO1CH,NF,"
+Ignored: "VO1GO,NF,"
+Ignored: "VO1GU,NF,"
+Ignored: "VO2NS,LB,"
+Created VTQP_db.txt
+Updated /mnt/c/Users/bjorn/source/repos/k1xm/DXLog.net/DXLog.net/Database/VTQP_db.txt
+Uploaded VTQP_db.txt with 15907 lines
+Nothing new: WAPC-DX.txt
+Appended base file to WAPC-DX.txt
+Created WAPC_db.txt
+Updated /mnt/c/Users/bjorn/source/repos/k1xm/DXLog.net/DXLog.net/Database/WAPC_db.txt
+Uploaded WAPC_db.txt with 192 lines
+Nothing new: QSOP_WA.txt
+Appended base file to QSOP_WA.txt
+Ignored: "VE1BB,MAR,"
+Irregular exchange NS for Canadian call VE9EZ
+Ignored: "VE9XX,MAR,"
+Ignored: "VO1GRC,NF,"
+Ignored: "VO1GU,NF,"
+Irregular exchange NT for Canadian call VY1JA
+Ignored: "VY2LI,MAR,"
+Created WAQP_db.txt
+Updated /mnt/c/Users/bjorn/source/repos/k1xm/DXLog.net/DXLog.net/Database/WAQP_db.txt
+Uploaded WAQP_db.txt with 17310 lines
+Nothing new: WFD.txt
+Appended base file to WFD.txt
+Created WFD_db.txt
+Updated /mnt/c/Users/bjorn/source/repos/k1xm/DXLog.net/DXLog.net/Database/WFD_db.txt
+Uploaded WFD_db.txt with 6779 lines
+Nothing new: QSOP_WI.txt
+Appended base file to QSOP_WI.txt
+Ignored: "VE9AA,MAR,"
+Ignored: "VE9WRS,MAR,"
+Irregular exchange NB for Canadian call VE1AFY
+Irregular exchange NB for Canadian call VE1BQC
+Created WIQP_db.txt
+Updated /mnt/c/Users/bjorn/source/repos/k1xm/DXLog.net/DXLog.net/Database/WIQP_db.txt
+Uploaded WIQP_db.txt with 5051 lines
+Nothing new: WRT.txt
+Appended base file to WRT.txt
+Problem Canadian entry: "VE2HB,DUB,,"
+Problem Canadian entry: "VE2XAA,DUB,,"
+Longest name is "CHRISTOPHER" with 11 characters
+Created WRT_db.txt
+Updated /mnt/c/Users/bjorn/source/repos/k1xm/DXLog.net/DXLog.net/Database/WRT_db.txt
+Uploaded WRT_db.txt with 4057 lines
+Nothing new: QSOP_WV.txt
+Appended base file to QSOP_WV.txt
+Ignored: "AG6AU,SV,"
+Irregular exchange NB for Canadian call VE1RF
+Created WVQP_db.txt
+Updated /mnt/c/Users/bjorn/source/repos/k1xm/DXLog.net/DXLog.net/Database/WVQP_db.txt
+Uploaded WVQP_db.txt with 4158 lines
+Nothing new: WW-PMC.txt
+Appended base file to WW-PMC.txt
+Created WWPMC_db.txt
+Updated /mnt/c/Users/bjorn/source/repos/k1xm/DXLog.net/DXLog.net/Database/WWPMC_db.txt
+Uploaded WWPMC_db.txt with 405 lines
+Nothing new: XE-RTTY.txt
+Appended base file to XE-RTTY.txt
+Ignored: "4A5E,0149,"
+Ignored: "XE2N,NLE,"
+Created XE_RTTY_db.txt
+Updated /mnt/c/Users/bjorn/source/repos/k1xm/DXLog.net/DXLog.net/Database/XE_RTTY_db.txt
+Uploaded XE_RTTY_db.txt with 129 lines
+Nothing new: YO-DX-HF.txt
+Appended base file to YO-DX-HF.txt
+Created YODX_db.txt
+Updated /mnt/c/Users/bjorn/source/repos/k1xm/DXLog.net/DXLog.net/Database/YODX_db.txt
+Uploaded YODX_db.txt with 705 lines
+Nothing new: YUDX.txt
+Appended base file to YUDX.txt
+Created YUDXC_db.txt
+Updated /mnt/c/Users/bjorn/source/repos/k1xm/DXLog.net/DXLog.net/Database/YUDXC_db.txt
+Uploaded YUDXC_db.txt with 610 lines
+Downloaded agb-list.txt, parsing...
+Highest member number is 2638
+Created AGB_db.txt
+Updated /mnt/c/Users/bjorn/source/repos/k1xm/DXLog.net/DXLog.net/Database/AGB_db.txt
+Uploaded AGB_db.txt with 2859 lines
+Downloaded Mitglieder.csv, parsing...
+Highest member number is 4527
+Created AGCW_db.txt
+Updated /mnt/c/Users/bjorn/source/repos/k1xm/DXLog.net/DXLog.net/Database/AGCW_db.txt
+Uploaded AGCW_db.txt with 2345 lines
+Parsing .AGCW.csv
+Parsing .NTC.txt
+Creating AGCWNTCQP_db.txt
+Contains members up to AGCW #4527 and NTC #308
+DK9TV has the longest name: "FRIEDEMANN" with 10 characters
+Updated /mnt/c/Users/bjorn/source/repos/k1xm/DXLog.net/DXLog.net/Database/AGCWNTCQP_db.txt
+Uploaded AGCWNTCQP_db.txt with 2416 lines
+Downloaded: ARRL-VHF-JAN.txt
+Downloaded: ARRL-VHF-JUN.txt
+Downloaded: ARRL-VHF-SEP.txt
+Appended base file.
+Created ARRL-VHF_db.txt
+Updated /mnt/c/Users/bjorn/source/repos/k1xm/DXLog.net/DXLog.net/Database/ARRL-VHF_db.txt
+Uploaded ARRL-VHF_db.txt with 21316 lines
+Downloaded BCC_db.txt
+Updated /mnt/c/Users/bjorn/source/repos/k1xm/DXLog.net/DXLog.net/Database/BCC_db.txt
+Uploaded BCC_db.txt with 601 lines
+Downloaded bcc-members.xdt
+Uploaded bcc-members.xdt with 601 lines
+Downloaded CQMMWEB.txt
+Parsing BASEFILE.txt and CQMMWEB.txt
+File contains 1161 calls
+CQMM_db.txt created
+Updated /mnt/c/Users/bjorn/source/repos/k1xm/DXLog.net/DXLog.net/Database/CQMM_db.txt
+Uploaded CQMM_db.txt with 1153 lines
+Downloaded DIGLISTE.csv, parsing...
+Secondary call RO5O for RO5O already member #4632's primary call
+Secondary call PB0AHP for PB0AHP already member #3886's primary call
+Secondary call DH5JR for DL2KHG already member #1088's primary call
+Secondary call DF4UM for DL0XYL already member #2300's primary call
+Secondary call DG4KAI for DK5LP already member #6519's primary call
+Secondary call DG1AAE for DH8OAK already member #5772's primary call
+Secondary call DG1EHB for DH6JV already member #5575's secondary call
+Secondary call DC5QR for DF8QR already member #2969's primary call
+Secondary call DB3YP for DF6YR already member #3247's primary call
+Secondary call DD1EM for DD1EM already member #6473's primary call
+2580 primary calls
+1062 secondary calls
+Highest member number is 8888
+Created DIG_db.txt
+Updated /mnt/c/Users/bjorn/source/repos/k1xm/DXLog.net/DXLog.net/Database/DIG_db.txt
+Uploaded DIG_db.txt with 3646 lines
+Downloaded DMCM_db.txt
+Updated /mnt/c/Users/bjorn/source/repos/k1xm/DXLog.net/DXLog.net/Database/DMCM_db.txt
+Uploaded DMCM_db.txt with 10350 lines
+Downloaded DMCC_db.txt
+Updated /mnt/c/Users/bjorn/source/repos/k1xm/DXLog.net/DXLog.net/Database/DMCC_db.txt
+Uploaded DMCC_db.txt with 29 lines
+Downloaded epccall.txt, parsing...
+Ignored: "CX7OC/E,13450,----"
+Ignored: "PGA88,21640,NL12"
+Ignored: "SZ3PMBG19,29306,GR22"
+Highest member number is 38100
+Created EPC_db.txt
+Updated /mnt/c/Users/bjorn/source/repos/k1xm/DXLog.net/DXLog.net/Database/EPC_db.txt
+Uploaded EPC_db.txt with 35265 lines
+Extracted EUHFC_db.txt containing 18949 lines
+Updated /mnt/c/Users/bjorn/source/repos/k1xm/DXLog.net/DXLog.net/Database/EUHFC_db.txt
+Uploaded EUHFC_db.txt with 18949 lines
+Downloaded fistsmembers.csv, creating FISTSSPR_db.txt...
+Parsing fistsmembers.csv
+Ignored: "9227,WAKL,David"
+Ignored: "22170,30CW,30m CW Activity Group"
+Ignored: "23153,EI2041,Bart"
+Created FISTSSPR_db.txt
+Updated /mnt/c/Users/bjorn/source/repos/k1xm/DXLog.net/DXLog.net/Database/FISTSSPR_db.txt
+Uploaded FISTSSPR_db.txt with 15694 lines
+Downloaded foc.xdt
+Uploaded foc.xdt with 1257 lines
+Downloaded FOC_db.txt
+Highest member number is 2272
+Updated /mnt/c/Users/bjorn/source/repos/k1xm/DXLog.net/DXLog.net/Database/FOC_db.txt
+Uploaded FOC_db.txt with 1258 lines
+Downloaded HSC_db.txt
+Highest member number is 2075
+Updated /mnt/c/Users/bjorn/source/repos/k1xm/DXLog.net/DXLog.net/Database/HSC_db.txt
+Uploaded HSC_db.txt with 1397 lines
+Downloaded hsc.xdt
+Uploaded hsc.xdt with 1396 lines
+Downloaded List_Members_MC.csv, parsing...
+Ignored: "MC262;N0CALL;no_name"
+Highest member number is 999
+Created MCD_db.txt
+Updated /mnt/c/Users/bjorn/source/repos/k1xm/DXLog.net/DXLog.net/Database/MCD_db.txt
+Uploaded MCD_db.txt with 1045 lines
+Downloaded data.csv
+Highest member number is 3077
+Created PODXS_db.txt
+Updated /mnt/c/Users/bjorn/source/repos/k1xm/DXLog.net/DXLog.net/Database/PODXS_db.txt
+Uploaded PODXS_db.txt with 3074 lines
+Downloaded RCWC.txt, parsing...
+Highest member number is 1534
+Created RCWC_db.txt
+Updated /mnt/c/Users/bjorn/source/repos/k1xm/DXLog.net/DXLog.net/Database/RCWC_db.txt
+Uploaded RCWC_db.txt with 1674 lines
+-----
+Job ended 2027-01-02 15:22:54 UTC and took 257 seconds

@@ -1,6 +1,6 @@
 # ARI DX prefill database
 # Based on data from https://supercheckhistory.com/
-# Last updated 2027-01-01
+# Last updated 2027-01-02
 4U9A=BR
 I0GIA=PG
 I0GOJ=RM

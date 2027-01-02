@@ -1,6 +1,6 @@
 # Romanian HF DX Contest prefill database
 # Based on data from https://supercheckhistory.com/
-# Last updated 2027-01-01
+# Last updated 2027-01-02
 YO2AA=HD
 YO2ABO=AR
 YO2ABZ=AR

@@ -1,6 +1,6 @@
 # RAEM International Contest prefill database
 # Based on data from https://supercheckhistory.com/
-# Last updated 2027-01-01
+# Last updated 2027-01-02
 2E0CVN=50N3W
 2E0SUR=51N0W
 2E0ZSE=51N3W

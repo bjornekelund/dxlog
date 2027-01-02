@@ -1,6 +1,6 @@
 # Belgian UBA sections prefill database
 # Based on data from https://supercheckhistory.com/
-# Last updated 2027-01-01
+# Last updated 2027-01-02
 ON1AAD=MCL
 ON1ACB=LGE
 ON1ACO=VHF
